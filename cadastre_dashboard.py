@@ -19,7 +19,7 @@ st.set_page_config(
 )
 
 # ── Data loading ───────────────────────────────────────────────────────────────
-DATA_FILE = os.path.join(os.path.dirname(__file__), "Shanghai_cadastre_norm.xlsx")
+DATA_FILE = os.path.join(os.path.dirname(__file__), "Shanghai_cadastre_V5.xlsx")
 
 @st.cache_data(show_spinner="Loading cadastre data …")
 def load_data():
