@@ -1,1 +1,16 @@
 This repository contains a Streamlit-based data explorer for the Shanghai Foreign Settlements Cadastre dataset, covering land surveys conducted by the Shanghai Municipal Council (International Settlement) and the French Municipal Council (French Concession) between 1853 and 1941. The dataset records cadastral lot numbers, owner names, land area (in mu), assessed value per mu, and total value (in Customs Tael), along with ownership status, nationality, and district. The dashboard allows filtering and visualisation across all survey years and both settlements.
+
+## Web explorer (GitHub Pages)
+
+A static version of the explorer, which runs in any browser with no installation, lives in `docs/`:
+
+- `docs/index.html`: the explorer page (filters, summary figures, charts, table, CSV download)
+- `docs/data/cadastre.json`: the data, exported from `Shanghai_cadastre_V5.xlsx`
+
+After changing the spreadsheet, rebuild the data file and commit it:
+
+```
+python scripts/build_site_data.py
+```
+
+GitHub Pages serves the site from the `docs/` folder of the `main` branch.
