@@ -17,7 +17,7 @@ GitHub Pages serves the site from the `docs/` folder of the `main` branch.
 
 ## Title deed genealogy
 
-The pages in `pages/` (French Concession and International Settlement) show how cadastral lots descend from title deeds. They read six CSV files in the repository root (`fc_genealogy_*.csv`, `is_genealogy_*.csv`), built from `Shanghai_cadastre_norm.xlsx` by:
+The pages in `pages/` (French Concession and International Settlement) show how cadastral lots descend from title deeds. They read six CSV files in the repository root (`fc_genealogy_*.csv`, `is_genealogy_*.csv`), built from `Shanghai_cadastre_V5.xlsx` by:
 
 ```
 python scripts/build_genealogy.py

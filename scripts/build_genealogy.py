@@ -2,8 +2,8 @@
 Rebuild the title-deed genealogy tables used by the Streamlit pages
 pages/2_Genealogy_FC.py and pages/3_Genealogy_IS.py.
 
-    python scripts/build_genealogy.py                      # uses Shanghai_cadastre_norm.xlsx
-    python scripts/build_genealogy.py Shanghai_cadastre_V5.xlsx
+    python scripts/build_genealogy.py                      # uses Shanghai_cadastre_V5.xlsx
+    python scripts/build_genealogy.py Shanghai_cadastre_norm.xlsx
 
 Writes six CSV files to the repository root:
     fc_genealogy_table.csv, fc_genealogy_deed_summary.csv, fc_genealogy_lot_summary.csv
@@ -17,6 +17,10 @@ Method (reconstructed from pages/Cadastre_Lot_Genealogy.md):
       - "22_2e" / "22 2e"              -> type "child_letter": a lot split off from deed 22,
                                           kept as its own node "22_2e"
       - lists such as "83, 149 L2"     -> type "compound", kept as one deed
+      - consulate deeds, 1924-1941     -> "French consulate", "British consulate", "US consulate",
+        ("FC 2005", "BC 7287", ...)       "Japanese consulate", "other consulate". The 1930s
+                                          registers drop the prefix; it is restored from the same
+                                          lot's 1920s entry (see fc_prepare).
   * International Settlement:
       - plain integers                 -> "plain"
       - "22B", "5C"                    -> "child_letter"
@@ -54,12 +58,56 @@ def clean(v):
 
 
 # ── French Concession ─────────────────────────────────────────────────────────
+CONSULATES = {"FC": "French consulate", "BC": "British consulate", "USC": "US consulate",
+              "JC": "Japanese consulate"}
+CONSULATE_RE = re.compile(r"([A-Za-z][A-Za-z.\s]*?)\s*(\d+)")
+
+
+def consulate_split(s):
+    """'B. C. 7287' -> ('BC', '7287'); None if not a consulate-prefixed number."""
+    m = CONSULATE_RE.fullmatch(s)
+    if not m:
+        return None
+    pre = re.sub(r"[\s.]", "", m[1]).upper()
+    return (pre, str(int(m[2]))) if pre.endswith(("C", "G")) and len(pre) <= 4 else None
+
+
+def fc_prepare(df):
+    """French Concession titles in V5:
+    * 1925 (and part of 1928) keep the deed in consular_lot_identifier: use it when the title is blank.
+    * 1924-1929 give the issuing consulate ('F. C. 2005', 'B. C. 7287', 'U.S.C. 3005').
+      1932-1941 give the bare number. A bare number from 1924 onwards takes the prefix
+      that the same lot had with the same number in 1924-1929."""
+    df = df.copy()
+    title = df["consular_title"].map(clean)
+    alt = df["consular_lot_identifier"].map(clean) if "consular_lot_identifier" in df else None
+    if alt is not None:
+        title = title.fillna(alt)
+    cad = df["cadastre"].map(clean)
+    known = {}
+    for c, t, y in zip(cad, title, df["year"]):
+        if t and c and 1924 <= y <= 1929:
+            cs = consulate_split(t)
+            if cs:
+                known[(c, cs[1])] = cs[0]
+    out = []
+    for c, t, y in zip(cad, title, df["year"]):
+        if t and y >= 1924 and re.fullmatch(r"\d+", t) and (c, str(int(t))) in known:
+            t = f"{known[(c, str(int(t)))]} {int(t)}"
+        out.append(t)
+    df["consular_title"] = out
+    return df
+
+
 def fc_deeds(raw):
     s = clean(raw)
     if s is None:
         return []
     if re.fullmatch(r"\d+", s):
         return [(s, "plain")]
+    cs = consulate_split(s)
+    if cs:
+        return [(f"{cs[0]} {cs[1]}", CONSULATES.get(cs[0], "other consulate"))]
     m = re.fullmatch(r"(\d+)\s*L\s*(\d)", s)
     if m:
         return [(f"{m[1]} L{m[2]}", "livret")]
@@ -201,12 +249,12 @@ def build(df, settlement, parse):
 
 
 def main():
-    src = sys.argv[1] if len(sys.argv) > 1 else "Shanghai_cadastre_norm.xlsx"
+    src = sys.argv[1] if len(sys.argv) > 1 else "Shanghai_cadastre_V5.xlsx"
     df = pd.read_excel(os.path.join(ROOT, src), dtype={"consular_title": str, "cadastre": str})
     df = df.rename(columns={"Onwnership_Status": "Ownership_Status"})
     for c in ("total_area_in_mu", "value_per_area_unit", "total_value"):
         df[c] = pd.to_numeric(df[c], errors="coerce")
-    fc = df[df["District"] == "French concession"]
+    fc = fc_prepare(df[df["District"] == "French concession"])
     is_ = df[df["District"] != "French concession"]
 
     for name, part, parse in (("fc", fc, fc_deeds), ("is", is_, is_deeds)):
