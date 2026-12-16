@@ -1,0 +1,3483 @@
+deed_id_normalized,deed_type,n_lots,lots,first_year,last_year,n_owner_transfers,is_split,is_transfer
+1,plain,1,1,1880,1941,5,False,True
+1 L2,livret,1,115,1880,1908,1,False,True
+10 L2,livret,1,62,1880,1941,4,False,True
+100,plain,1,4004A,1932,1941,1,False,True
+1000,plain,1,1000,1932,1941,1,False,True
+10002,plain,1,3589,1932,1941,0,False,False
+10006,plain,1,8501A,1932,1941,1,False,True
+10033,plain,1,13329,1932,1941,0,False,False
+1004,plain,1,1690,1932,1941,1,False,True
+1005,plain,1,13892,1932,1941,1,False,True
+10056,plain,1,8010,1932,1941,0,False,False
+10057,plain,1,11089,1932,1941,0,False,False
+1007,plain,1,4023,1932,1941,1,False,True
+1008,plain,1,1540,1932,1941,0,False,False
+10084,plain,1,2041,1932,1941,0,False,False
+101,plain,3,"4002, 6504, 13785B",1932,1941,2,True,True
+10130,plain,1,13931,1932,1941,0,False,False
+10133,plain,1,5127,1932,1941,0,False,False
+10144,plain,1,3598,1932,1941,0,False,False
+10157,plain,1,591,1902,1941,1,False,True
+10159,plain,1,12648,1932,1941,0,False,False
+1016,plain,1,1684,1932,1941,0,False,False
+10161,plain,1,5593,1932,1941,0,False,False
+10168,plain,1,3611A,1932,1941,0,False,False
+1017,plain,1,4528,1932,1941,1,False,True
+10175,plain,1,13409,1932,1941,0,False,False
+10176,plain,1,3555,1932,1941,0,False,False
+10182,plain,1,425,1902,1941,1,False,True
+10189,plain,2,"4103, 4104",1932,1941,1,True,True
+1019,plain,1,11078,1932,1941,2,False,True
+10197,plain,1,5671,1932,1941,0,False,False
+102,plain,1,13785C,1932,1941,0,False,False
+102 L2,livret,1,127,1880,1941,2,False,True
+10208,plain,1,2632,1932,1941,1,False,True
+1021,plain,1,11077,1932,1941,0,False,False
+1022,plain,1,5013A,1932,1941,0,False,False
+10228,plain,1,13332,1932,1941,0,False,False
+1023,plain,1,1014,1932,1941,0,False,False
+10236,plain,1,9357A,1932,1941,0,False,False
+1024,plain,1,11081,1932,1941,0,False,False
+10245,plain,1,9042A,1932,1941,1,False,True
+10254,plain,1,1036,1932,1941,0,False,False
+10258,plain,1,1602A,1932,1941,0,False,False
+1026,plain,1,5013B,1932,1941,0,False,False
+10264,plain,1,8016,1932,1941,0,False,False
+10274,plain,1,1591,1932,1941,0,False,False
+103,plain,1,14210,1932,1941,1,False,True
+1030,plain,1,5624,1932,1941,1,False,True
+10301,plain,1,10563B,1932,1941,0,False,False
+10302,plain,1,10563C,1932,1941,0,False,False
+10307,plain,1,14065,1932,1941,0,False,False
+10310,plain,1,4130,1932,1941,0,False,False
+10313,plain,2,"10052, 10052A",1932,1941,1,True,True
+10314,plain,1,10593,1932,1941,0,False,False
+10316,plain,1,479,1902,1941,2,False,True
+1032,plain,1,702,1902,1941,2,False,True
+10327,plain,1,12555,1932,1941,0,False,False
+1034,plain,1,2159,1932,1941,0,False,False
+10343,plain,1,4120,1932,1941,1,False,True
+10346,plain,1,11107,1932,1941,0,False,False
+10361,plain,1,12622,1932,1941,0,False,False
+10363,plain,1,13425,1932,1941,2,False,True
+10364,plain,1,609,1902,1941,2,False,True
+10365,plain,1,599,1902,1941,1,False,True
+10366,plain,1,608,1902,1941,3,False,True
+10371,plain,1,9893B,1932,1941,0,False,False
+10376,plain,1,12619,1932,1941,0,False,False
+10377,plain,1,12618,1932,1941,0,False,False
+1038,plain,1,9201,1932,1941,1,False,True
+10386,plain,1,10048,1932,1941,0,False,False
+10395,plain,1,5637,1932,1941,0,False,False
+10398,plain,1,1710,1932,1941,0,False,False
+1040,plain,1,13702,1932,1941,0,False,False
+10407,plain,1,13192B,1932,1941,0,False,False
+10408,plain,1,13192C,1932,1941,0,False,False
+10409,plain,1,13192D,1932,1941,0,False,False
+1041,plain,1,13703,1932,1941,0,False,False
+10412,plain,1,13192G,1932,1941,0,False,False
+10413,plain,1,13192H,1932,1941,0,False,False
+10414,plain,1,13192I,1932,1941,0,False,False
+10415,plain,1,13192J,1932,1941,1,False,True
+10416,plain,1,13192K,1932,1941,1,False,True
+1042,plain,1,11092,1932,1941,0,False,False
+10423,plain,1,12156,1932,1941,0,False,False
+10427,plain,1,14209,1932,1941,0,False,False
+1043,plain,1,3125,1932,1941,0,False,False
+10442,plain,2,"1714, 1715",1932,1941,1,True,True
+10443,plain,1,1713,1932,1941,0,False,False
+10449,plain,1,13207,1932,1941,0,False,False
+1045,plain,1,2016,1934,1941,0,False,False
+10459,plain,1,9057,1932,1941,0,False,False
+1046,plain,1,11085A,1932,1941,0,False,False
+10465,plain,1,256,1902,1941,1,False,True
+10467,plain,1,2081B,1932,1941,0,False,False
+10470,plain,1,14006,1932,1941,0,False,False
+10490,plain,1,12125,1932,1941,2,False,True
+10491,plain,1,2028,1932,1941,0,False,False
+1050,plain,1,704,1902,1941,3,False,True
+10500,plain,1,4067,1932,1941,0,False,False
+10504,plain,1,4075,1932,1941,0,False,False
+1051,plain,1,10597,1932,1941,0,False,False
+10513,plain,1,7135,1932,1941,0,False,False
+10523,plain,1,3524A,1932,1941,1,False,True
+10528,plain,1,7193,1932,1941,0,False,False
+10538,plain,1,11103,1932,1941,0,False,False
+10541,plain,1,1643,1932,1941,0,False,False
+10546,plain,1,11115,1932,1941,0,False,False
+10552,plain,1,269A,1934,1941,0,False,False
+10554,plain,1,9060,1932,1941,0,False,False
+10559,plain,1,10562,1932,1941,1,False,True
+10582,plain,1,1661,1932,1941,0,False,False
+10585,plain,1,5564,1932,1941,0,False,False
+1059,plain,1,2073,1932,1941,1,False,True
+10595,plain,1,13334B,1934,1941,0,False,False
+10597,plain,1,6590,1932,1934,0,False,False
+10606,plain,1,4082D,1932,1941,0,False,False
+1061,plain,1,5047,1932,1941,1,False,True
+10615,plain,1,13040,1932,1941,0,False,False
+10617,plain,1,12116,1932,1941,0,False,False
+10637,plain,1,13343,1932,1941,0,False,False
+10639,plain,1,10585,1932,1941,0,False,False
+10644,plain,1,13039,1932,1941,2,False,True
+10647,plain,1,6011,1932,1941,0,False,False
+10658,plain,1,4083E,1932,1941,0,False,False
+10668,plain,1,9076A,1932,1941,0,False,False
+10669,plain,1,9076,1932,1941,0,False,False
+10672,plain,1,1629B,1932,1941,0,False,False
+10674,plain,1,13408,1932,1941,0,False,False
+1068,plain,1,12866,1932,1941,1,False,True
+10683,plain,1,14018,1932,1941,0,False,False
+10684,plain,1,2508,1932,1941,1,False,True
+10688,plain,1,13331,1932,1941,0,False,False
+1069,plain,1,1518,1932,1941,0,False,False
+10691,plain,1,12139,1932,1941,0,False,False
+10692,plain,1,4172,1932,1941,0,False,False
+10693,plain,1,9677A,1932,1941,0,False,False
+107,plain,1,3635,1932,1941,0,False,False
+1070,plain,1,5158A,1932,1941,1,False,True
+1071,plain,1,11090,1932,1941,0,False,False
+10717,plain,1,3130,1932,1941,0,False,False
+10718,plain,1,14062,1932,1941,0,False,False
+1072,plain,1,6648,1932,1941,0,False,False
+10726,plain,1,2109,1934,1934,0,False,False
+10728,plain,1,519,1902,1941,3,False,True
+10732,plain,1,1021,1932,1941,0,False,False
+1074,plain,1,6650,1932,1941,0,False,False
+10750,plain,1,2685,1932,1941,0,False,False
+10754,plain,1,5651,1932,1941,0,False,False
+10756,plain,1,4008,1932,1941,0,False,False
+10759,plain,1,3542A,1932,1941,0,False,False
+1076,plain,1,6665,1932,1941,0,False,False
+10769,plain,2,"2678, 2678A",1932,1941,0,True,False
+10782,plain,1,8136,1932,1941,0,False,False
+10796,plain,1,7618,1932,1941,0,False,False
+10804,plain,1,9085A,1932,1941,1,False,True
+1081,plain,1,584,1902,1941,1,False,True
+10819,plain,1,8126A,1932,1941,0,False,False
+1082,plain,1,12540,1932,1941,1,False,True
+10821,plain,1,6621,1932,1941,0,False,False
+1083,plain,1,14020,1932,1941,1,False,True
+10830,plain,1,2529,1932,1941,0,False,False
+10841,plain,1,8150A,1932,1941,0,False,False
+10847,plain,1,2007,1932,1941,0,False,False
+1085,plain,1,4507,1932,1941,1,False,True
+1086,plain,2,"408, 14073",1902,1941,3,True,True
+1087,plain,1,9293,1932,1941,0,False,False
+10883,plain,1,14118,1932,1941,0,False,False
+10889,plain,1,9892,1932,1941,1,False,True
+1089,plain,1,8126A,1932,1941,0,False,False
+10892,plain,1,2154,1932,1941,0,False,False
+109,plain,2,"88, 14021B",1880,1941,4,True,True
+10914,plain,1,14012A,1932,1941,0,False,False
+10915,plain,1,14012B,1932,1941,0,False,False
+10916,plain,1,14012C,1932,1941,0,False,False
+10917,plain,1,14012D,1932,1941,1,False,True
+10918,plain,1,14012E,1932,1941,1,False,True
+10925,plain,1,3616A,1932,1941,0,False,False
+10926,plain,1,3616B,1932,1941,0,False,False
+10927,plain,1,3616C,1932,1941,0,False,False
+10929,plain,1,8106,1932,1941,1,False,True
+1093,plain,1,4509,1932,1941,0,False,False
+10930,plain,1,1629A,1932,1941,0,False,False
+10931,plain,1,6620,1932,1941,1,False,True
+10935,plain,1,11009,1932,1941,0,False,False
+10948,plain,1,1600,1932,1941,0,False,False
+10951,plain,1,14008,1932,1941,1,False,True
+10953,plain,2,"14069, 14069A",1932,1941,1,True,True
+1096,plain,1,8003,1932,1941,0,False,False
+10961,plain,1,13334A,1932,1941,0,False,False
+1097,plain,1,4014A,1932,1941,2,False,True
+10981,plain,1,13763,1932,1941,1,False,True
+10986,plain,1,4123A,1932,1941,0,False,False
+10987,plain,1,2111,1932,1941,0,False,False
+1099,plain,1,10270,1932,1941,1,False,True
+10996,plain,1,7166,1932,1941,0,False,False
+10999,plain,1,7086,1932,1941,0,False,False
+11,plain,2,"5, 16",1880,1941,8,True,True
+110 L2,livret,1,23,1880,1941,3,False,True
+1101,plain,1,2120,1932,1941,0,False,False
+11016,plain,1,8149,1932,1941,0,False,False
+11027,plain,1,1643A,1932,1941,0,False,False
+11031,plain,1,9042B,1932,1941,1,False,True
+11052,plain,1,14104,1932,1941,0,False,False
+1107,plain,1,4510B,1932,1941,0,False,False
+11076,plain,1,349,1902,1941,2,False,True
+11077,plain,1,348,1902,1941,3,False,True
+11084,plain,1,7504,1932,1941,0,False,False
+11094,plain,1,9589,1932,1941,0,False,False
+11099,plain,1,9503,1932,1941,0,False,False
+111,plain,1,91,1880,1941,2,False,True
+111 L2,livret,1,45,1880,1941,2,False,True
+1110,plain,1,1064B,1932,1941,0,False,False
+11104,plain,2,"2112, 2112C",1932,1941,0,True,False
+11107,plain,1,13914,1932,1941,0,False,False
+1111,plain,1,405,1902,1941,2,False,True
+1112,plain,1,13894,1932,1941,0,False,False
+11120,plain,1,9541,1932,1941,0,False,False
+1113,plain,1,4154,1932,1941,0,False,False
+11152,plain,1,654A,1934,1941,1,False,True
+11158,plain,1,1603A,1932,1941,0,False,False
+1116,plain,1,287,1902,1941,2,False,True
+11173,plain,1,12723,1932,1941,0,False,False
+11190,plain,1,2540,1932,1941,2,False,True
+11199,plain,1,12895,1932,1941,1,False,True
+112 L2,livret,1,46,1880,1941,2,False,True
+11201,plain,1,12542,1932,1941,1,False,True
+11212,plain,1,2669,1932,1941,1,False,True
+11218,plain,1,5613,1932,1934,0,False,False
+11220,plain,1,6623,1932,1941,1,False,True
+11230,plain,1,11085H,1932,1941,0,False,False
+11239,plain,1,11008,1932,1941,0,False,False
+11241,plain,1,1608,1932,1941,0,False,False
+11249,plain,1,2108,1932,1941,0,False,False
+1125,plain,1,13410,1932,1941,0,False,False
+11253,plain,1,1609,1932,1941,0,False,False
+11266,plain,1,13796,1932,1941,1,False,True
+1127,plain,1,13354,1932,1932,0,False,False
+11272,plain,1,14178,1932,1941,1,False,True
+11273,plain,1,9541A,1932,1941,0,False,False
+1128,plain,1,5015,1932,1941,0,False,False
+11286,plain,1,9552,1932,1941,0,False,False
+1129,plain,2,"10262, 7108F",1932,1941,0,True,False
+11296,plain,1,12545,1932,1932,0,False,False
+11298,plain,1,13526,1932,1941,0,False,False
+113,plain,1,12554A,1932,1934,0,False,False
+113 L2,livret,1,47,1880,1941,3,False,True
+11313,plain,1,12587,1932,1941,0,False,False
+11314,plain,1,6020,1932,1941,0,False,False
+1132,plain,1,9436,1932,1941,2,False,True
+11324,plain,1,2557,1932,1941,0,False,False
+11329,plain,1,3571A,1932,1941,0,False,False
+11330,plain,1,3572,1932,1941,0,False,False
+11331,plain,1,3571,1932,1941,0,False,False
+11338,plain,1,206A,1932,1941,0,False,False
+11339,plain,1,5610,1932,1941,0,False,False
+1134,plain,1,2010,1932,1941,0,False,False
+11369,plain,1,2161,1932,1941,0,False,False
+11375,plain,1,3519,1932,1941,0,False,False
+11394,plain,1,13723,1932,1941,0,False,False
+11399,plain,1,8565,1932,1934,0,False,False
+114,plain,1,363,1902,1941,2,False,True
+114 L2,livret,1,48,1880,1941,2,False,True
+11403,plain,1,1701,1932,1941,0,False,False
+11404,plain,1,13800,1932,1941,0,False,False
+11410,plain,1,1701A,1932,1941,0,False,False
+11413,plain,1,507A,1934,1941,1,False,True
+1142,plain,1,4093,1932,1941,0,False,False
+1144,plain,1,12893,1932,1941,1,False,True
+11458,plain,1,12729,1932,1934,0,False,False
+11461,plain,1,5565,1932,1941,0,False,False
+11465,plain,1,8135,1932,1941,0,False,False
+11475,plain,1,13214,1932,1941,0,False,False
+11484,plain,1,10586,1932,1941,1,False,True
+11485,plain,1,10587,1932,1941,1,False,True
+11486,plain,1,10591,1932,1941,1,False,True
+11489,plain,1,14233,1932,1941,0,False,False
+11490,plain,1,14225A,1932,1941,1,False,True
+11492,plain,1,12139A,1932,1941,0,False,False
+115,plain,1,364,1902,1941,2,False,True
+115 L2,livret,1,49,1880,1941,3,False,True
+11528,plain,1,10589,1932,1941,1,False,True
+11529,plain,1,10590,1932,1941,1,False,True
+11537,plain,1,13057,1932,1941,0,False,False
+11542,plain,1,4066,1932,1941,0,False,False
+11543,plain,1,4510,1932,1941,0,False,False
+11558,plain,1,13364,1932,1941,2,False,True
+1156,plain,1,4077,1932,1941,1,False,True
+11566,plain,1,9122,1932,1941,1,False,True
+11568,plain,1,9055,1932,1941,1,False,True
+11569,plain,1,9054,1932,1941,0,False,False
+1157,plain,2,"14244, 3057A",1932,1941,1,True,True
+11570,plain,1,9053,1932,1941,0,False,False
+1158,plain,1,5671A,1932,1941,1,False,True
+11587,plain,1,7535,1932,1941,0,False,False
+11592,plain,1,496,1902,1941,1,False,True
+116 L1,livret,1,96,1881,1941,6,False,True
+116 L2,livret,1,85,1880,1941,3,False,True
+1160,plain,1,2004,1932,1941,0,False,False
+1161,plain,1,4045,1932,1941,0,False,False
+11611,plain,1,2105,1932,1941,0,False,False
+1162,plain,1,11051,1932,1941,1,False,True
+11622,plain,1,12861,1932,1941,1,False,True
+11623,plain,1,10035A,1932,1941,2,False,True
+11632,plain,1,10035A,1932,1941,2,False,True
+11633,plain,1,5552,1932,1932,0,False,False
+11635,plain,1,5541,1932,1941,1,False,True
+1164,plain,1,5177,1932,1941,0,False,False
+11641,plain,1,12051,1932,1941,2,False,True
+11644,plain,1,4519,1934,1934,0,False,False
+11650,plain,1,14087A,1932,1941,2,False,True
+11654,plain,1,6590B,1934,1941,0,False,False
+11656,plain,1,12155,1932,1941,0,False,False
+1166,plain,1,9362,1932,1941,0,False,False
+11668,plain,1,9587,1932,1941,0,False,False
+11678,plain,1,10550C,1932,1941,0,False,False
+11687,plain,1,5537,1932,1941,0,False,False
+11692,plain,1,10266,1932,1941,1,False,True
+117,plain,1,13908B,1934,1941,1,False,True
+117 L2,livret,1,50,1880,1941,3,False,True
+"117, 165, 157, 187, 166, 210, 209, 177 L3",compound,1,100,1880,1941,5,False,True
+1170,plain,1,9597,1932,1941,0,False,False
+1173,plain,1,515,1902,1941,1,False,True
+11736,plain,1,9329,1932,1932,0,False,False
+11757,plain,1,2106,1932,1941,0,False,False
+11758,plain,1,4070,1932,1941,0,False,False
+11759,plain,1,8015,1932,1941,0,False,False
+11762,plain,1,1091A,1932,1941,0,False,False
+11765,plain,1,12132,1932,1941,0,False,False
+11767,plain,1,14002,1932,1941,0,False,False
+1177,plain,1,14120,1932,1941,0,False,False
+11775,plain,1,1581,1932,1941,0,False,False
+11779,plain,1,4107,1932,1941,0,False,False
+11789,plain,1,14055,1932,1941,0,False,False
+1179,plain,1,8500,1932,1941,1,False,True
+118,plain,1,131,1880,1941,1,False,True
+1180,plain,1,13739A,1932,1941,0,False,False
+11800,plain,1,2661,1932,1941,0,False,False
+11801,plain,1,13757,1932,1941,0,False,False
+11805,plain,1,9565,1932,1941,0,False,False
+11808,plain,1,12134B,1932,1941,0,False,False
+1181,plain,1,13739B,1932,1941,0,False,False
+11815,plain,1,8511A,1932,1941,0,False,False
+11819,plain,1,2636,1932,1941,0,False,False
+11821,plain,1,6515,1932,1941,0,False,False
+11822,plain,1,8033,1932,1941,0,False,False
+11823,plain,1,8036,1932,1941,0,False,False
+1183,plain,1,4018,1932,1941,1,False,True
+1184,plain,1,4019,1932,1941,1,False,True
+11841,plain,1,2556,1932,1941,0,False,False
+11843,plain,1,8036,1932,1941,0,False,False
+11846,plain,1,8090,1932,1941,0,False,False
+11855,plain,1,5061,1932,1941,0,False,False
+11856,plain,1,9990,1932,1941,0,False,False
+11864,plain,1,554A,1934,1941,0,False,False
+11870,plain,1,1529A,1932,1941,0,False,False
+11871,plain,1,1529B,1932,1941,0,False,False
+11872,plain,1,12037,1932,1941,0,False,False
+11879,plain,1,5510,1932,1941,0,False,False
+1188,plain,1,11094,1932,1941,0,False,False
+11887,plain,1,14004,1932,1941,0,False,False
+11895,plain,1,554B,1934,1941,0,False,False
+11896,plain,1,1529,1932,1941,0,False,False
+119,plain,1,3526,1932,1941,1,False,True
+119 L2,livret,1,93,1880,1941,5,False,True
+1190,plain,1,480,1902,1941,2,False,True
+11926,plain,1,3595,1932,1941,0,False,False
+11935,plain,1,6058,1932,1941,0,False,False
+11954,plain,1,13728,1932,1941,0,False,False
+11956,plain,1,9876,1932,1941,1,False,True
+11959,plain,1,5136,1932,1941,0,False,False
+1197,plain,1,9830,1932,1941,0,False,False
+11975,plain,1,1048,1932,1941,0,False,False
+11978,plain,1,5559,1932,1941,0,False,False
+1198,plain,1,10255,1932,1941,0,False,False
+1199,plain,1,10258,1932,1941,1,False,True
+12,plain,2,"365, 4025D",1902,1941,2,True,True
+120,plain,2,"108, 509",1880,1941,4,True,True
+12012,plain,1,5588,1932,1934,0,False,False
+12041,plain,1,4533A,1932,1941,0,False,False
+12042,plain,1,9361,1932,1941,1,False,True
+12044,plain,1,9327,1932,1941,1,False,True
+12057,plain,1,10053,1932,1941,1,False,True
+12059,plain,1,8150,1932,1941,0,False,False
+1206,plain,1,4076,1932,1941,1,False,True
+12061,plain,1,2562,1932,1941,0,False,False
+121,plain,1,99,1880,1941,2,False,True
+121 L3,livret,1,44,1880,1941,3,False,True
+1210,plain,1,4544,1932,1941,0,False,False
+1212,plain,1,7517,1932,1941,0,False,False
+12120,plain,1,14189,1932,1941,1,False,True
+12123,plain,1,4118,1932,1941,0,False,False
+12130,plain,1,5635,1932,1941,0,False,False
+12132,plain,1,14184,1932,1941,0,False,False
+12133,plain,1,12102,1932,1941,1,False,True
+12136,plain,1,2145A,1932,1941,0,False,False
+12137,plain,1,2145B,1932,1941,0,False,False
+12138,plain,1,361,1902,1941,2,False,True
+12145,plain,1,3088,1932,1941,0,False,False
+12146,plain,1,3090,1932,1941,1,False,True
+12148,plain,1,3089,1932,1941,1,False,True
+12151,plain,1,3034,1932,1941,0,False,False
+12158,plain,1,1050,1932,1941,0,False,False
+12181,plain,1,12651,1932,1941,0,False,False
+12184,plain,1,4065,1932,1941,0,False,False
+1219,plain,1,1603,1932,1941,0,False,False
+1220,plain,1,10600,1932,1941,1,False,True
+12235,plain,1,10526,1932,1941,1,False,True
+12236,plain,1,10525,1932,1941,0,False,False
+12238,plain,1,10522A,1932,1932,0,False,False
+12239,plain,1,10520A,1932,1932,0,False,False
+12240,plain,1,10521,1932,1941,1,False,True
+12241,plain,1,10521A,1932,1941,0,False,False
+12242,plain,1,10522,1932,1941,1,False,True
+12243,plain,1,10520,1932,1941,0,False,False
+12244,plain,1,10519,1932,1941,0,False,False
+12245,plain,1,10518A,1932,1941,0,False,False
+12246,plain,1,10518,1932,1941,0,False,False
+12247,plain,1,10583A,1932,1941,1,False,True
+12248,plain,1,10583,1932,1941,1,False,True
+12272,plain,1,342,1902,1941,1,False,True
+12286,plain,1,8063,1932,1941,0,False,False
+123,plain,1,3522,1932,1941,0,False,False
+1231,plain,1,2148,1932,1941,0,False,False
+12316,plain,1,13224,1932,1941,1,False,True
+1232,plain,1,442,1902,1941,1,False,True
+1233,plain,2,"2587, 2587B",1932,1941,1,True,True
+12330,plain,1,10021,1932,1941,0,False,False
+1234,plain,1,5165,1932,1941,0,False,False
+12347,plain,1,5640,1932,1941,0,False,False
+1235,plain,1,14249,1932,1941,2,False,True
+1236,plain,1,360,1902,1941,2,False,True
+12369,plain,1,8593,1932,1941,2,False,True
+1237,plain,1,11121,1932,1941,1,False,True
+1238,plain,1,9691,1932,1941,0,False,False
+1239,plain,1,9245,1932,1941,0,False,False
+12391,plain,1,12811,1932,1941,1,False,True
+124,plain,1,156,1880,1941,4,False,True
+1240,plain,1,11080B,1932,1941,1,False,True
+12410,plain,1,10049,1932,1941,0,False,False
+1242,plain,1,4017A,1932,1941,1,False,True
+12431,plain,1,13762,1932,1941,0,False,False
+12458,plain,1,6035,1932,1941,0,False,False
+12461,plain,1,13964,1932,1941,0,False,False
+12462,plain,1,13965,1932,1941,0,False,False
+12466,plain,1,12614,1932,1941,0,False,False
+12468,plain,1,9094,1932,1941,0,False,False
+1247,plain,1,4145,1932,1941,0,False,False
+12475,plain,1,12671,1932,1941,0,False,False
+1248,plain,1,4146,1932,1941,1,False,True
+12485,plain,1,12649,1932,1941,0,False,False
+12500,plain,1,12757,1932,1941,0,False,False
+12526,plain,1,13565,1932,1941,0,False,False
+12528,plain,1,1631,1932,1941,1,False,True
+12533,plain,1,5084A,1932,1941,0,False,False
+12540,plain,1,5592,1932,1941,2,False,True
+12571,plain,1,9332,1932,1941,0,False,False
+1258,plain,1,5008,1932,1941,0,False,False
+12588,plain,1,8561A,1932,1941,0,False,False
+1259,plain,1,9932,1932,1941,0,False,False
+12598,plain,1,12705,1932,1941,0,False,False
+1260,plain,1,10564,1932,1941,2,False,True
+12601,plain,1,3139A,1932,1941,0,False,False
+12602,plain,1,3142A,1932,1941,0,False,False
+12604,plain,1,8069A,1932,1941,0,False,False
+12605,plain,1,8069B,1932,1941,0,False,False
+12609,plain,1,5583A,1932,1941,0,False,False
+1261,plain,1,7183,1932,1941,0,False,False
+12613,plain,1,2020,1932,1941,1,False,True
+1262,plain,1,13738C,1932,1941,1,False,True
+12639,plain,1,8132,1932,1941,0,False,False
+12646,plain,1,8062A,1932,1941,1,False,True
+12648,plain,1,1034A,1932,1941,0,False,False
+12655,plain,1,3056B,1932,1941,0,False,False
+12660,plain,1,6017,1932,1941,0,False,False
+12662,plain,1,8117A,1932,1941,0,False,False
+12678,plain,1,9999A,1932,1941,0,False,False
+12679,plain,1,9998,1932,1941,1,False,True
+12686,plain,1,493,1902,1941,3,False,True
+12696,plain,1,218,1902,1941,1,False,True
+127,plain,1,3636,1932,1941,0,False,False
+127 L3,livret,1,103,1880,1941,2,False,True
+12715,plain,1,2653,1932,1941,2,False,True
+1273,plain,1,5183,1932,1941,0,False,False
+12733,plain,1,14199,1932,1941,1,False,True
+12734,plain,1,14225B,1932,1941,1,False,True
+12738,plain,1,12650,1932,1941,0,False,False
+12739,plain,1,8170,1932,1941,1,False,True
+12771,plain,1,205A,1934,1941,1,False,True
+12772,plain,1,205B,1934,1941,1,False,True
+12773,plain,1,205C,1934,1941,1,False,True
+12774,plain,1,205D,1934,1941,1,False,True
+12781,plain,1,265,1902,1941,2,False,True
+128,plain,1,3636A,1932,1941,0,False,False
+12811,plain,1,9924,1932,1941,0,False,False
+12850,plain,1,6019,1932,1941,0,False,False
+12852,plain,1,6016,1932,1941,0,False,False
+12861,plain,1,7149,1932,1941,0,False,False
+12877,plain,1,12011,1932,1941,0,False,False
+12879,plain,1,5590,1932,1941,0,False,False
+12880,plain,1,9769,1932,1941,0,False,False
+12890,plain,1,13147E,1932,1941,2,False,True
+12891,plain,1,13147F,1932,1941,2,False,True
+12892,plain,1,13147G,1932,1941,2,False,True
+12893,plain,1,13147H,1932,1941,0,False,False
+129,plain,6,"150, 159, 160, 162, 164, 171",1880,1941,25,True,True
+12916,plain,1,2590,1932,1941,0,False,False
+12919,plain,1,14215,1932,1941,0,False,False
+12935,plain,1,12579A,1932,1934,0,False,False
+12938,plain,1,10038,1932,1941,0,False,False
+12942,plain,1,5623A,1932,1941,0,False,False
+12947,plain,1,5084C,1932,1941,0,False,False
+12958,plain,1,12668A,1932,1934,0,False,False
+12959,plain,1,13334B,1934,1941,0,False,False
+12977,plain,1,4083C,1932,1941,0,False,False
+130,plain,2,"11018, 11019",1932,1941,0,True,False
+130 L2,livret,1,94,1880,1941,5,False,True
+130 L3,livret,1,122,1880,1941,3,False,True
+13027,plain,1,13867,1932,1941,1,False,True
+1303,plain,1,6611,1932,1941,0,False,False
+13032,plain,1,13337,1932,1941,0,False,False
+13036,plain,1,13259A,1932,1941,1,False,True
+13040,plain,1,12056,1932,1941,0,False,False
+1305,plain,1,1027,1932,1941,0,False,False
+13058,plain,1,498A,1934,1941,0,False,False
+1306,plain,1,1027A,1932,1941,0,False,False
+1307,plain,1,6619,1932,1941,1,False,True
+13081,plain,1,3556,1932,1941,0,False,False
+13082,plain,1,9108,1932,1941,0,False,False
+1309,plain,1,6635,1932,1941,1,False,True
+131,plain,1,5500,1932,1941,0,False,False
+1310,plain,1,6670,1932,1941,0,False,False
+13106,plain,1,12846,1932,1941,0,False,False
+13107,plain,1,12707A,1932,1934,0,False,False
+13110,plain,1,9356,1932,1941,1,False,True
+13111,plain,1,9347,1932,1941,1,False,True
+13112,plain,1,9866A,1932,1941,0,False,False
+13113,plain,1,9295,1932,1941,1,False,True
+13114,plain,1,9281A,1932,1941,0,False,False
+1312,plain,1,9677B,1932,1941,0,False,False
+13126,plain,1,11049,1932,1941,2,False,True
+13127,plain,1,5650B,1932,1941,0,False,False
+1313,plain,1,7188,1932,1941,0,False,False
+1314,plain,1,11062,1932,1941,0,False,False
+13146,plain,1,12626,1932,1941,0,False,False
+13147,plain,1,9845B,1932,1941,0,False,False
+1315,plain,1,11083A,1932,1941,2,False,True
+13155,plain,1,3615,1932,1941,0,False,False
+13165,plain,1,3606,1932,1941,0,False,False
+13167,plain,1,9801,1932,1941,1,False,True
+1317,plain,1,7190,1932,1941,0,False,False
+13175,plain,1,14190,1932,1941,0,False,False
+1318,plain,1,12901,1932,1941,0,False,False
+13196,plain,1,14274,1932,1941,0,False,False
+132,plain,1,5500A,1932,1941,0,False,False
+132 L2,livret,1,139,1880,1941,2,False,True
+1320,plain,1,2166,1932,1941,0,False,False
+13202,plain,1,8599,1932,1941,0,False,False
+1321,plain,1,11085B,1932,1941,0,False,False
+1323,plain,1,11085D,1932,1941,1,False,True
+13245,plain,1,13909,1932,1941,0,False,False
+1325,plain,1,11085F,1932,1941,2,False,True
+13251,plain,1,5136B,1932,1941,0,False,False
+13252,plain,1,5136A,1932,1941,0,False,False
+13256,plain,1,1722A,1932,1941,0,False,False
+13257,plain,1,1724A,1932,1941,1,False,True
+13258,plain,1,1723A,1934,1934,0,False,False
+13259,plain,1,1716A,1932,1941,0,False,False
+13265,plain,1,1013A,1932,1941,1,False,True
+13276,plain,1,9676,1932,1941,0,False,False
+1328,plain,1,11085E,1932,1941,1,False,True
+13285,plain,1,7154,1932,1941,1,False,True
+1329,plain,1,7089,1932,1941,0,False,False
+133 L2,livret,4,"140, 153, 168, 170",1880,1941,3,True,True
+13302,plain,1,1071,1932,1941,0,False,False
+13303,plain,1,1072,1934,1934,0,False,False
+1331,plain,1,7184,1932,1941,0,False,False
+13311,plain,2,"12132A, 13132A",1932,1941,0,True,False
+1332,plain,1,13706B,1932,1941,0,False,False
+13321,plain,1,2679A,1932,1941,0,False,False
+1333,plain,1,13706A,1932,1941,0,False,False
+13344,plain,1,14072A,1932,1941,2,False,True
+1335,plain,1,6634,1932,1941,1,False,True
+1336,plain,1,9286,1932,1941,1,False,True
+13362,plain,1,12743,1932,1941,0,False,False
+13366,plain,1,8115A,1932,1941,0,False,False
+1338,plain,1,2085,1932,1941,0,False,False
+1339,plain,1,2087,1932,1941,0,False,False
+13397,plain,1,14051A,1932,1941,1,False,True
+134 L2,livret,1,114,1880,1908,4,False,True
+13404,plain,1,13690,1932,1941,0,False,False
+1341,plain,1,7622,1932,1941,1,False,True
+13412,plain,1,3591C,1932,1941,0,False,False
+13413,plain,1,3591B,1932,1941,1,False,True
+13414,plain,1,3591,1932,1941,1,False,True
+1344,plain,1,2084,1932,1941,0,False,False
+13447,plain,1,8028A,1932,1941,0,False,False
+13448,plain,1,8028B,1932,1941,0,False,False
+1345,plain,1,7091A,1932,1941,0,False,False
+1346,plain,1,7091B,1932,1941,0,False,False
+1347,plain,1,7091C,1932,1941,1,False,True
+13470,plain,1,12707,1932,1941,0,False,False
+13478,plain,1,10523,1932,1941,1,False,True
+13486,plain,1,8572,1932,1941,0,False,False
+1349,plain,1,7091E,1932,1941,0,False,False
+13490,plain,1,5642,1932,1941,1,False,True
+13491,plain,1,6055,1932,1941,0,False,False
+1350,plain,1,7091F,1932,1941,0,False,False
+13503,plain,1,14087C,1932,1941,0,False,False
+13506,plain,1,8043A,1932,1941,0,False,False
+1351,plain,1,7091G,1932,1941,0,False,False
+13520,plain,1,12013G,1932,1941,0,False,False
+13528,plain,1,7130,1932,1941,0,False,False
+1353,plain,1,9534C,1932,1941,0,False,False
+13532,plain,1,6666,1932,1941,0,False,False
+1354,plain,1,9533,1932,1941,0,False,False
+1355,plain,1,9534B,1932,1941,1,False,True
+1357,plain,1,9535,1932,1941,0,False,False
+13578,plain,1,14037A,1932,1941,0,False,False
+1358,plain,1,12515,1932,1941,0,False,False
+13586,plain,1,10072,1932,1941,1,False,True
+13587,plain,1,9108A,1932,1941,0,False,False
+13588,plain,1,9108B,1932,1941,0,False,False
+13589,plain,1,9108M,1932,1934,0,False,False
+1359,plain,1,2546,1932,1941,0,False,False
+13590,plain,1,9108C,1932,1941,1,False,True
+13601,plain,1,5619A,1932,1934,1,False,True
+13605,plain,1,9501,1932,1941,0,False,False
+13606,plain,1,12871A,1932,1941,0,False,False
+13607,plain,1,12854,1932,1941,2,False,True
+13610,plain,1,13240,1932,1941,1,False,True
+13615,plain,1,14237A,1932,1941,0,False,False
+13640,plain,1,14119,1932,1941,0,False,False
+13641,plain,1,1513,1932,1941,0,False,False
+13661,plain,1,11039A,1932,1941,0,False,False
+13662,plain,1,11039B,1932,1941,0,False,False
+13663,plain,1,11039C,1932,1941,0,False,False
+13664,plain,1,11039D,1932,1941,0,False,False
+13668,plain,1,13889,1932,1941,1,False,True
+13669,plain,1,4162,1932,1941,0,False,False
+13671,plain,1,4164,1932,1941,0,False,False
+13672,plain,1,4160,1932,1941,0,False,False
+13675,plain,1,3615A,1932,1941,0,False,False
+13676,plain,1,3615B,1932,1941,0,False,False
+1369,plain,1,4089A,1932,1941,2,False,True
+137,plain,1,137,1877,1941,4,False,True
+1370,plain,1,4512A,1932,1941,0,False,False
+13700,plain,1,14167,1932,1941,2,False,True
+1371,plain,1,4512C,1932,1941,1,False,True
+13716,plain,1,13565A,1932,1941,0,False,False
+13717,plain,1,5581,1932,1941,2,False,True
+1372,plain,1,4512D,1932,1941,0,False,False
+13722,plain,1,13505,1932,1941,0,False,False
+13723,plain,1,13333A,1932,1941,0,False,False
+1373,plain,1,4512E,1932,1941,0,False,False
+13731,plain,1,4161,1932,1941,0,False,False
+13732,plain,1,4165,1932,1941,0,False,False
+13733,plain,1,4156,1932,1941,0,False,False
+13734,plain,1,1662,1932,1941,0,False,False
+1374,plain,1,4512F,1932,1941,1,False,True
+13753,plain,2,"13193B, 14193B",1932,1941,2,True,True
+1376,plain,1,4508F,1932,1941,0,False,False
+13761,plain,1,13851D,1932,1941,1,False,True
+1377,plain,1,4508E,1932,1941,0,False,False
+13773,plain,1,9282A,1932,1941,0,False,False
+13774,plain,1,9282,1932,1941,0,False,False
+1378,plain,1,4508D,1932,1941,0,False,False
+13788,plain,1,12667,1932,1941,2,False,True
+13789,plain,2,"5580, 5581",1932,1941,2,True,True
+1379,plain,1,4508C,1932,1941,0,False,False
+1380,plain,1,4508B,1932,1941,0,False,False
+13806,plain,2,"12844, 12844A",1932,1941,2,True,True
+1381,plain,1,4508A,1932,1941,1,False,True
+13811,plain,1,12708A,1932,1934,0,False,False
+1382,plain,1,3067,1932,1941,0,False,False
+13834,plain,1,8189,1932,1941,1,False,True
+1384,plain,1,10550A,1932,1941,0,False,False
+13841,plain,1,2112B,1932,1941,1,False,True
+13842,plain,1,13220,1932,1941,0,False,False
+1385,plain,1,10549,1932,1941,0,False,False
+1386,plain,1,10549A,1932,1941,2,False,True
+13877,plain,1,11021A,1934,1941,1,False,True
+13878,plain,1,11021B,1934,1941,1,False,True
+13879,plain,1,11021C,1934,1941,1,False,True
+1388,plain,1,10547,1932,1941,0,False,False
+13885,plain,1,1707A,1932,1941,1,False,True
+1389,plain,1,10572A,1932,1941,0,False,False
+1390,plain,2,"10572, 10592",1932,1941,3,True,True
+1391,plain,1,10534,1932,1941,0,False,False
+1392,plain,1,2162,1932,1941,0,False,False
+13920,plain,1,14021D,1934,1941,1,False,True
+13931,plain,1,9363,1932,1941,1,False,True
+13933,plain,1,14069,1932,1941,1,False,True
+13934,plain,1,712,1902,1941,3,False,True
+13940,plain,1,5556,1932,1941,1,False,True
+13947,plain,2,"13112, 13111M",1932,1941,2,True,True
+1395,plain,1,9837,1932,1941,0,False,False
+13976,plain,1,4517D,1932,1941,1,False,True
+13977,plain,1,8132A,1934,1941,0,False,False
+13979,plain,1,10258,1932,1941,1,False,True
+13987,plain,1,4074,1932,1941,2,False,True
+13988,plain,1,13213,1932,1941,2,False,True
+13989,plain,1,5621,1932,1941,1,False,True
+13990,plain,1,11102,1932,1941,1,False,True
+13991,plain,1,11101,1932,1941,1,False,True
+13996,plain,1,12710,1932,1941,2,False,True
+13999,plain,1,12707B,1932,1934,1,False,True
+140,plain,1,4027,1932,1941,2,False,True
+140 L2,livret,1,30,1880,1941,3,False,True
+1400,plain,1,9422,1932,1941,0,False,False
+14000,plain,1,12579,1932,1941,2,False,True
+1401,plain,1,9380,1932,1941,1,False,True
+14012,plain,1,13324,1932,1941,0,False,False
+14014,plain,1,13883,1934,1941,1,False,True
+1402,plain,1,4511,1932,1941,0,False,False
+14027,plain,1,13908,1932,1941,1,False,True
+14029,plain,1,2155A,1941,1941,0,False,False
+1403,plain,1,4539,1934,1941,0,False,False
+14035,plain,1,13892,1932,1941,1,False,True
+14036,plain,1,13851,1932,1941,1,False,True
+14037,plain,1,13882,1932,1941,1,False,True
+14038,plain,1,13891,1932,1941,1,False,True
+14039,plain,1,13850,1932,1941,1,False,True
+14058,plain,1,12132B,1941,1941,0,False,False
+14059,plain,1,12132C,1941,1941,0,False,False
+14060,plain,1,13345,1932,1941,2,False,True
+14073,plain,1,12517,1932,1941,1,False,True
+14074,plain,1,12772,1932,1941,1,False,True
+1409,plain,1,7180,1932,1941,0,False,False
+14094,plain,1,12773,1932,1941,2,False,True
+14101,plain,1,595,1902,1941,3,False,True
+1411,plain,1,2589,1932,1941,0,False,False
+14118,plain,1,8504,1932,1941,1,False,True
+1412,plain,1,12900,1932,1941,0,False,False
+14121,plain,1,14218,1932,1941,1,False,True
+14122,plain,1,14218A,1941,1941,0,False,False
+14123,plain,1,14218B,1941,1941,0,False,False
+14124,plain,1,14218C,1941,1941,0,False,False
+14125,plain,1,14218D,1941,1941,0,False,False
+14126,plain,1,14218E,1941,1941,0,False,False
+14127,plain,1,14218F,1941,1941,0,False,False
+14128,plain,1,14218G,1941,1941,0,False,False
+14129,plain,1,14218H,1941,1941,0,False,False
+1413,plain,1,4082B,1932,1941,1,False,True
+14130,plain,1,14218I,1941,1941,0,False,False
+14131,plain,1,14218J,1941,1941,0,False,False
+14132,plain,1,14218K,1941,1941,0,False,False
+14133,plain,1,14218L,1941,1941,0,False,False
+14134,plain,1,14218N,1941,1941,0,False,False
+14135,plain,1,14218O,1941,1941,0,False,False
+14136,plain,1,14218P,1941,1941,0,False,False
+14137,plain,1,14218Q,1941,1941,0,False,False
+14138,plain,1,14218R,1941,1941,0,False,False
+14139,plain,1,14218S,1941,1941,0,False,False
+14140,plain,1,14218T,1941,1941,0,False,False
+14141,plain,1,14218U,1941,1941,0,False,False
+14142,plain,1,14218V,1941,1941,0,False,False
+14143,plain,1,14218W,1941,1941,0,False,False
+14144,plain,1,14218X,1941,1941,0,False,False
+14145,plain,1,14218Y,1941,1941,0,False,False
+14146,plain,1,14218Z,1941,1941,0,False,False
+14147,plain,1,14217,1941,1941,0,False,False
+14148,plain,1,14217A,1941,1941,0,False,False
+14149,plain,1,14217B,1941,1941,0,False,False
+1415,plain,1,8575,1932,1941,0,False,False
+14150,plain,1,14217C,1941,1941,0,False,False
+14151,plain,1,14217D,1941,1941,0,False,False
+14152,plain,1,14217E,1941,1941,0,False,False
+14153,plain,1,14217F,1941,1941,0,False,False
+14154,plain,1,14217G,1941,1941,0,False,False
+14155,plain,1,14217H,1941,1941,0,False,False
+14159,plain,1,10557,1932,1941,1,False,True
+1416,plain,1,1614B,1932,1941,0,False,False
+14162,plain,1,2148,1932,1941,0,False,False
+1417,plain,1,1614A,1932,1941,1,False,True
+14177,plain,1,4512B,1932,1941,2,False,True
+14178,plain,1,8501,1932,1941,1,False,True
+1418,plain,1,9504,1932,1941,0,False,False
+14183,plain,1,13344,1932,1941,2,False,True
+14193,plain,1,13276C,1932,1941,1,False,True
+14194,plain,1,8084A,1932,1941,1,False,True
+142,plain,2,"63, 104",1880,1941,4,True,True
+1420,plain,1,7507,1932,1941,1,False,True
+1421,plain,1,11102,1932,1941,1,False,True
+1422,plain,1,4082E,1932,1941,0,False,False
+1423,plain,1,4513B,1932,1941,0,False,False
+1424,plain,1,4513C,1932,1941,0,False,False
+1425,plain,1,4513D,1932,1941,0,False,False
+1426,plain,1,4513E,1932,1941,0,False,False
+1427,plain,1,4513F,1932,1941,0,False,False
+1428,plain,1,4513G,1932,1941,0,False,False
+1429,plain,1,4513H,1932,1941,0,False,False
+1430,plain,2,"4513I, 4513L",1932,1941,1,True,True
+1431,plain,1,4513J,1932,1941,0,False,False
+1432,plain,1,4513K,1932,1941,0,False,False
+1433,plain,1,4513L,1932,1941,1,False,True
+1436,plain,1,2034,1932,1941,1,False,True
+1437,plain,1,2033,1932,1941,1,False,True
+144,plain,4,"64, 65, 66, 67",1880,1941,4,True,True
+144 L2,livret,1,174,1880,1941,3,False,True
+1440,plain,1,7093,1932,1941,0,False,False
+1445,plain,2,"2147, 13073",1932,1941,1,True,True
+1447,plain,1,2146A,1932,1941,0,False,False
+145 L2,livret,1,179,1880,1941,5,False,True
+1454,plain,1,11083,1932,1941,0,False,False
+1455,plain,1,6059,1932,1941,0,False,False
+1459,plain,1,3098,1934,1941,0,False,False
+1460,plain,2,"3105, 3106",1932,1941,0,True,False
+1462,plain,1,7155,1932,1941,1,False,True
+1465,plain,1,11079,1932,1941,0,False,False
+147,plain,1,87,1880,1941,4,False,True
+1477,plain,1,6083A,1932,1941,0,False,False
+1478,plain,1,4063,1932,1941,1,False,True
+1480,plain,1,5629,1932,1941,0,False,False
+1482,plain,1,4083D,1932,1941,1,False,True
+1486,plain,1,4142A,1932,1941,0,False,False
+1487,plain,1,4142B,1932,1941,0,False,False
+1488,plain,1,1611,1932,1941,0,False,False
+1494,plain,2,"3092, 3093",1932,1941,0,True,False
+1498,plain,1,7657,1932,1941,0,False,False
+1499,plain,1,7503,1932,1941,0,False,False
+150,plain,1,51,1880,1941,4,False,True
+1500,plain,1,7501,1932,1941,0,False,False
+1501,plain,2,"12628, 13032A",1932,1941,0,True,False
+1503,plain,1,3621,1932,1941,0,False,False
+1504,plain,1,3534,1941,1941,0,False,False
+1506,plain,1,3536,1932,1941,0,False,False
+"151, 152 L2",compound,1,81,1880,1941,1,False,True
+1510,plain,1,4081,1932,1941,0,False,False
+1512,plain,1,254,1902,1941,1,False,True
+1513,plain,1,8534B,1932,1941,1,False,True
+1514,plain,1,8538,1932,1941,2,False,True
+1515,plain,1,8534A,1932,1941,1,False,True
+1516,plain,1,2088,1934,1941,0,False,False
+1518,plain,1,10556,1932,1941,0,False,False
+1522,plain,1,6602,1932,1941,0,False,False
+1524,plain,1,9499,1932,1941,0,False,False
+1525,plain,1,13283,1932,1941,0,False,False
+1526,plain,1,13324,1932,1941,0,False,False
+1530,plain,1,10563,1932,1941,0,False,False
+1531,plain,1,7126,1932,1941,0,False,False
+1532,plain,1,9672A,1932,1941,0,False,False
+1533,plain,1,9672,1932,1941,0,False,False
+1534,plain,1,9670,1932,1941,0,False,False
+1535,plain,1,9598,1932,1941,0,False,False
+1536,plain,1,9602,1932,1941,0,False,False
+1537,plain,1,9681,1932,1941,0,False,False
+1539,plain,1,12889,1932,1941,1,False,True
+"154, 113",compound,1,175,1880,1941,2,False,True
+1540,plain,1,13211,1932,1941,0,False,False
+1545,plain,1,13101A,1932,1941,0,False,False
+1546,plain,1,3623,1932,1934,0,False,False
+1547,plain,1,2052,1932,1941,0,False,False
+155,plain,1,97,1880,1941,2,False,True
+1550,plain,1,13605,1932,1941,1,False,True
+1552,plain,1,1559A,1932,1941,0,False,False
+1553,plain,1,699,1902,1941,1,False,True
+1554,plain,1,1093A,1932,1941,0,False,False
+1555,plain,3,"4523, 4524, 4523A",1932,1941,0,True,False
+1557,plain,1,2069,1932,1941,0,False,False
+1558,plain,2,"9249, 9250B",1932,1941,1,True,True
+1559,plain,1,13021,1932,1941,0,False,False
+156 L2,livret,1,34,1880,1941,6,False,True
+1560,plain,1,4080,1932,1941,1,False,True
+1561,plain,1,3641,1932,1941,0,False,False
+1564,plain,1,3623,1932,1934,0,False,False
+1567,plain,1,2553,1932,1941,0,False,False
+1569,plain,1,6582,1932,1941,0,False,False
+1570,plain,1,13228B,1932,1941,0,False,False
+1571,plain,2,"10545, 13228C",1932,1941,0,True,False
+1572,plain,1,10543A,1932,1941,0,False,False
+1573,plain,1,13058,1932,1941,1,False,True
+1576,plain,1,9114,1932,1941,1,False,True
+1578,plain,1,2651,1932,1941,0,False,False
+1579,plain,1,6631,1932,1941,1,False,True
+1580,plain,1,6630,1932,1941,1,False,True
+1582,plain,1,5062,1932,1941,0,False,False
+1583,plain,1,3536A,1932,1941,0,False,False
+1584,plain,1,5086,1932,1941,0,False,False
+1585,plain,1,9945,1932,1941,0,False,False
+1587,plain,1,2683,1932,1941,0,False,False
+1588,plain,1,3010,1932,1941,0,False,False
+159,plain,1,25,1880,1941,1,False,True
+1591,plain,1,9618,1932,1941,2,False,True
+1592,plain,1,9840,1932,1941,0,False,False
+1593,plain,1,2100A,1932,1941,0,False,False
+1595,plain,2,"2100A, 2100C",1932,1941,1,True,True
+1596,plain,1,10563A,1932,1941,0,False,False
+1599,plain,1,2649A,1932,1941,0,False,False
+1600,plain,1,2108A,1932,1941,0,False,False
+1603,plain,1,4085,1932,1941,0,False,False
+1605,plain,1,8002,1932,1941,0,False,False
+1610,plain,1,1100A,1932,1941,2,False,True
+1611,plain,1,1101,1932,1941,0,False,False
+1612,plain,1,2140,1932,1941,0,False,False
+1614,plain,1,2164,1932,1941,0,False,False
+1615,plain,1,2625A,1932,1941,0,False,False
+1616,plain,1,9474,1932,1941,0,False,False
+1619,plain,1,297,1902,1941,3,False,True
+162,plain,1,102,1880,1941,2,False,True
+1620,plain,1,9840A,1932,1941,0,False,False
+1621,plain,1,12753A,1932,1934,0,False,False
+1622,plain,1,12753B,1932,1934,0,False,False
+1623,plain,1,12746,1932,1941,1,False,True
+1626,plain,1,5158,1932,1941,0,False,False
+1627,plain,1,6502,1932,1934,0,False,False
+163,plain,2,"3131, 10034",1932,1941,1,True,True
+1630,plain,1,2649B,1932,1941,0,False,False
+1631,plain,2,"11096, 12777",1932,1941,0,True,False
+1632,plain,1,5182,1932,1941,0,False,False
+1633,plain,1,5172,1932,1941,0,False,False
+1638,plain,1,2582,1932,1941,0,False,False
+1639,plain,1,9984,1932,1941,0,False,False
+164,plain,2,"9127, 9776",1932,1941,1,True,True
+164 L3,livret,2,"188, 189",1880,1941,6,True,True
+1640,plain,1,12681A,1932,1934,0,False,False
+1642,plain,1,12681B,1932,1934,0,False,False
+1643,plain,1,9243,1932,1941,1,False,True
+1647,plain,1,2029,1932,1941,0,False,False
+1648,plain,1,2558,1932,1941,1,False,True
+165,plain,2,"13112, 11009A",1932,1941,1,True,True
+1651,plain,1,13928,1932,1941,1,False,True
+1652,plain,1,5549A,1932,1941,0,False,False
+1653,plain,1,5549,1932,1941,0,False,False
+1654,plain,1,2544,1932,1941,0,False,False
+1655,plain,1,9602A,1932,1941,0,False,False
+1659,plain,1,9291,1932,1941,0,False,False
+165_2e,child_letter,1,165,1877,1941,3,False,True
+166,plain,1,13206,1932,1941,0,False,False
+166 L1,livret,1,98,1881,1941,6,False,True
+1660,plain,1,9519,1932,1941,1,False,True
+1661,plain,1,10259,1932,1941,0,False,False
+1664,plain,1,1096,1932,1941,0,False,False
+1665,plain,1,4084,1932,1941,0,False,False
+1666,plain,1,4552,1932,1941,1,False,True
+1667,plain,2,"13056, 13156",1932,1941,2,True,True
+1668,plain,1,13851B,1932,1941,0,False,False
+1669,plain,1,1585,1932,1941,0,False,False
+167,plain,2,"669, 13392",1902,1941,2,True,True
+1671,plain,1,13851,1932,1941,1,False,True
+1674,plain,1,1554,1932,1941,0,False,False
+1675,plain,1,2518,1932,1941,0,False,False
+1677,plain,1,2131,1932,1941,0,False,False
+1679,plain,1,4561,1932,1941,1,False,True
+168,plain,3,"685, 686, 13204",1902,1941,5,True,True
+1680,plain,2,"6083B, 6084A",1932,1941,1,True,True
+1683,plain,1,13216,1932,1941,1,False,True
+1685,plain,1,4566,1932,1941,1,False,True
+1686,plain,1,3046A,1932,1941,0,False,False
+1689,plain,1,4049,1932,1941,0,False,False
+169,plain,1,13209,1932,1941,0,False,False
+1690,plain,1,3076,1932,1941,0,False,False
+1692,plain,1,4051,1932,1941,0,False,False
+1694,plain,1,9619A,1932,1941,0,False,False
+1697,plain,1,2089,1932,1941,0,False,False
+1699,plain,1,1667,1932,1941,0,False,False
+17,plain,1,4000A,1932,1941,1,False,True
+170,plain,3,"6519, 13405, 5671B",1932,1941,1,True,True
+1701,plain,2,"195, 13782",1902,1941,3,True,True
+1702,plain,1,13789,1932,1941,0,False,False
+1705,plain,1,4004,1932,1941,0,False,False
+171,plain,3,"95, 13208, 6518M",1880,1941,2,True,True
+1710,plain,1,3610A,1932,1941,0,False,False
+1712,plain,1,194,1902,1941,2,False,True
+1713,plain,2,"198, 199",1902,1941,5,True,True
+1716,plain,1,1098B,1932,1941,2,False,True
+172,plain,2,"68, 13203",1880,1941,3,True,True
+172 L2,livret,1,183,1880,1941,2,False,True
+1720,plain,1,3152,1932,1941,0,False,False
+1721,plain,1,2025A,1932,1941,0,False,False
+1722,plain,1,2507A,1932,1941,2,False,True
+1723,plain,1,1093B,1932,1941,0,False,False
+1724,plain,1,5180C,1932,1941,0,False,False
+1725,plain,1,5180,1932,1941,0,False,False
+1726,plain,1,13226,1932,1941,0,False,False
+1728,plain,1,2568A,1932,1941,0,False,False
+1729,plain,1,2568B,1932,1941,0,False,False
+173,plain,1,13205,1932,1941,0,False,False
+1730,plain,2,"414, 1582",1902,1941,1,True,True
+1735,plain,1,1041,1932,1941,0,False,False
+1736,plain,1,13276,1932,1941,0,False,False
+174,plain,1,9133,1932,1941,0,False,False
+174 L2,livret,2,"105, 106",1880,1941,4,True,True
+1741,plain,1,4088A,1932,1941,1,False,True
+1742,plain,1,4089,1932,1941,0,False,False
+1743,plain,1,5180B,1932,1941,0,False,False
+1744,plain,1,1614,1932,1941,0,False,False
+1747,plain,1,10200,1932,1941,1,False,True
+1749,plain,2,"432, 11106",1902,1941,3,True,True
+175,plain,1,8525,1932,1941,0,False,False
+1758,plain,2,"9357B, 9358B",1932,1941,1,True,True
+176,plain,1,372,1902,1941,2,False,True
+176 L3,livret,1,161,1880,1908,2,False,True
+177-178,compound,1,681,1902,1941,3,False,True
+1770,plain,1,6648A,1932,1941,0,False,False
+1771,plain,1,6656,1932,1941,0,False,False
+1772,plain,1,10519A,1932,1941,0,False,False
+1773,plain,1,5000,1932,1941,0,False,False
+1774,plain,1,5000A,1932,1941,0,False,False
+178,plain,2,"1000, 3503",1932,1941,2,True,True
+1780,plain,1,9994A,1932,1941,0,False,False
+1782,plain,1,1525,1932,1941,0,False,False
+1784,plain,1,13152,1932,1941,1,False,True
+1786,plain,2,"2042, 12764",1932,1941,0,True,False
+1787,plain,1,6517,1932,1941,0,False,False
+1788,plain,1,10261,1932,1941,0,False,False
+1789,plain,1,13255,1932,1941,0,False,False
+179,plain,1,3509,1932,1941,0,False,False
+179 L3,livret,1,26,1880,1941,1,False,True
+1790,plain,1,13420,1932,1941,0,False,False
+1792,plain,1,2538,1932,1941,0,False,False
+1794,plain,1,2065,1932,1941,0,False,False
+1795,plain,1,2063,1932,1941,0,False,False
+18,plain,3,"698, 4074, 11085G",1902,1941,6,True,True
+180,plain,2,"3505, 682A",1932,1941,1,True,True
+180 L3,livret,1,74,1880,1941,0,False,False
+1802,plain,1,10229,1932,1941,1,False,True
+1803,plain,1,7543,1932,1941,0,False,False
+1804,plain,1,3146,1932,1941,0,False,False
+1805,plain,1,9475,1932,1941,1,False,True
+1806,plain,1,9473,1932,1941,1,False,True
+1807,plain,1,2680,1932,1941,0,False,False
+1808,plain,1,2548,1932,1941,0,False,False
+181,plain,1,5671A,1932,1941,1,False,True
+181 L3,livret,2,"75, 75A",1880,1941,2,True,True
+1811,plain,1,207,1902,1941,3,False,True
+1813,plain,1,13615,1932,1941,0,False,False
+1816,plain,1,13847,1932,1941,0,False,False
+1817,plain,1,13853,1932,1941,0,False,False
+1818,plain,1,9238,1932,1941,0,False,False
+182 L3,livret,1,79,1880,1941,1,False,True
+1821,plain,1,200,1902,1941,3,False,True
+1822,plain,2,"201, 9495",1902,1941,2,True,True
+1823,plain,2,"202, 3142",1902,1941,2,True,True
+1824,plain,2,"3574, 201A",1932,1941,0,True,False
+1825,plain,2,"205, 9509",1902,1941,2,True,True
+1826,plain,2,"205E, 9840B",1932,1941,0,True,False
+1827,plain,2,"209, 9481",1902,1941,3,True,True
+1828,plain,2,"2132, 209A",1932,1941,1,True,True
+1829,plain,1,206,1902,1941,2,False,True
+183 L3,livret,2,"80, 80 - 80bis - 80ter",1880,1941,1,True,True
+1830,plain,1,1087A,1932,1941,0,False,False
+1831,plain,1,1087,1932,1941,0,False,False
+1833,plain,2,"13080, 14273",1932,1941,1,True,True
+1835,plain,1,13081,1932,1941,0,False,False
+1836,plain,1,6653A,1932,1941,0,False,False
+1838,plain,1,2690,1934,1941,0,False,False
+1839,plain,2,"13704, 13737",1932,1941,0,True,False
+184 L3,livret,1,82,1880,1941,1,False,True
+1842,plain,1,1693,1934,1941,0,False,False
+1844,plain,1,10253,1932,1941,0,False,False
+1845,plain,1,1517,1932,1941,0,False,False
+1846,plain,1,1528,1932,1941,0,False,False
+1847,plain,1,2555,1932,1941,0,False,False
+1849,plain,1,2555A,1932,1941,0,False,False
+185,plain,1,129,1880,1941,1,False,True
+185 L3,livret,1,83,1880,1941,0,False,False
+1851,plain,1,1722,1932,1941,0,False,False
+1852,plain,1,2667,1932,1941,0,False,False
+1853,plain,1,10248,1932,1941,0,False,False
+1855,plain,2,"13924, 1624A",1932,1941,1,True,True
+1856,plain,1,1598,1932,1941,0,False,False
+1858,plain,1,1599,1932,1941,0,False,False
+1859,plain,2,"10560, 13748",1932,1941,1,True,True
+186 L3,livret,1,39,1880,1941,0,False,False
+1861,plain,1,7509,1932,1941,1,False,True
+1862,plain,1,2606,1932,1941,0,False,False
+1863,plain,1,4032,1932,1941,1,False,True
+1864,plain,1,9884,1932,1941,1,False,True
+1865,plain,1,9885,1932,1941,0,False,False
+1866,plain,2,"9883, 14286",1932,1941,0,True,False
+1867,plain,1,13064,1932,1941,0,False,False
+187,plain,1,9940,1932,1941,0,False,False
+187 L3,livret,1,70,1880,1941,0,False,False
+1870,plain,1,8595,1932,1941,0,False,False
+1871,plain,1,9686,1932,1941,0,False,False
+1872,plain,1,9687,1932,1941,0,False,False
+1873,plain,1,9685,1932,1941,0,False,False
+1874,plain,1,1511,1932,1941,0,False,False
+1875,plain,1,1526,1932,1941,0,False,False
+1876,plain,1,1523,1932,1941,0,False,False
+1878,plain,1,13173,1932,1941,1,False,True
+1879,plain,1,13219,1932,1941,0,False,False
+188,plain,1,9942,1932,1941,0,False,False
+188 L3,livret,2,"71, 137",1877,1941,4,True,True
+1880,plain,1,13882,1932,1941,1,False,True
+1881,plain,1,9886,1932,1941,0,False,False
+1882,plain,1,9886A,1932,1934,1,False,True
+1883,plain,1,7578,1932,1941,0,False,False
+1885,plain,1,10573,1932,1941,1,False,True
+1886,plain,1,5164,1932,1941,0,False,False
+189 L3,livret,1,72,1880,1941,0,False,False
+1891,plain,1,7158,1932,1941,0,False,False
+1894,plain,1,12115B,1932,1934,0,False,False
+1895,plain,1,12159A,1932,1941,0,False,False
+1896,plain,1,12134,1932,1941,0,False,False
+19,plain,1,697,1902,1941,2,False,True
+19 L2,livret,1,89,1880,1941,0,False,False
+190,plain,2,"3103, 3105",1932,1941,0,True,False
+190 L3,livret,1,73,1880,1941,0,False,False
+1908,plain,1,9525,1932,1941,1,False,True
+1909,plain,2,"12565, 12765",1932,1941,0,True,False
+191,plain,1,4060,1932,1941,0,False,False
+191 L3,livret,1,76,1880,1941,1,False,True
+1910,plain,1,13182,1932,1941,0,False,False
+1914,plain,1,13213,1932,1941,2,False,True
+1915,plain,1,13215,1932,1934,0,False,False
+1917,plain,1,9900,1932,1941,0,False,False
+1918,plain,2,"2070, 7647",1932,1941,2,True,True
+192 L3,livret,1,77,1880,1941,1,False,True
+1920,plain,1,13078,1932,1941,0,False,False
+1926,plain,1,7542,1932,1941,0,False,False
+1928,plain,2,"191, 5529A",1880,1941,3,True,True
+1929,plain,1,5071,1932,1941,0,False,False
+193 L3,livret,1,78,1880,1941,1,False,True
+1930,plain,2,"199, 13658",1902,1941,2,True,True
+1931,plain,1,13848,1932,1941,0,False,False
+1932,plain,1,13640,1932,1941,0,False,False
+1933,plain,1,13677,1932,1941,0,False,False
+1934,plain,1,13856,1932,1941,0,False,False
+1935,plain,1,10068,1932,1941,0,False,False
+1937,plain,1,4547,1932,1941,0,False,False
+194,plain,1,4141,1932,1941,1,False,True
+194 L3,livret,1,84,1880,1941,0,False,False
+1941,plain,1,1603B,1932,1941,0,False,False
+195,plain,1,13353,1932,1941,0,False,False
+195 L3,livret,1,138,1880,1941,2,False,True
+196 L3,livret,1,184,1880,1941,1,False,True
+1960,plain,1,2061,1932,1941,0,False,False
+1961,plain,1,2071,1932,1941,0,False,False
+1962,plain,1,2072,1932,1941,0,False,False
+1963,plain,1,2060,1932,1941,0,False,False
+1964,plain,1,2059,1932,1941,0,False,False
+1965,plain,1,2056,1932,1941,0,False,False
+1966,plain,1,2057,1932,1941,0,False,False
+197,plain,1,13805,1932,1941,1,False,True
+197 L3,livret,1,185,1880,1941,0,False,False
+1970,plain,1,192,1902,1941,2,False,True
+1971,plain,1,193,1902,1941,1,False,True
+1972,plain,1,10554,1932,1941,0,False,False
+1973,plain,1,10617,1932,1941,0,False,False
+1974,plain,1,10616,1932,1941,0,False,False
+1975,plain,1,10615,1932,1941,0,False,False
+1976,plain,1,10614,1932,1941,0,False,False
+1977,plain,1,10613,1932,1941,0,False,False
+1978,plain,1,10612,1932,1941,0,False,False
+1980,plain,1,13395,1932,1941,0,False,False
+1982,plain,2,"4137, 7508",1932,1941,1,True,True
+1983,plain,1,7164,1932,1941,0,False,False
+1985,plain,1,4078,1932,1941,1,False,True
+1986,plain,1,13069A,1932,1941,0,False,False
+1987,plain,1,13069,1932,1941,0,False,False
+199,plain,1,4515,1932,1941,0,False,False
+1990,plain,1,13852,1932,1941,0,False,False
+1991,plain,1,5527,1932,1941,0,False,False
+1997,plain,1,2158,1932,1941,0,False,False
+1999,plain,1,5063,1932,1941,0,False,False
+2,plain,1,2,1880,1908,3,False,True
+2 L2,livret,1,121,1880,1941,3,False,True
+20,plain,1,6,1880,1908,3,False,True
+20 L2,livret,1,90,1880,1908,0,False,False
+200,plain,1,11093,1932,1941,0,False,False
+2000,plain,1,5063B,1932,1941,0,False,False
+2001,plain,1,8566,1932,1941,0,False,False
+2002,plain,1,8572A,1932,1941,0,False,False
+2004,plain,1,13821,1932,1941,1,False,True
+2005,plain,1,2628,1932,1941,0,False,False
+2006,plain,1,3022,1932,1941,0,False,False
+2008,plain,1,13193,1932,1941,1,False,True
+2009,plain,2,"4031, 13198",1932,1941,1,True,True
+201,plain,1,1018,1932,1941,1,False,True
+201 L3,livret,1,151,1880,1941,5,False,True
+2010,plain,3,"7088, 2504A, 5017B",1932,1941,2,True,True
+2012,plain,1,2075,1932,1941,0,False,False
+2015,plain,1,3070,1932,1941,0,False,False
+2016,plain,1,3071,1932,1941,0,False,False
+2017,plain,1,3072,1932,1941,0,False,False
+2019,plain,1,5017A,1932,1941,0,False,False
+202,plain,1,10035B,1932,1941,1,False,True
+202 L3,livret,1,21,1880,1941,3,False,True
+2020,plain,1,5017B,1932,1941,1,False,True
+2021,plain,1,5014,1932,1941,0,False,False
+2022,plain,1,9078,1932,1941,0,False,False
+2025,plain,1,7197,1934,1941,0,False,False
+2026,plain,1,4522,1932,1941,0,False,False
+2027,plain,2,"4110, 4521",1932,1941,1,True,True
+203,plain,2,"10035C, 408B",1932,1941,1,True,True
+203 L3,livret,1,42,1880,1941,1,False,True
+2030,plain,2,"4113, 12798",1932,1941,1,True,True
+2031,plain,1,2029A,1932,1941,0,False,False
+2035,plain,1,10611,1932,1941,0,False,False
+2036,plain,1,10609,1932,1941,1,False,True
+2037,plain,1,10608,1932,1941,1,False,True
+2038,plain,1,10607,1932,1941,0,False,False
+204,plain,1,10035D,1932,1941,0,False,False
+2041,plain,1,13756,1932,1941,0,False,False
+2043,plain,1,4092,1932,1941,0,False,False
+2046,plain,1,13876A,1932,1941,1,False,True
+2047,plain,1,13875A,1932,1941,1,False,True
+2048,plain,1,13874A,1932,1941,1,False,True
+2049,plain,1,4082A,1932,1941,1,False,True
+205 L3,livret,1,169,1880,1941,6,False,True
+2052,plain,1,13216A,1932,1941,0,False,False
+2053,plain,1,13217,1932,1941,0,False,False
+2054,plain,1,13217A,1932,1941,0,False,False
+2055,plain,1,13218,1932,1941,1,False,True
+2056,plain,1,13218A,1932,1941,0,False,False
+2057,plain,1,4069,1932,1941,0,False,False
+206,plain,2,"1711, 10035E",1932,1941,0,True,False
+2062,plain,1,3078,1932,1941,0,False,False
+2063,plain,1,2157,1932,1941,0,False,False
+2064,plain,1,3617G,1932,1941,0,False,False
+2065,plain,1,3617B,1932,1941,1,False,True
+2066,plain,1,3617C,1932,1941,0,False,False
+2067,plain,1,3617D,1932,1941,0,False,False
+2068,plain,1,3617E,1932,1941,0,False,False
+207,plain,1,10035F,1932,1941,0,False,False
+207 L3,livret,1,11,1880,1941,3,False,True
+2070,plain,1,9211,1932,1941,0,False,False
+2073,plain,2,"3118, 8095",1932,1941,1,True,True
+2074,plain,1,10018,1932,1941,0,False,False
+2076,plain,1,7092B,1932,1941,0,False,False
+2077,plain,1,7092C,1932,1941,0,False,False
+2079,plain,1,13030,1932,1941,0,False,False
+208,plain,1,10035G,1932,1941,0,False,False
+2080,plain,1,5022,1932,1941,1,False,True
+2081,plain,2,"13840, 13841",1932,1941,0,True,False
+2082,plain,1,9333,1932,1941,0,False,False
+209,plain,1,10035H,1932,1941,0,False,False
+2092,plain,2,"4108, 4112",1932,1941,3,True,True
+2095,plain,1,2126,1932,1941,0,False,False
+2096,plain,1,2149,1932,1941,0,False,False
+2097,plain,1,2150,1932,1941,0,False,False
+2098,plain,1,2150A,1934,1941,0,False,False
+2099,plain,2,"2151, 5135A",1932,1941,2,True,True
+21,plain,2,"696, 2640",1902,1941,0,True,False
+"21, 128, 130, 135",compound,1,101,1880,1941,3,False,True
+210,plain,1,10035I,1932,1941,0,False,False
+2100,plain,1,3517,1932,1941,1,False,True
+2101,plain,1,2100,1932,1941,0,False,False
+2102,plain,1,13891,1932,1941,1,False,True
+211,plain,1,10035J,1932,1941,0,False,False
+2110,plain,1,6589,1934,1941,1,False,True
+2111,plain,1,6618,1932,1941,0,False,False
+2113,plain,1,9056,1932,1934,0,False,False
+2119,plain,1,3075,1932,1941,0,False,False
+212,plain,1,10035K,1932,1941,0,False,False
+"212, 227 - 25, 28, 100 L2",compound,1,86,1880,1941,4,False,True
+2120,plain,2,"3004, 5174",1932,1941,1,True,True
+2122,plain,1,9751,1932,1941,0,False,False
+2123,plain,1,2119,1932,1941,0,False,False
+2125,plain,1,2079,1934,1934,0,False,False
+2126,plain,1,2080,1932,1941,0,False,False
+2128,plain,2,"1669, 9923",1932,1941,0,True,False
+2129,plain,1,9894,1932,1941,0,False,False
+213,plain,2,"14, 10035L",1880,1941,5,True,True
+2130,plain,1,9894A,1932,1941,1,False,True
+2131,plain,1,9275,1932,1941,0,False,False
+2133,plain,1,2067,1932,1941,0,False,False
+2134,plain,1,5084,1932,1941,0,False,False
+2135,plain,1,5083,1932,1941,0,False,False
+2137,plain,1,2633,1932,1941,0,False,False
+2138,plain,2,"5168, 8072",1932,1941,0,True,False
+214,plain,2,"452, 10035N",1902,1941,2,True,True
+2140,plain,1,9756,1932,1941,0,False,False
+2141,plain,1,11006,1932,1941,0,False,False
+2143,plain,1,9392,1932,1941,0,False,False
+2144,plain,1,11001A,1932,1941,0,False,False
+2145,plain,1,6541,1932,1941,0,False,False
+2146,plain,1,3617F,1932,1941,0,False,False
+2148,plain,1,594,1902,1941,3,False,True
+2149,plain,1,3028,1932,1941,0,False,False
+215,plain,2,"9123, 10035O",1932,1941,0,True,False
+2150,plain,2,"8020, 9769A",1932,1941,0,True,False
+2151,plain,1,5050,1932,1941,0,False,False
+2152,plain,1,3037,1932,1941,0,False,False
+2153,plain,1,7171,1932,1941,0,False,False
+2154,plain,1,9495A,1932,1941,0,False,False
+2155,plain,1,13780,1932,1941,1,False,True
+2156,plain,1,7500A,1932,1941,0,False,False
+2157,plain,1,2056A,1932,1941,0,False,False
+216,plain,2,"1698, 10035P",1932,1941,1,True,True
+2164,plain,1,10581,1932,1941,0,False,False
+2167,plain,1,2633A,1932,1941,0,False,False
+2168,plain,1,9914,1932,1941,0,False,False
+2169,plain,2,"2505, 2605",1932,1941,2,True,True
+217,plain,1,10035Q,1932,1941,0,False,False
+217 L4,livret,1,92,1880,1941,3,False,True
+2170,plain,1,3565,1932,1941,0,False,False
+2173,plain,1,10012,1932,1941,0,False,False
+2174,plain,2,"8080, 2132A",1932,1941,1,True,True
+2175,plain,2,"10002, 4089B",1932,1941,2,True,True
+2179,plain,1,5033,1932,1941,0,False,False
+218,plain,1,10035R,1932,1941,0,False,False
+218 L4,livret,1,124,1880,1941,5,False,True
+2181,plain,1,13201,1932,1941,0,False,False
+2182,plain,1,7171A,1932,1941,0,False,False
+2183,plain,1,7171B,1932,1941,0,False,False
+2185,plain,1,7648,1932,1934,0,False,False
+2186,plain,1,10563E,1932,1941,0,False,False
+219,plain,1,10035S,1932,1941,0,False,False
+2190,plain,1,12159B,1932,1941,0,False,False
+2191,plain,1,9559,1932,1941,0,False,False
+2192,plain,1,5054,1932,1941,0,False,False
+2194,plain,1,3028,1932,1941,0,False,False
+2195,plain,1,5121,1932,1941,0,False,False
+2196,plain,1,1605,1932,1941,0,False,False
+2197,plain,1,5071C,1932,1934,0,False,False
+2198,plain,1,9212,1932,1941,1,False,True
+2199,plain,1,3096,1934,1941,0,False,False
+22,plain,1,19,1880,1941,3,False,True
+22 L2,livret,4,"116, 133, 143, 144",1880,1941,15,True,True
+220,plain,1,3128A,1932,1941,0,False,False
+2201,plain,1,7575,1932,1941,1,False,True
+2203,plain,1,4527,1932,1941,0,False,False
+2205,plain,1,9344,1932,1941,1,False,True
+2206,plain,1,13942A,1932,1941,0,False,False
+2207,plain,1,13942C,1932,1941,0,False,False
+2208,plain,1,10618,1932,1941,0,False,False
+2209,plain,1,10619,1932,1941,0,False,False
+2210,plain,1,10620,1932,1941,0,False,False
+2212,plain,1,10622,1932,1941,0,False,False
+2213,plain,1,10623,1932,1941,2,False,True
+2214,plain,1,10624,1932,1941,2,False,True
+2215,plain,2,"9052, 10625",1932,1941,1,True,True
+2216,plain,1,10626,1932,1941,0,False,False
+2218,plain,1,13097,1932,1941,0,False,False
+2219,plain,1,13220,1932,1941,0,False,False
+222,plain,1,305,1902,1941,3,False,True
+2220,plain,1,9002,1932,1941,0,False,False
+2221,plain,3,"301, 9933, 10621",1902,1941,4,True,True
+2225,plain,1,4148,1932,1941,0,False,False
+2226,plain,1,7101,1932,1941,1,False,True
+2227,plain,1,1106,1932,1941,0,False,False
+2228,plain,1,1107,1932,1941,0,False,False
+2229,plain,1,1108,1932,1941,0,False,False
+223,plain,1,6039,1932,1941,0,False,False
+2230,plain,1,9852,1932,1941,2,False,True
+2233,plain,1,5153,1932,1941,0,False,False
+2235,plain,1,4152,1932,1941,1,False,True
+2236,plain,1,9409,1932,1941,0,False,False
+2237,plain,1,12647,1932,1941,0,False,False
+2238,plain,1,3644,1932,1941,1,False,True
+2239,plain,1,4151,1932,1941,0,False,False
+2240,plain,1,2125,1934,1941,0,False,False
+2242,plain,1,2672,1932,1941,0,False,False
+2243,plain,1,12050,1932,1941,2,False,True
+2244,plain,2,"2637, 12144",1932,1941,2,True,True
+2245,plain,1,2616M,1932,1934,0,False,False
+2246,plain,1,2616,1932,1941,0,False,False
+2248,plain,1,2615,1932,1941,0,False,False
+2249,plain,1,2530,1934,1941,0,False,False
+225 L4,livret,6,"24, 55, 56, 55 - 56 - 54bis, 75bis, 75c",1880,1941,10,True,True
+2250,plain,1,4147A,1932,1941,0,False,False
+2252,plain,1,13096,1932,1941,1,False,True
+2253,plain,2,"4094, 11091A",1932,1941,0,True,False
+2254,plain,3,"4114, 9546, 9546B",1932,1941,3,True,True
+2255,plain,2,"4115, 8039A",1932,1941,1,True,True
+2256,plain,2,"4079, 13267",1932,1941,1,True,True
+2258,plain,1,13879,1932,1941,0,False,False
+2259,plain,1,13881,1932,1941,0,False,False
+2260,plain,1,13861,1932,1941,0,False,False
+2261,plain,2,"14072, 13953A",1932,1941,0,True,False
+2263,plain,1,13812,1932,1941,1,False,True
+2265,plain,1,2062,1932,1941,0,False,False
+2266,plain,1,8610,1932,1941,0,False,False
+2267,plain,1,715,1902,1941,2,False,True
+2269,plain,1,5130,1932,1941,0,False,False
+2271,plain,1,8523,1932,1941,0,False,False
+2273,plain,1,9224,1932,1934,0,False,False
+2279,plain,1,11101,1932,1941,1,False,True
+2281,plain,1,13385,1932,1941,1,False,True
+2282,plain,1,13384,1932,1941,0,False,False
+2286,plain,1,10037,1932,1941,0,False,False
+2288,plain,1,13295,1932,1941,1,False,True
+2291,plain,1,13083,1932,1941,1,False,True
+2292,plain,1,13091,1932,1941,0,False,False
+2293,plain,1,13092A,1932,1941,0,False,False
+2294,plain,1,13092,1932,1941,0,False,False
+2295,plain,1,13093A,1932,1941,0,False,False
+2296,plain,1,13093,1932,1941,0,False,False
+2297,plain,2,"1665, 13099",1932,1941,0,True,False
+2298,plain,1,13091D,1932,1941,0,False,False
+2299,plain,1,13091A,1932,1941,0,False,False
+22_2e,child_letter,1,22,1877,1941,5,False,True
+230,plain,1,8524,1932,1941,0,False,False
+2300,plain,2,"13190, 13091B",1932,1941,0,True,False
+2301,plain,1,13091C,1932,1941,0,False,False
+2302,plain,2,"12053, 13127",1932,1941,2,True,True
+2303,plain,2,"11095, 13128",1932,1941,0,True,False
+2304,plain,1,13100,1932,1941,0,False,False
+2305,plain,1,13101,1932,1941,0,False,False
+231,plain,1,4117,1932,1941,1,False,True
+2311,plain,1,6049,1932,1941,0,False,False
+2314,plain,1,13875,1932,1941,1,False,True
+2316,plain,1,2569,1932,1941,0,False,False
+2320,plain,1,2130,1932,1941,0,False,False
+2325,plain,1,9532,1932,1941,0,False,False
+2327,plain,1,13797,1932,1941,0,False,False
+2328,plain,1,5090,1932,1941,0,False,False
+2330,plain,1,5084B,1932,1941,0,False,False
+2338,plain,1,10234,1932,1941,0,False,False
+2339,plain,1,9359,1932,1941,1,False,True
+234,plain,1,4083A,1932,1941,1,False,True
+2340,plain,1,5088,1934,1941,0,False,False
+2342,plain,1,6654,1932,1941,0,False,False
+2344,plain,3,"3154, 12146, 13406A",1932,1941,0,True,False
+2345,plain,1,9890,1932,1941,0,False,False
+2346,plain,1,10539,1932,1941,0,False,False
+2347,plain,1,11100,1932,1941,1,False,True
+2349,plain,1,12748,1932,1934,0,False,False
+2349/ 881/ 1493,compound,1,12748,1932,1934,0,False,False
+2350,plain,1,8066,1932,1941,2,False,True
+2351,plain,1,8067,1932,1941,0,False,False
+2356,plain,1,6004,1932,1941,0,False,False
+2358,plain,1,1574,1932,1941,0,False,False
+2359,plain,1,13850,1932,1941,1,False,True
+2360,plain,1,4006,1932,1941,0,False,False
+2365,plain,2,"13778, 13777A",1932,1941,1,True,True
+2366,plain,1,9850,1932,1941,2,False,True
+2367,plain,2,"3003, 9788",1932,1941,1,True,True
+237,plain,1,8530,1932,1941,0,False,False
+2370,plain,1,9248,1932,1941,0,False,False
+2371,plain,1,9969,1932,1941,1,False,True
+2372,plain,1,9951,1932,1941,0,False,False
+2373,plain,1,12136,1932,1941,0,False,False
+2374,plain,1,12160,1932,1941,0,False,False
+2375,plain,1,12162,1932,1941,0,False,False
+2376,plain,1,2069A,1932,1941,0,False,False
+2377,plain,1,7157,1932,1941,0,False,False
+2379,plain,1,4103,1932,1941,1,False,True
+2381,plain,1,2503,1932,1941,0,False,False
+2382,plain,1,13045,1932,1941,0,False,False
+2383,plain,1,2591,1932,1941,0,False,False
+2385,plain,1,13303,1932,1941,0,False,False
+2386,plain,2,"5155, 13047",1932,1941,1,True,True
+2387,plain,1,9855,1932,1941,1,False,True
+2388,plain,1,6549,1932,1941,2,False,True
+239,plain,2,"12674, 12795",1932,1941,3,True,True
+2390,plain,2,"8076, 9012",1932,1941,0,True,False
+2396,plain,1,12665,1932,1934,0,False,False
+2398,plain,1,9552A,1932,1941,2,False,True
+240,plain,1,9892,1932,1941,1,False,True
+2400,plain,1,9022,1932,1941,0,False,False
+2404,plain,1,9527B,1932,1941,1,False,True
+2406,plain,3,"2543, 3543, 13938",1932,1941,1,True,True
+2407,plain,1,2542,1932,1941,0,False,False
+2408,plain,1,2542A,1932,1941,0,False,False
+241,plain,2,"7004, 9892A",1932,1941,0,True,False
+2411,plain,1,11009B,1932,1941,0,False,False
+2412,plain,1,9242,1932,1941,0,False,False
+2413,plain,1,13883,1934,1941,1,False,True
+2414,plain,1,6040,1932,1941,0,False,False
+2415,plain,1,6050,1932,1941,0,False,False
+2418,plain,1,4071,1932,1941,0,False,False
+242,plain,2,"412, 9892B",1902,1941,3,True,True
+2424,plain,1,2504B,1932,1941,1,False,True
+2425,plain,1,8596,1932,1941,0,False,False
+2428,plain,1,9923,1932,1941,0,False,False
+243,plain,1,413A,1934,1941,1,False,True
+2430,plain,1,3617H,1932,1941,0,False,False
+2432,plain,1,8521,1932,1934,0,False,False
+2434,plain,1,13738,1932,1941,0,False,False
+2438,plain,1,2116,1934,1941,1,False,True
+2439,plain,1,9970,1932,1941,1,False,True
+244,plain,2,"413, 14010",1902,1941,4,True,True
+2442,plain,2,"12596, 5135B",1932,1941,0,True,False
+2446,plain,1,2628A,1932,1941,0,False,False
+2447,plain,2,"220, 2628B",1902,1941,0,True,False
+2448,plain,1,2628C,1932,1941,0,False,False
+2449,plain,1,2628D,1932,1941,0,False,False
+245,plain,1,10523,1932,1941,1,False,True
+2450,plain,1,9858,1932,1941,2,False,True
+2451,plain,1,14080,1932,1941,0,False,False
+2454,plain,1,12640,1932,1941,0,False,False
+2455,plain,1,5663,1932,1941,0,False,False
+2456,plain,1,9061,1932,1941,0,False,False
+2457,plain,1,2551,1932,1941,0,False,False
+2458,plain,1,9383,1932,1941,0,False,False
+246,plain,1,10523A,1934,1941,0,False,False
+2461,plain,1,9669,1932,1941,0,False,False
+2462,plain,1,9669A,1932,1941,0,False,False
+2463,plain,1,4083B,1932,1941,1,False,True
+2464,plain,1,13820,1932,1941,1,False,True
+2465,plain,1,9408,1932,1941,0,False,False
+2467,plain,1,4016,1932,1941,0,False,False
+247,plain,1,14010A,1934,1941,0,False,False
+2472,plain,1,13754,1932,1941,0,False,False
+2473,plain,2,"203, 466",1902,1941,4,True,True
+2474,plain,1,9891A,1932,1941,0,False,False
+2475,plain,1,6636,1932,1941,1,False,True
+2476,plain,2,"200, 219",1902,1941,3,True,True
+2478,plain,1,222,1902,1941,0,False,False
+2479,plain,1,494,1902,1941,0,False,False
+2480,plain,1,435,1902,1941,0,False,False
+2484,plain,1,5135,1932,1941,2,False,True
+2485,plain,1,5135C,1932,1941,2,False,True
+2488,plain,1,2687,1932,1941,0,False,False
+2489,plain,1,12839,1932,1941,0,False,False
+2490,plain,1,9692B,1932,1941,1,False,True
+2493,plain,1,13417,1932,1932,0,False,False
+2494,plain,2,"2659, 5623",1932,1941,0,True,False
+2495,plain,1,8501D,1932,1941,0,False,False
+2497,plain,2,"9416, 13191",1932,1941,2,True,True
+2499,plain,1,9423,1934,1941,0,False,False
+25,plain,2,"13903, 13908A",1932,1941,0,True,False
+2500,plain,1,2598,1932,1941,0,False,False
+2502,plain,1,7108B,1932,1941,1,False,True
+2504,plain,1,7108C,1932,1941,0,False,False
+2505,plain,2,"8089, 7108D",1932,1941,2,True,True
+2506,plain,1,7108E,1932,1941,2,False,True
+2508,plain,1,7108G,1932,1941,0,False,False
+2509,plain,1,7108H,1932,1941,0,False,False
+2510,plain,1,7108I,1932,1941,0,False,False
+2511,plain,1,7103,1932,1941,0,False,False
+2513,plain,1,9714,1932,1941,0,False,False
+2514,plain,1,1645,1932,1941,0,False,False
+2516,plain,1,4121A,1932,1941,0,False,False
+2517,plain,1,8029,1932,1941,0,False,False
+2518,plain,1,12838,1932,1941,0,False,False
+2528,plain,1,13600,1932,1934,0,False,False
+2529,plain,1,13610,1932,1941,0,False,False
+253,plain,1,672,1902,1941,2,False,True
+2530,plain,1,13604,1932,1941,1,False,True
+2531,plain,1,13603,1932,1941,0,False,False
+2532,plain,1,13602,1932,1941,0,False,False
+2536,plain,1,3151,1932,1941,0,False,False
+2537,plain,1,13601,1932,1941,0,False,False
+2538,plain,1,2603,1932,1941,1,False,True
+2539,plain,1,13941,1932,1941,0,False,False
+254,plain,1,1691,1932,1941,0,False,False
+2540,plain,1,1603C,1932,1941,0,False,False
+2542,plain,1,13835,1932,1941,0,False,False
+2543,plain,2,"9486, 11059",1932,1941,1,True,True
+2547,plain,1,13061,1932,1941,0,False,False
+2548,plain,2,"13422, 13817",1932,1941,2,True,True
+2549,plain,1,13790,1932,1941,0,False,False
+2550,plain,1,13781,1932,1941,0,False,False
+2551,plain,2,"13414, 13781A",1932,1941,1,True,True
+2552,plain,1,13412,1932,1941,1,False,True
+2553,plain,2,"11117, 1530A",1932,1941,0,True,False
+2558,plain,1,1625,1932,1941,0,False,False
+2559,plain,1,7087,1932,1941,1,False,True
+2560,plain,1,9257,1932,1941,0,False,False
+2561,plain,1,9257,1932,1941,0,False,False
+2562,plain,1,9663,1932,1941,0,False,False
+2563,plain,1,9280,1932,1941,0,False,False
+2565,plain,1,9277,1932,1941,0,False,False
+2567,plain,1,9257,1932,1941,0,False,False
+2569,plain,1,2144,1932,1941,0,False,False
+257,plain,1,1696,1932,1941,1,False,True
+2570,plain,2,"9000, 13154A",1932,1941,0,True,False
+2573,plain,1,10506A,1932,1941,0,False,False
+2574,plain,1,13778,1932,1934,0,False,False
+2575,plain,1,13803A,1932,1941,0,False,False
+2576,plain,1,13653,1932,1941,0,False,False
+2577,plain,1,4021,1932,1941,0,False,False
+258,plain,1,1711B,1932,1941,1,False,True
+2580,plain,1,12122,1932,1941,0,False,False
+2581,plain,1,12158,1932,1941,0,False,False
+2582,plain,2,"554, 9820A",1902,1941,3,True,True
+2586,plain,1,9540,1932,1941,0,False,False
+2589,plain,1,9724,1932,1941,0,False,False
+259,plain,1,1712,1932,1941,0,False,False
+2590,plain,1,1573,1932,1941,0,False,False
+2591,plain,1,13634,1932,1941,1,False,True
+2592,plain,2,"9038, 13913",1932,1941,0,True,False
+2593,plain,1,8531,1932,1941,0,False,False
+2594,plain,1,3617,1932,1941,0,False,False
+2596,plain,1,13129,1932,1941,0,False,False
+2597,plain,1,13130,1932,1941,1,False,True
+2598,plain,2,"4551, 13131",1932,1941,0,True,False
+2599,plain,1,4533,1932,1941,0,False,False
+26,plain,3,"13908, 13904A, 13904B",1932,1941,2,True,True
+260,plain,1,4545,1932,1941,1,False,True
+2600,plain,1,4534,1932,1941,0,False,False
+2601,plain,1,4536,1932,1941,0,False,False
+2602,plain,1,4537,1932,1941,0,False,False
+2603,plain,1,4538,1932,1941,0,False,False
+2604,plain,1,7505,1932,1941,1,False,True
+2605,plain,1,8518,1932,1941,0,False,False
+2607,plain,1,9258A,1932,1941,0,False,False
+2614,plain,1,1660,1932,1941,0,False,False
+2616,plain,1,14110A,1932,1941,0,False,False
+2617,plain,1,13046A,1932,1941,0,False,False
+262,plain,1,13692A,1932,1941,1,False,True
+2620,plain,2,"9346, 9803",1932,1941,1,True,True
+2623,plain,1,2124,1932,1941,0,False,False
+2624,plain,3,"2117, 9593, 13926",1932,1941,1,True,True
+2625,plain,1,13014,1932,1941,0,False,False
+2626,plain,1,13158,1932,1941,0,False,False
+2627,plain,1,13948B,1932,1941,0,False,False
+2629,plain,1,2046,1932,1941,1,False,True
+263,plain,1,13692,1932,1941,1,False,True
+2630,plain,1,8011A,1932,1941,0,False,False
+2632,plain,1,13231,1932,1941,0,False,False
+2636,plain,1,13801,1932,1941,1,False,True
+2637,plain,1,9415,1932,1941,0,False,False
+2638,plain,2,"6671, 9415A",1932,1941,0,True,False
+2639,plain,1,2666,1932,1941,0,False,False
+264,plain,1,11107A,1934,1941,0,False,False
+2642,plain,1,11117A,1932,1941,0,False,False
+2644,plain,1,13066A,1932,1941,0,False,False
+2646,plain,1,10515,1932,1941,0,False,False
+2647,plain,1,5169,1932,1941,0,False,False
+2648,plain,1,5143,1932,1941,0,False,False
+2649,plain,1,11061,1932,1941,0,False,False
+265,plain,1,4116,1932,1941,1,False,True
+2651,plain,1,2047,1932,1941,1,False,True
+2652,plain,1,13232,1932,1941,0,False,False
+2657,plain,1,4124,1932,1941,0,False,False
+266,plain,1,14051A,1932,1941,1,False,True
+2664,plain,2,"11119, 2672A",1932,1941,0,True,False
+2666,plain,1,1099,1932,1941,1,False,True
+2667,plain,1,2051,1932,1941,1,False,True
+2669,plain,1,7162,1932,1941,0,False,False
+267,plain,2,"14051, 4528A",1932,1941,2,True,True
+2670,plain,1,4511A,1932,1941,0,False,False
+2671,plain,2,"5070, 7159",1932,1941,0,True,False
+2674,plain,1,5023,1932,1941,0,False,False
+2675,plain,1,7099,1932,1941,0,False,False
+2676,plain,1,7100,1932,1941,1,False,True
+2677,plain,1,7193A,1932,1941,0,False,False
+2678,plain,1,7101A,1932,1941,0,False,False
+2679,plain,1,7102,1932,1941,0,False,False
+2680,plain,1,7103A,1932,1941,2,False,True
+2681,plain,1,14067,1932,1941,0,False,False
+2685,plain,1,10253B,1932,1941,0,False,False
+2688,plain,1,13503,1932,1941,0,False,False
+2689,plain,1,9851,1932,1941,2,False,True
+269,plain,1,13124,1932,1941,2,False,True
+2690,plain,2,"3563, 9580",1932,1941,0,True,False
+2693,plain,1,7133,1932,1941,0,False,False
+2694,plain,1,4145A,1932,1941,0,False,False
+2698,plain,1,10246,1932,1941,0,False,False
+2699,plain,1,13738A,1932,1941,0,False,False
+27,plain,1,13908,1932,1941,1,False,True
+27 L2,livret,2,"157, 158",1880,1908,4,True,True
+270,plain,2,"2545, 12065",1932,1941,2,True,True
+2700,plain,1,13738B,1932,1941,1,False,True
+2701,plain,1,13029,1932,1941,0,False,False
+2702,plain,1,13738D,1932,1941,1,False,True
+2707,plain,1,4560,1932,1941,0,False,False
+2713,plain,1,12501,1932,1941,1,False,True
+2714,plain,2,"2620, 3014A",1932,1941,1,True,True
+2715,plain,1,1502,1932,1941,0,False,False
+2716,plain,1,6006,1932,1941,1,False,True
+2727,plain,1,10078,1932,1941,2,False,True
+2729,plain,1,13194,1932,1941,0,False,False
+273,plain,1,3636B,1932,1941,0,False,False
+2731,plain,1,9821A,1932,1941,0,False,False
+2732,plain,2,"9821, 14113",1932,1941,0,True,False
+2733,plain,1,7047,1932,1941,1,False,True
+2734,plain,1,7017,1932,1941,1,False,True
+2735,plain,2,"3593, 12638",1932,1941,1,True,True
+2736,plain,1,9202,1932,1941,0,False,False
+2737,plain,1,9451,1932,1941,0,False,False
+2741,plain,1,9230,1932,1934,0,False,False
+2742,plain,1,9228,1932,1934,0,False,False
+2743,plain,1,13019A,1932,1941,0,False,False
+2744,plain,1,334,1902,1941,1,False,True
+2745,plain,2,"2111C, 2112C",1932,1941,0,True,False
+2748,plain,1,2112A,1932,1941,0,False,False
+2749,plain,1,3016,1932,1941,1,False,True
+275,plain,1,13358,1932,1941,2,False,True
+2751,plain,1,3014A,1932,1941,1,False,True
+2753,plain,1,3019A,1932,1934,0,False,False
+2754,plain,1,3014,1932,1941,1,False,True
+2756,plain,2,"3018, 13934",1932,1941,0,True,False
+2757,plain,1,9907,1932,1941,0,False,False
+2758,plain,1,5175,1932,1941,0,False,False
+2759,plain,1,5176,1932,1941,0,False,False
+276,plain,1,307,1902,1941,3,False,True
+2760,plain,1,13407A,1932,1941,1,False,True
+2762,plain,1,3066A,1932,1941,0,False,False
+2764,plain,1,13927,1932,1941,0,False,False
+2765,plain,1,9443,1932,1941,2,False,True
+2770,plain,1,13147,1932,1941,0,False,False
+2771,plain,1,13159,1932,1941,0,False,False
+2772,plain,1,10253A,1932,1941,0,False,False
+2774,plain,1,2642,1932,1941,0,False,False
+2775,plain,1,12779,1932,1941,0,False,False
+2776,plain,1,13844,1932,1941,0,False,False
+2777,plain,1,2584,1932,1941,0,False,False
+2780,plain,1,13776,1932,1941,0,False,False
+2782,plain,1,12633A,1932,1934,0,False,False
+2784,plain,1,3133,1932,1941,0,False,False
+2785,plain,1,3133A,1932,1941,0,False,False
+2786,plain,1,7091H,1932,1941,0,False,False
+2787,plain,1,13238,1932,1941,1,False,True
+2788,plain,1,9913B,1932,1941,0,False,False
+279,plain,1,12811,1932,1941,1,False,True
+2790,plain,1,420,1902,1941,3,False,True
+2791,plain,1,8112,1932,1941,0,False,False
+2793,plain,1,436,1902,1941,0,False,False
+2796,plain,1,14064,1932,1941,0,False,False
+2798,plain,1,4139,1941,1941,0,False,False
+28,plain,1,13908B,1934,1941,1,False,True
+280,plain,1,10506,1932,1941,0,False,False
+2803,plain,1,9651,1932,1941,1,False,True
+2804,plain,1,5084D,1932,1941,0,False,False
+2805,plain,1,10531A,1932,1941,0,False,False
+2806,plain,1,13020A,1932,1941,0,False,False
+2807,plain,1,3062,1932,1941,0,False,False
+2808,plain,1,12594,1932,1941,0,False,False
+2809,plain,1,12763,1932,1941,0,False,False
+281,plain,1,12542,1932,1941,1,False,True
+2810,plain,2,"457, 13193B",1902,1941,3,True,True
+2811,plain,1,9297,1932,1941,1,False,True
+2812,plain,2,"3053, 13359",1932,1941,3,True,True
+2813,plain,1,4553,1932,1941,1,False,True
+2814,plain,2,"13793, 13930",1932,1941,0,True,False
+2818,plain,1,12675A,1932,1934,0,False,False
+2819,plain,1,2068A,1932,1941,0,False,False
+282,plain,2,"9132, 12544",1932,1941,1,True,True
+2820,plain,1,13192A,1932,1941,1,False,True
+2823,plain,1,4169,1932,1941,0,False,False
+2824,plain,1,3133B,1932,1941,1,False,True
+2826,plain,1,9244,1932,1941,0,False,False
+2828,plain,3,"13174, 3038C, 3038D",1932,1941,3,True,True
+2829,plain,1,7527,1932,1941,0,False,False
+2830,plain,1,13615A,1932,1941,1,False,True
+2831,plain,1,13732,1932,1934,1,False,True
+2834,plain,2,"9980, 13940",1932,1941,1,True,True
+2835,plain,1,2104,1932,1941,0,False,False
+2837,plain,1,13711,1932,1941,0,False,False
+2839,plain,1,3145,1932,1941,0,False,False
+284,plain,2,"8504, 9972",1932,1941,2,True,True
+2840,plain,1,2045,1932,1941,0,False,False
+2841,plain,1,10531B,1932,1941,0,False,False
+2844,plain,1,9223,1932,1941,1,False,True
+2845,plain,1,2096,1932,1941,1,False,True
+2849,plain,2,"3553, 13579",1932,1941,1,True,True
+2850,plain,2,"1545, 13581",1932,1941,0,True,False
+2852,plain,2,"3612, 13195",1932,1941,2,True,True
+2853,plain,1,4549,1932,1941,0,False,False
+2854,plain,1,226,1902,1941,1,False,True
+2855,plain,1,10275,1932,1941,0,False,False
+2856,plain,1,7518,1932,1941,1,False,True
+2857,plain,1,2671,1932,1941,1,False,True
+2859,plain,2,"2677, 11076",1932,1941,0,True,False
+286,plain,1,8602,1932,1941,1,False,True
+2860,plain,1,7520B,1932,1941,0,False,False
+2861,plain,1,9869A,1932,1941,0,False,False
+2862,plain,1,12742,1932,1941,0,False,False
+2866,plain,1,294,1902,1941,2,False,True
+2868,plain,2,"13179, 13370",1932,1941,2,True,True
+2869,plain,2,"13235, 9824A",1932,1941,1,True,True
+2870,plain,2,"13383, 9824B",1932,1941,0,True,False
+2871,plain,2,"9887, 13026B",1932,1941,0,True,False
+2872,plain,1,3052,1932,1941,0,False,False
+2873,plain,1,3052A,1932,1941,0,False,False
+2875,plain,1,11118,1932,1941,1,False,True
+2876,plain,1,9225,1932,1941,0,False,False
+2877,plain,1,9825,1932,1941,1,False,True
+2878,plain,1,9825A,1932,1941,1,False,True
+2879,plain,1,9839,1932,1941,1,False,True
+2880,plain,1,13391,1932,1941,0,False,False
+2882,plain,1,10542,1932,1941,0,False,False
+2884,plain,1,7090,1932,1941,0,False,False
+2885,plain,3,"426, 6625, 9824",1902,1941,2,True,True
+2886,plain,1,9412,1932,1941,0,False,False
+2888,plain,1,8503A,1932,1941,0,False,False
+2890,plain,1,2671C,1932,1941,0,False,False
+2893,plain,1,9534A,1932,1941,1,False,True
+2895,plain,3,"10550, 13635, 13635A",1932,1941,1,True,True
+2897,plain,1,9204,1932,1941,0,False,False
+2898,plain,1,11085I,1932,1941,0,False,False
+2899,plain,1,3544,1932,1941,0,False,False
+29.63,other,5,"15, 28, 32, 33, 35",1880,1941,10,True,True
+290,plain,2,"12663A, 260A",1932,1941,0,True,False
+2902,plain,1,4014,1932,1941,0,False,False
+2903,plain,1,4015,1932,1941,0,False,False
+2905,plain,1,7520C,1932,1941,0,False,False
+2906,plain,1,1568,1932,1941,0,False,False
+2909,plain,1,5141A,1932,1941,0,False,False
+2912,plain,1,9675,1932,1941,0,False,False
+2914,plain,1,5067A,1932,1941,1,False,True
+2917,plain,1,14218,1932,1941,1,False,True
+292,plain,1,12665A,1932,1934,0,False,False
+2921,plain,1,7124,1932,1941,2,False,True
+2922,plain,1,10264,1932,1941,0,False,False
+2924,plain,1,13265A,1932,1941,0,False,False
+2927,plain,1,13396,1932,1941,0,False,False
+2928,plain,1,5013C,1932,1941,0,False,False
+2929,plain,1,11005A,1932,1941,0,False,False
+2931,plain,1,9047A,1932,1941,1,False,True
+2932,plain,1,8030A,1932,1941,0,False,False
+2933,plain,1,3524,1932,1941,0,False,False
+2934,plain,1,13175,1932,1941,0,False,False
+2936,plain,1,8609,1932,1941,0,False,False
+2942,plain,1,13111,1932,1941,1,False,True
+2944,plain,1,5101,1932,1941,0,False,False
+2946,plain,2,"9335, 9817A",1932,1941,1,True,True
+2947,plain,1,9817,1932,1941,0,False,False
+2948,plain,1,9402,1932,1941,0,False,False
+2952,plain,1,2684,1932,1941,0,False,False
+2953,plain,1,14219,1932,1941,0,False,False
+2955,plain,1,3116,1932,1941,0,False,False
+2956,plain,1,13259,1932,1941,0,False,False
+2958,plain,1,9202A,1932,1941,0,False,False
+2959,plain,1,5081,1932,1941,0,False,False
+2960,plain,1,13188,1932,1941,0,False,False
+2961,plain,1,13186,1932,1941,0,False,False
+2963,plain,1,6000,1932,1941,0,False,False
+2964,plain,1,8598,1932,1941,0,False,False
+2965,plain,1,6507,1932,1941,0,False,False
+2966,plain,1,13187,1932,1941,0,False,False
+2968,plain,1,8183A,1932,1941,0,False,False
+2969,plain,1,10202,1932,1941,1,False,True
+2970,plain,1,9418,1932,1941,0,False,False
+2971,plain,2,"9421, 10514",1932,1941,1,True,True
+2973,plain,1,8129,1932,1941,0,False,False
+2974,plain,1,8121,1932,1941,0,False,False
+2978,plain,1,13154B,1932,1941,0,False,False
+2979,plain,1,9552B,1932,1932,0,False,False
+298,plain,1,4150,1932,1941,0,False,False
+2980,plain,1,12564,1932,1941,0,False,False
+2981,plain,1,5046,1932,1941,0,False,False
+2982,plain,1,2528,1932,1941,0,False,False
+2983,plain,1,5542,1932,1941,0,False,False
+2985,plain,1,9337,1932,1941,0,False,False
+2986,plain,1,13189,1932,1941,0,False,False
+2987,plain,1,6571,1932,1941,2,False,True
+2989,plain,1,6563,1932,1941,2,False,True
+2990,plain,1,6555,1932,1941,2,False,True
+2991,plain,1,13579A,1932,1941,0,False,False
+2992,plain,1,7121,1932,1941,0,False,False
+2993,plain,1,5046A,1932,1934,0,False,False
+2994,plain,2,"9866, 12848",1932,1941,0,True,False
+2995,plain,1,12670,1932,1941,0,False,False
+2996,plain,1,8501,1932,1941,1,False,True
+2997,plain,1,2158,1932,1941,0,False,False
+3 L2,livret,1,120,1880,1941,5,False,True
+3000,plain,1,8594,1932,1941,0,False,False
+3002,plain,1,11063,1932,1941,0,False,False
+3003,plain,1,12664,1932,1932,0,False,False
+3004,plain,1,3118A,1932,1941,1,False,True
+3006,plain,1,9926B,1932,1941,0,False,False
+3008,plain,1,9068B,1932,1941,0,False,False
+3009,plain,1,9690A,1932,1941,1,False,True
+3010,plain,1,9987,1932,1941,0,False,False
+3011,plain,1,13730,1932,1941,2,False,True
+3012,plain,2,"7152, 13729",1932,1941,0,True,False
+3013,plain,2,"2668, 6062A",1932,1941,0,True,False
+3015,plain,1,3093,1934,1941,0,False,False
+3016,plain,1,8017,1934,1941,1,False,True
+3017,plain,2,"7170, 13104",1932,1941,0,True,False
+302,plain,2,"443, 13923",1902,1941,2,True,True
+3020,plain,1,9299A,1932,1941,1,False,True
+3021,plain,1,9299B,1932,1941,1,False,True
+3022,plain,1,7145,1932,1941,0,False,False
+3023,plain,2,"4091, 13415",1932,1941,0,True,False
+3024,plain,1,5566,1932,1941,0,False,False
+3025,plain,1,5543,1932,1941,0,False,False
+3026,plain,1,1567,1932,1941,0,False,False
+3027,plain,1,1535,1932,1941,0,False,False
+303,plain,1,13924,1932,1941,1,False,True
+3031,plain,1,10237,1932,1941,0,False,False
+3032,plain,1,688,1902,1941,2,False,True
+3034,plain,1,5114,1932,1941,0,False,False
+3035,plain,1,9758A,1932,1941,0,False,False
+3036,plain,1,9009,1932,1941,0,False,False
+3037,plain,1,5134,1932,1941,0,False,False
+3038,plain,1,13651,1932,1941,0,False,False
+3039,plain,1,13651A,1932,1941,0,False,False
+3040,plain,1,13176,1932,1941,0,False,False
+3041,plain,1,9386,1932,1941,1,False,True
+3042,plain,2,"9374, 9869",1932,1941,1,True,True
+3044,plain,2,"9253, 9891",1932,1941,0,True,False
+3047,plain,1,5515,1932,1941,0,False,False
+3053,plain,1,9862,1932,1941,1,False,True
+3054,plain,1,8019,1932,1941,1,False,True
+3056,plain,2,"8503, 13379",1932,1941,1,True,True
+3057,plain,1,13110,1932,1932,0,False,False
+3058,plain,1,9804,1932,1941,0,False,False
+3059,plain,1,13242,1932,1941,0,False,False
+3060,plain,1,9531,1932,1941,0,False,False
+3061,plain,1,10578,1932,1941,0,False,False
+3062,plain,1,9697,1932,1941,0,False,False
+3063,plain,1,12753C,1932,1934,0,False,False
+3064,plain,1,3029,1932,1941,0,False,False
+3066,plain,1,3029A,1932,1941,0,False,False
+307,plain,1,221,1902,1941,1,False,True
+3073,plain,1,3118,1932,1941,1,False,True
+3075,plain,1,1575C,1932,1941,0,False,False
+3076,plain,1,9568,1932,1941,0,False,False
+3077,plain,2,"12039, 13370A",1932,1941,1,True,True
+3078,plain,1,7633,1932,1941,0,False,False
+3079,plain,1,7633A,1932,1941,0,False,False
+3080,plain,1,7633B,1932,1941,0,False,False
+3081,plain,1,7117,1932,1941,1,False,True
+3082,plain,1,7134A,1932,1941,0,False,False
+3083,plain,1,9960,1932,1941,2,False,True
+3084,plain,1,7095,1932,1941,0,False,False
+3085,plain,1,9292A,1932,1941,0,False,False
+3088,plain,1,12017A,1932,1941,0,False,False
+3089,plain,2,"7627, 13165",1932,1941,0,True,False
+3091,plain,1,9417,1932,1941,0,False,False
+3092,plain,1,13161,1932,1941,0,False,False
+3093,plain,2,"8552, 9712A",1932,1941,0,True,False
+3095,plain,1,5073,1932,1941,1,False,True
+3096,plain,2,"8513, 9334",1932,1941,1,True,True
+3097,plain,1,1536,1932,1941,0,False,False
+31,plain,1,43,1880,1941,0,False,False
+3100,plain,1,13168,1932,1941,0,False,False
+3106,plain,1,13841,1932,1934,0,False,False
+3107,plain,1,1035,1932,1941,0,False,False
+3108,plain,1,9747B,1932,1941,0,False,False
+311,plain,1,9941,1932,1941,0,False,False
+3110,plain,2,"5053M, 5055A",1932,1941,1,True,True
+3112,plain,2,"271, 3050",1902,1941,2,True,True
+3113,plain,2,"268, 5171E",1902,1941,3,True,True
+3114,plain,2,"9006, 5171D",1932,1941,0,True,False
+3115,plain,1,9080A,1932,1941,0,False,False
+3116,plain,1,13181,1932,1941,0,False,False
+3117,plain,1,9880,1932,1941,0,False,False
+3119,plain,1,2604,1932,1941,0,False,False
+312,plain,1,4005,1932,1941,0,False,False
+3120,plain,1,5647,1932,1941,1,False,True
+3121,plain,1,314,1902,1941,3,False,True
+3122,plain,1,1658B,1932,1941,0,False,False
+3124,plain,2,"4102, 5068A",1932,1941,1,True,True
+3127,plain,1,9301,1932,1941,0,False,False
+3129,plain,1,2021A,1932,1941,0,False,False
+3131,plain,1,2652A,1932,1932,0,False,False
+3132,plain,1,9363,1932,1941,1,False,True
+3133,plain,1,13221,1932,1941,1,False,True
+3134,plain,1,7609,1932,1941,0,False,False
+3135,plain,1,5044A,1932,1941,0,False,False
+3136,plain,1,2673,1932,1941,0,False,False
+3137,plain,3,"13330, 14176, 4512B",1932,1941,3,True,True
+3138,plain,1,9071A,1932,1941,0,False,False
+3140,plain,1,13581A,1932,1941,0,False,False
+3144,plain,1,8529,1932,1941,0,False,False
+3145,plain,1,9077,1932,1941,0,False,False
+3146,plain,3,"552, 597, 13236",1902,1941,2,True,True
+3147,plain,1,13689,1932,1941,0,False,False
+3153,plain,1,5044A,1932,1941,0,False,False
+3154,plain,1,12666,1932,1932,0,False,False
+3155,plain,1,8125,1932,1941,1,False,True
+3156,plain,1,9772,1932,1941,0,False,False
+3157,plain,1,2678A,1932,1941,0,False,False
+3158,plain,1,13178,1932,1941,0,False,False
+3162,plain,2,"9251, 12621",1932,1941,0,True,False
+3163,plain,2,"4007, 7084",1932,1941,1,True,True
+3165,plain,1,9419,1932,1941,0,False,False
+3166,plain,1,9789A,1932,1941,1,False,True
+3168,plain,1,9715,1932,1941,1,False,True
+317,plain,1,9678,1932,1941,0,False,False
+3170,plain,1,9517,1932,1941,0,False,False
+3171,plain,1,5522,1932,1941,0,False,False
+3172,plain,1,14268,1932,1941,0,False,False
+3173,plain,1,9927A,1932,1941,0,False,False
+3174,plain,1,8506,1932,1941,0,False,False
+3175,plain,2,"9614, 2678A",1932,1941,1,True,True
+3176,plain,1,12704A,1932,1934,0,False,False
+3177,plain,1,1573A,1932,1941,0,False,False
+3178,plain,1,13902,1932,1941,0,False,False
+3179,plain,1,7086A,1932,1941,0,False,False
+3180,plain,1,13416A,1932,1941,0,False,False
+3182,plain,1,11070,1932,1941,0,False,False
+3183,plain,1,11055,1932,1941,0,False,False
+3184,plain,3,"253, 365, 13215A",1902,1941,2,True,True
+3186,plain,1,8531B,1932,1941,0,False,False
+3187,plain,1,10546,1932,1941,0,False,False
+3188,plain,1,1508,1932,1941,0,False,False
+319,plain,1,304A,1934,1941,0,False,False
+3191,plain,1,4009,1932,1941,0,False,False
+3192,plain,1,11114,1932,1941,0,False,False
+3193,plain,1,11113,1932,1934,0,False,False
+3196,plain,1,13678A,1932,1941,1,False,True
+3197,plain,1,13678,1932,1941,0,False,False
+3198,plain,2,"13098, 13403",1932,1941,0,True,False
+3199,plain,1,13402,1932,1941,1,False,True
+3200,plain,1,13388,1932,1941,1,False,True
+3201,plain,2,"13389, 8531A",1932,1941,1,True,True
+3202,plain,1,13390,1932,1941,0,False,False
+3203,plain,2,"10208, 13391A",1932,1941,0,True,False
+3204,plain,1,3148,1932,1941,0,False,False
+3205,plain,2,"10045, 13307",1932,1941,0,True,False
+3206,plain,1,10043,1932,1941,0,False,False
+3207,plain,1,1069,1932,1941,0,False,False
+321,plain,1,7520A,1932,1941,0,False,False
+3210,plain,1,9411,1932,1941,0,False,False
+3211,plain,1,14289,1932,1934,1,False,True
+3212,plain,1,14288,1932,1941,0,False,False
+3213,plain,2,"3030, 9410",1932,1941,0,True,False
+3214,plain,1,2175A,1932,1934,1,False,True
+3215,plain,1,13642,1932,1941,0,False,False
+3217,plain,1,7087A,1932,1941,0,False,False
+3218,plain,1,13661,1932,1941,2,False,True
+3219,plain,1,13641A,1932,1941,1,False,True
+322,plain,1,9130,1932,1941,0,False,False
+3220,plain,1,13642A,1932,1941,1,False,True
+3223,plain,1,235,1902,1941,1,False,True
+3225,plain,1,718,1902,1941,3,False,True
+3227,plain,1,11083B,1932,1941,2,False,True
+323,plain,1,11005,1932,1941,0,False,False
+3230,plain,1,4037,1932,1941,0,False,False
+3231,plain,1,14103,1932,1941,0,False,False
+3232,plain,2,"9033, 3019B",1932,1941,1,True,True
+3234,plain,1,13135,1932,1941,0,False,False
+3235,plain,1,13136,1932,1941,1,False,True
+3236,plain,1,13137,1932,1941,0,False,False
+3237,plain,1,13138,1932,1941,0,False,False
+3238,plain,1,13139,1932,1941,0,False,False
+3239,plain,1,13140,1932,1941,0,False,False
+3240,plain,1,13141,1932,1941,1,False,True
+3241,plain,2,"7062, 13142",1932,1941,2,True,True
+3242,plain,2,"13143, 9540B",1932,1941,0,True,False
+3246,plain,2,"9612, 13145",1932,1941,1,True,True
+3247,plain,2,"13062, 13146",1932,1941,1,True,True
+3249,plain,1,7120,1932,1941,1,False,True
+3250,plain,1,9228A,1932,1934,0,False,False
+3253,plain,1,9994,1932,1941,0,False,False
+326,plain,1,3104,1932,1941,0,False,False
+3262,plain,1,6521,1932,1941,0,False,False
+3264,plain,1,2524,1932,1941,0,False,False
+3265,plain,1,4109,1932,1941,1,False,True
+3266,plain,1,1658A,1932,1941,0,False,False
+3267,plain,1,13743,1932,1941,0,False,False
+3268,plain,1,8071,1932,1941,0,False,False
+3270,plain,1,13094B,1932,1941,0,False,False
+3271,plain,1,13088,1932,1941,0,False,False
+3272,plain,1,13108,1932,1941,1,False,True
+3274,plain,1,13088A,1932,1941,0,False,False
+3275,plain,1,14285,1932,1941,0,False,False
+3279,plain,1,8522,1932,1934,0,False,False
+3281,plain,1,8609A,1932,1941,0,False,False
+3282,plain,1,5076,1932,1941,2,False,True
+3285,plain,1,8061B,1932,1941,0,False,False
+3286,plain,1,1538A,1932,1941,1,False,True
+3287,plain,1,7625,1932,1941,0,False,False
+3289,plain,1,12589,1932,1941,0,False,False
+329,plain,1,11007,1932,1941,0,False,False
+3292,plain,1,8594A,1932,1941,1,False,True
+3293,plain,1,5109,1932,1941,0,False,False
+3294,plain,1,10047,1932,1941,0,False,False
+3295,plain,1,9905,1932,1941,0,False,False
+3296,plain,1,6587,1934,1941,0,False,False
+3299,plain,1,9016A,1932,1941,0,False,False
+33,plain,1,5666,1932,1941,0,False,False
+3300,plain,1,9015,1932,1941,0,False,False
+3301,plain,1,5067G,1932,1941,0,False,False
+3302,plain,1,8586,1932,1941,0,False,False
+3303,plain,1,14177,1932,1941,1,False,True
+3304,plain,1,7167,1932,1941,0,False,False
+3305,plain,1,9784,1932,1934,0,False,False
+3307,plain,1,9860,1932,1941,0,False,False
+331,plain,1,8532,1932,1941,0,False,False
+3310,plain,1,3030A,1932,1941,0,False,False
+3312,plain,1,14247,1932,1941,0,False,False
+3318,plain,2,"14248, 13135A",1932,1941,0,True,False
+3319,plain,1,1658C,1932,1941,0,False,False
+332,plain,1,12896,1932,1941,0,False,False
+3320,plain,2,"8048, 12021",1932,1941,1,True,True
+3326,plain,1,8069,1932,1941,2,False,True
+3327,plain,2,"495, 2681A",1902,1941,2,True,True
+3329,plain,1,1068,1934,1941,0,False,False
+3330,plain,1,9799,1932,1941,1,False,True
+3333,plain,1,227,1902,1941,1,False,True
+3334,plain,1,13089A,1932,1941,0,False,False
+3339,plain,1,3138B,1932,1941,0,False,False
+334,plain,1,2055,1932,1941,1,False,True
+3340,plain,2,"3138B, 3138D",1932,1941,0,True,False
+3341,plain,2,"14248A, 14284A",1932,1941,3,True,True
+3342,plain,1,13221A,1932,1941,2,False,True
+3343,plain,1,1007,1932,1941,0,False,False
+3345,plain,1,13749A,1932,1941,2,False,True
+3348,plain,1,7610,1932,1941,0,False,False
+3349,plain,2,"13146A, 14146A",1932,1941,1,True,True
+335,plain,1,7500,1932,1941,0,False,False
+3350,plain,1,9767,1932,1941,0,False,False
+3353,plain,1,4123C,1932,1941,0,False,False
+3354,plain,1,12702A,1932,1934,0,False,False
+3361,plain,1,3156,1932,1941,2,False,True
+3363,plain,1,9993,1932,1941,0,False,False
+3366,plain,2,"7153, 14047A",1932,1941,0,True,False
+3367,plain,1,13147A,1932,1941,0,False,False
+3368,plain,1,13147B,1932,1941,0,False,False
+3369,plain,1,13147C,1932,1941,0,False,False
+337,plain,1,11041,1932,1941,0,False,False
+3370,plain,2,"6081, 13147D",1932,1941,0,True,False
+3373,plain,1,13069B,1932,1941,0,False,False
+3375,plain,1,13147I,1932,1941,0,False,False
+3376,plain,2,"13147J, 7521A",1932,1941,1,True,True
+3377,plain,2,"7521, 13147K",1932,1941,1,True,True
+3378,plain,2,"2560, 13147L",1932,1941,0,True,False
+3379,plain,2,"13147M, 13601A",1932,1941,0,True,False
+3380,plain,2,"8046, 13147N",1932,1941,0,True,False
+3381,plain,1,13147O,1932,1941,0,False,False
+3382,plain,1,13147P,1932,1941,1,False,True
+3383,plain,2,"356, 13145A",1902,1941,0,True,False
+3384,plain,1,13145B,1932,1941,0,False,False
+3385,plain,1,13145C,1932,1941,0,False,False
+3386,plain,1,13146A,1932,1941,0,False,False
+3387,plain,1,13146B,1932,1941,0,False,False
+3392,plain,1,510,1902,1941,1,False,True
+3397,plain,1,5141,1932,1941,2,False,True
+3398,plain,1,3041A,1932,1941,0,False,False
+34,plain,1,27,1880,1941,4,False,True
+3400,plain,1,7599,1932,1941,0,False,False
+3401,plain,2,"1727, 11015",1932,1941,1,True,True
+3405,plain,1,14113A,1932,1941,1,False,True
+3406,plain,1,14114,1932,1941,0,False,False
+3408,plain,1,13736,1932,1934,1,False,True
+3409,plain,1,9790,1932,1941,0,False,False
+341,plain,1,11042,1932,1941,0,False,False
+3415,plain,1,13854,1932,1941,0,False,False
+3419,plain,1,13749,1932,1941,1,False,True
+3421,plain,1,13862,1932,1941,1,False,True
+3422,plain,1,8144A,1932,1941,0,False,False
+3423,plain,1,8142,1932,1941,0,False,False
+3424,plain,1,8190,1932,1941,0,False,False
+3429,plain,1,9014,1932,1941,1,False,True
+3430,plain,2,"5021B, 5022B",1932,1941,0,True,False
+3432,plain,1,8124,1932,1941,1,False,True
+3435,plain,1,9849,1932,1941,2,False,True
+3436,plain,2,"9846, 3036A",1932,1941,2,True,True
+3437,plain,1,9931,1932,1941,1,False,True
+3439,plain,1,9760A,1932,1941,0,False,False
+344,plain,1,687,1902,1941,1,False,True
+3440,plain,1,9788A,1932,1941,0,False,False
+3442,plain,1,9539A,1932,1941,0,False,False
+3443,plain,1,13803B,1932,1941,1,False,True
+3445,plain,1,5110,1932,1941,0,False,False
+3446,plain,2,"14240M, 2503A",1932,1941,0,True,False
+3447,plain,1,13192F,1932,1941,0,False,False
+3448,plain,1,12665B,1932,1934,0,False,False
+3449,plain,1,13642B,1932,1932,0,False,False
+3452,plain,1,12899,1932,1941,0,False,False
+3453,plain,1,12675,1932,1941,0,False,False
+3454,plain,2,"8535, 9712B",1932,1941,0,True,False
+3455,plain,1,13839,1932,1941,0,False,False
+3456,plain,1,13839A,1932,1941,0,False,False
+3457,plain,1,13855,1932,1941,0,False,False
+3458,plain,1,9551A,1932,1941,1,False,True
+3459,plain,1,13819,1932,1941,0,False,False
+346,plain,1,290,1902,1941,2,False,True
+3460,plain,1,13933A,1932,1941,1,False,True
+3461,plain,1,13691,1932,1941,0,False,False
+3462,plain,1,10207,1932,1941,1,False,True
+3463,plain,1,3036A,1932,1934,0,False,False
+3464,plain,1,12701,1932,1941,0,False,False
+3465,plain,1,12700,1932,1941,0,False,False
+3467,plain,1,9289,1932,1941,0,False,False
+3468,plain,1,13851C,1932,1941,0,False,False
+3469,plain,1,13851A,1932,1941,1,False,True
+3479,plain,1,13210,1932,1941,0,False,False
+3480,plain,1,13089,1932,1941,1,False,True
+3481,plain,1,9294,1932,1941,0,False,False
+3482,plain,1,11082,1932,1941,0,False,False
+3483,plain,2,"13144, 9294B",1932,1941,0,True,False
+3484,plain,1,5525,1932,1941,0,False,False
+3485,plain,1,13615B,1932,1941,0,False,False
+3486,plain,1,9016,1932,1941,0,False,False
+3487,plain,2,"247, 9470",1902,1941,4,True,True
+3488,plain,3,"341, 4501, 5650A",1902,1941,2,True,True
+3489,plain,1,9031A,1932,1941,0,False,False
+3492,plain,1,5024,1932,1941,0,False,False
+3493,plain,1,9388C,1932,1941,1,False,True
+3495,plain,1,14256,1932,1941,0,False,False
+3498,plain,1,7599M,1932,1934,1,False,True
+3499,plain,1,1574C,1932,1941,0,False,False
+35 L2,livret,1,152,1880,1941,5,False,True
+3503,plain,1,12052,1932,1941,0,False,False
+3505,plain,1,9880A,1932,1941,0,False,False
+3506,plain,2,"9296, 12865",1932,1941,1,True,True
+3508,plain,2,"14239, 14240M",1932,1941,0,True,False
+3510,plain,1,14021,1932,1941,1,False,True
+3514,plain,1,5025,1932,1941,0,False,False
+3515,plain,1,7131,1932,1941,0,False,False
+3519,plain,2,"3111, 14021",1932,1941,1,True,True
+3520,plain,2,"14021C, 2528A",1932,1941,0,True,False
+3521,plain,1,6516,1932,1941,1,False,True
+3525,plain,1,592,1902,1941,4,False,True
+3527,plain,1,3057B,1932,1941,0,False,False
+3528,plain,4,"3155, 7626, 3155A, 3155B",1932,1941,3,True,True
+3529,plain,1,7547,1932,1941,0,False,False
+3533,plain,1,13934B,1932,1941,0,False,False
+3534,plain,1,13863A,1932,1941,1,False,True
+3535,plain,1,13561,1932,1941,1,False,True
+3537,plain,1,12771,1932,1941,0,False,False
+3539,plain,1,7516,1932,1941,0,False,False
+354,plain,1,311A,1934,1941,0,False,False
+3541,plain,2,"441, 9807A",1902,1941,0,True,False
+3543,plain,1,5661,1932,1941,0,False,False
+3545,plain,1,7136D,1932,1941,0,False,False
+3547,plain,1,7109,1932,1941,1,False,True
+3551,plain,1,12036,1932,1941,1,False,True
+3552,plain,1,4517A,1932,1941,1,False,True
+3567,plain,1,9437B,1932,1941,0,False,False
+3568,plain,1,2628E,1932,1941,1,False,True
+3569,plain,1,2628F,1932,1941,0,False,False
+357,plain,2,"3529, 3624",1932,1941,0,True,False
+3570,plain,1,2628G,1932,1941,0,False,False
+3571,plain,1,9833,1932,1941,0,False,False
+3573,plain,1,9913C,1932,1941,0,False,False
+3574,plain,1,351,1902,1941,1,False,True
+3575,plain,1,12708,1932,1941,0,False,False
+3579,plain,2,"2628F, 9250A",1932,1941,0,True,False
+3582,plain,1,13869,1932,1941,0,False,False
+3584,plain,1,13843,1932,1941,1,False,True
+3585,plain,2,"10212, 10211A",1932,1941,1,True,True
+3587,plain,1,9768,1932,1941,1,False,True
+3592,plain,1,13243A,1932,1941,0,False,False
+3593,plain,1,8189,1932,1941,1,False,True
+3595,plain,1,8026,1932,1941,1,False,True
+3597,plain,1,13331A,1932,1941,0,False,False
+3599,plain,1,13934A,1932,1941,2,False,True
+360,plain,1,9930A,1932,1941,2,False,True
+3601,plain,1,9047,1932,1941,1,False,True
+3603,plain,1,6563A,1932,1941,1,False,True
+3605,plain,1,9229,1932,1934,0,False,False
+3609,plain,2,"500, 9519A",1902,1941,1,True,True
+361,plain,1,1595,1932,1941,1,False,True
+3611,plain,1,9910,1932,1941,0,False,False
+3612,plain,2,"3521, 3528",1932,1941,0,True,False
+3613,plain,2,"4001, 4551A",1932,1941,2,True,True
+3614,plain,1,278,1906,1941,2,False,True
+3615,plain,1,14035,1932,1941,0,False,False
+3619,plain,1,11072,1932,1941,1,False,True
+362,plain,1,1594,1932,1941,1,False,True
+3629,plain,1,12591,1932,1941,0,False,False
+363,plain,1,1510,1932,1941,0,False,False
+3631,plain,1,6057A,1932,1941,0,False,False
+3633,plain,1,9524,1932,1941,1,False,True
+3634,plain,1,9593,1932,1941,0,False,False
+3635,plain,1,3137A,1932,1941,0,False,False
+3639,plain,1,13781C,1932,1941,0,False,False
+3640,plain,1,9838,1932,1941,0,False,False
+3641,plain,2,"10577, 11085C",1932,1941,0,True,False
+3642,plain,2,"2573, 13255A",1932,1941,0,True,False
+3643,plain,1,5570,1932,1941,0,False,False
+3644,plain,1,8512A,1932,1941,0,False,False
+3645,plain,2,"13153, 13199",1932,1941,0,True,False
+3646,plain,1,2628H,1932,1941,0,False,False
+3647,plain,2,"9298, 13393",1932,1941,1,True,True
+3649,plain,1,9439,1932,1941,0,False,False
+365,plain,1,13054,1932,1941,0,False,False
+3653,plain,1,13744M,1932,1941,0,False,False
+3654,plain,1,13744,1932,1941,0,False,False
+3655,plain,2,"9371, 13535A",1932,1941,1,True,True
+3656,plain,1,14035A,1932,1941,0,False,False
+3657,plain,3,"14035B, 9358A, 9380A",1932,1941,0,True,False
+3658,plain,1,14036A,1932,1941,0,False,False
+3659,plain,1,14036,1932,1941,1,False,True
+366,plain,1,5133,1932,1941,0,False,False
+3660,plain,1,14037,1932,1941,0,False,False
+3661,plain,2,"13692, 14037B",1932,1941,1,True,True
+3663,plain,1,8520,1932,1941,2,False,True
+3665,plain,1,7128E,1934,1941,1,False,True
+3666,plain,2,"376, 378",1902,1941,4,True,True
+3667,plain,1,5568A,1932,1941,0,False,False
+3668,plain,1,5053,1932,1941,0,False,False
+3669,plain,1,5053M,1932,1934,1,False,True
+367,plain,2,"12890, 13722",1932,1941,1,True,True
+3670,plain,1,5053A,1932,1941,0,False,False
+3671,plain,2,"1565, 14221",1932,1941,0,True,False
+3677,plain,1,13859,1932,1941,1,False,True
+3679,plain,2,"9463, 13531",1932,1941,0,True,False
+3680,plain,2,"9441, 13576",1932,1941,3,True,True
+3681,plain,1,12851A,1932,1941,0,False,False
+3682,plain,1,450,1902,1941,2,False,True
+3683,plain,1,13740,1932,1941,0,False,False
+3685,plain,1,13796A,1932,1941,0,False,False
+3687,plain,1,331,1902,1941,3,False,True
+3688,plain,1,330,1902,1941,1,False,True
+3689,plain,1,8610A,1932,1941,0,False,False
+369,plain,1,11003,1932,1941,0,False,False
+3690,plain,1,10512,1932,1941,0,False,False
+3691,plain,2,"272, 1577",1902,1941,2,True,True
+3693,plain,1,5071D,1932,1941,1,False,True
+3697,plain,1,12584,1932,1941,0,False,False
+3698,plain,1,590,1902,1941,1,False,True
+3699,plain,1,13707,1932,1941,0,False,False
+37,plain,1,40,1880,1941,4,False,True
+3701,plain,1,5633,1932,1941,0,False,False
+3703,plain,1,13268,1932,1941,0,False,False
+3707,plain,1,8597A,1932,1941,0,False,False
+3711,plain,1,13774C,1932,1941,0,False,False
+3712,plain,1,9836,1932,1941,0,False,False
+372,plain,1,12780,1932,1941,0,False,False
+3720,plain,1,9421A,1932,1941,0,False,False
+3721,plain,2,"12009, 8588A",1932,1941,1,True,True
+3727,plain,1,13020B,1932,1941,0,False,False
+3729,plain,1,8522,1932,1934,0,False,False
+3731,plain,1,8588A,1932,1941,1,False,True
+3733,plain,1,13331B,1932,1941,0,False,False
+3735,plain,1,13656,1932,1941,0,False,False
+374,plain,1,13034,1932,1941,2,False,True
+3741,plain,1,11111A,1932,1941,0,False,False
+3744,plain,1,9379,1932,1941,0,False,False
+3745,plain,1,9520,1932,1941,2,False,True
+3747,plain,1,13710,1932,1941,1,False,True
+375,plain,1,9930,1932,1941,0,False,False
+3752,plain,1,9703A,1932,1941,2,False,True
+3753,plain,2,"8126, 11072M",1932,1941,2,True,True
+3756,plain,1,537A,1934,1941,0,False,False
+3757,plain,1,1634A,1932,1941,0,False,False
+3758,plain,1,537B,1934,1941,0,False,False
+376,plain,1,9939,1932,1941,1,False,True
+3760,plain,1,544A,1934,1941,0,False,False
+3762,plain,1,5534,1932,1941,1,False,True
+3764,plain,1,1558A,1932,1941,0,False,False
+3765,plain,1,14224,1932,1941,1,False,True
+3767,plain,1,12735,1932,1941,0,False,False
+3768,plain,2,"9583, 12120",1932,1941,1,True,True
+3769,plain,1,9307,1932,1941,0,False,False
+377,plain,1,7520,1932,1941,0,False,False
+3770,plain,2,"13049, 13255B",1932,1941,1,True,True
+3772,plain,2,"8156, 8156A",1932,1941,2,True,True
+3776,plain,1,9575A,1932,1941,1,False,True
+3779,plain,1,9809,1932,1941,1,False,True
+3782,plain,2,"13527, 13527A",1932,1941,2,True,True
+3783,plain,1,14072M,1932,1934,1,False,True
+3785,plain,1,8533,1932,1941,0,False,False
+3786,plain,1,8533A,1932,1941,0,False,False
+3787,plain,2,"11099, 8533B",1932,1941,0,True,False
+3788,plain,1,3019,1932,1934,0,False,False
+3789,plain,1,5585B,1932,1941,0,False,False
+3790,plain,1,12119,1932,1941,0,False,False
+3791,plain,2,"10224A, 14039A",1932,1941,1,True,True
+3792,plain,2,"299, 9549",1902,1941,4,True,True
+3793,plain,1,9900A,1932,1941,1,False,True
+3794,plain,1,7661,1932,1941,2,False,True
+3795,plain,1,3634,1932,1941,0,False,False
+3796,plain,1,13570,1932,1941,0,False,False
+3798,plain,1,8505,1932,1941,1,False,True
+3799,plain,1,13082,1932,1941,0,False,False
+38,plain,1,41,1880,1941,0,False,False
+3800,plain,1,9712C,1932,1941,0,False,False
+3801,plain,1,12588,1932,1941,0,False,False
+3802,plain,1,14223A,1932,1941,1,False,True
+3805,plain,1,9627,1932,1941,1,False,True
+3806,plain,1,9440,1932,1941,2,False,True
+3807,plain,2,"13071, 14019A",1932,1941,2,True,True
+3808,plain,3,"9575, 14019, 14021",1932,1941,3,True,True
+3809,plain,1,14019B,1932,1941,0,False,False
+3811,plain,1,9808,1932,1941,1,False,True
+3812,plain,1,5150,1932,1941,0,False,False
+3813,plain,1,11104,1932,1941,0,False,False
+3814,plain,1,13877,1932,1941,1,False,True
+3815,plain,1,9743,1932,1941,0,False,False
+3817,plain,1,3017B,1932,1941,0,False,False
+3818,plain,1,3501B,1932,1941,1,False,True
+3819,plain,2,"12673, 13561M",1932,1941,0,True,False
+3821,plain,1,13227,1932,1941,0,False,False
+3823,plain,1,13225,1932,1941,0,False,False
+3824,plain,1,5643,1932,1941,0,False,False
+3825,plain,2,"9695A, 9695C",1932,1941,2,True,True
+3826,plain,2,"1708, 12736",1932,1941,2,True,True
+3827,plain,1,7181,1932,1941,0,False,False
+3828,plain,1,4500M,1932,1934,0,False,False
+3830,plain,1,550,1902,1941,1,False,True
+3832,plain,2,"540, 14039B",1902,1941,2,True,True
+3833,plain,2,"8105, 14039C",1932,1941,0,True,False
+3834,plain,1,14039D,1932,1941,0,False,False
+3835,plain,2,"12595, 14039E",1932,1941,0,True,False
+3837,plain,1,9775,1932,1941,0,False,False
+3839,plain,1,8508,1932,1941,1,False,True
+3841,plain,1,14258,1932,1941,0,False,False
+3842,plain,2,"2103, 12776",1932,1941,1,True,True
+3843,plain,1,2102,1932,1941,0,False,False
+3844,plain,3,"8583, 14039D, 2102A",1932,1941,0,True,False
+3845,plain,1,9473A,1932,1941,0,False,False
+3846,plain,1,4144,1932,1941,0,False,False
+3848,plain,1,13513,1932,1941,1,False,True
+3849,plain,1,7631,1932,1941,0,False,False
+3850,plain,1,13532,1932,1934,0,False,False
+3851,plain,1,9528A,1932,1941,1,False,True
+3852,plain,1,13053,1932,1941,1,False,True
+3853,plain,2,"274, 9528C",1902,1941,4,True,True
+3854,plain,1,13386,1932,1941,0,False,False
+3855,plain,1,9526,1932,1941,1,False,True
+3856,plain,1,10557,1932,1941,1,False,True
+3857,plain,1,6669,1932,1941,0,False,False
+3858,plain,2,"2175, 12570A",1932,1941,2,True,True
+3860,plain,1,3521M,1932,1934,1,False,True
+3862,plain,1,12863,1932,1941,0,False,False
+3869,plain,1,13841M,1932,1934,0,False,False
+3870,plain,1,13841A,1932,1934,0,False,False
+3871,plain,1,13843M,1932,1934,0,False,False
+3872,plain,1,13843A,1932,1934,0,False,False
+3873,plain,1,13692M,1934,1934,0,False,False
+3874,plain,1,13692A,1932,1941,1,False,True
+3875,plain,1,13574M,1932,1941,1,False,True
+3876,plain,3,"12590, 3563A, 8062B",1932,1941,1,True,True
+3877,plain,1,9528B,1932,1941,2,False,True
+3878,plain,1,9528,1932,1941,1,False,True
+3879,plain,1,5621,1932,1941,1,False,True
+3880,plain,1,9527A,1932,1941,1,False,True
+3881,plain,1,13916,1932,1941,0,False,False
+3882,plain,1,7660,1934,1941,1,False,True
+3883,plain,1,13509A,1932,1941,1,False,True
+3884,plain,2,"10042, 13520",1932,1941,1,True,True
+3885,plain,1,9527,1932,1941,1,False,True
+3886,plain,1,12876,1932,1941,0,False,False
+3887,plain,1,12570,1932,1941,0,False,False
+3888,plain,1,12570M,1932,1934,0,False,False
+3889,plain,1,9074,1932,1941,0,False,False
+3890,plain,1,9863B,1932,1941,0,False,False
+3893,plain,1,9889,1932,1941,1,False,True
+3894,plain,1,8111,1932,1941,0,False,False
+3895,plain,1,9863A,1932,1941,1,False,True
+3896,plain,1,9519B,1932,1941,1,False,True
+3898,plain,1,10256,1932,1941,0,False,False
+3899,plain,1,1550B,1932,1941,1,False,True
+3900,plain,1,2021,1932,1941,0,False,False
+3902,plain,1,6070,1932,1941,1,False,True
+3903,plain,1,13118,1932,1941,1,False,True
+3904,plain,2,"9017, 9017C",1932,1941,1,True,True
+3905,plain,1,12526A,1932,1941,0,False,False
+391,plain,1,12044,1932,1941,0,False,False
+392,plain,1,11002,1932,1941,0,False,False
+3923,plain,1,12138,1932,1941,0,False,False
+3924,plain,1,13050,1932,1941,0,False,False
+3928,plain,1,13807A,1932,1941,2,False,True
+393,plain,1,5133A,1932,1941,0,False,False
+3931,plain,1,5076A,1932,1941,0,False,False
+3932,plain,1,13590B,1932,1941,0,False,False
+3933,plain,1,12869,1932,1941,0,False,False
+3934,plain,1,14225D,1932,1941,1,False,True
+3935,plain,1,14199B,1932,1941,0,False,False
+3936,plain,1,12524,1932,1941,0,False,False
+3937,plain,1,13822,1932,1941,0,False,False
+3942,plain,1,13592,1932,1941,0,False,False
+3943,plain,1,13582E,1932,1941,0,False,False
+3944,plain,1,9207,1932,1941,0,False,False
+3945,plain,1,13202A,1932,1941,0,False,False
+3946,plain,1,14077,1932,1941,0,False,False
+3947,plain,1,12887,1932,1941,0,False,False
+3948,plain,1,13857,1932,1941,1,False,True
+3949,plain,1,13857A,1932,1941,0,False,False
+3950,plain,1,14243,1932,1941,0,False,False
+3951,plain,1,12073A,1932,1934,0,False,False
+3952,plain,1,13842,1932,1941,1,False,True
+3955,plain,2,"13959, 13962",1932,1941,0,True,False
+3956,plain,2,"12041, 14051",1932,1941,1,True,True
+3957,plain,1,13595,1932,1941,0,False,False
+3958,plain,1,13596,1932,1941,0,False,False
+3959,plain,1,11070A,1932,1941,0,False,False
+396,plain,1,12710,1932,1941,2,False,True
+3960,plain,1,7151,1932,1941,0,False,False
+3961,plain,1,12523,1932,1941,0,False,False
+3962,plain,1,215,1902,1941,2,False,True
+3963,plain,1,4097,1932,1941,0,False,False
+3965,plain,2,"3617A, 460A",1932,1941,1,True,True
+3966,plain,1,14158,1932,1941,0,False,False
+3967,plain,1,9833A,1932,1941,0,False,False
+3969,plain,1,13899,1932,1941,0,False,False
+3970,plain,1,13899B,1932,1941,0,False,False
+3972,plain,2,"3506, 13899A",1932,1941,1,True,True
+3973,plain,2,"3531, 8082",1932,1941,0,True,False
+3974,plain,1,8084A,1932,1941,1,False,True
+3975,plain,1,9546B,1932,1941,2,False,True
+3976,plain,1,13709,1932,1941,0,False,False
+3977,plain,1,13962B,1932,1941,0,False,False
+3978,plain,1,13962,1932,1941,0,False,False
+3979,plain,1,13961,1932,1941,1,False,True
+3980,plain,1,13958,1932,1941,1,False,True
+3982,plain,1,7624,1932,1941,0,False,False
+3984,plain,1,13147Q,1932,1941,0,False,False
+3985,plain,4,"267, 276, 12036A, 13145D",1902,1941,3,True,True
+3986,plain,3,"12582, 13713, 13147R",1932,1941,0,True,False
+3987,plain,2,"13145E, 4081A",1932,1941,0,True,False
+399,plain,1,460,1902,1941,1,False,True
+3991,plain,1,12669,1932,1932,0,False,False
+3992,plain,2,"12692, 14270",1932,1941,0,True,False
+3993,plain,1,6025A,1932,1941,0,False,False
+3994,plain,1,700,1902,1941,2,False,True
+3995,plain,2,"5547, 9836A",1932,1941,1,True,True
+3996,plain,2,"9857, 7091D",1932,1941,2,True,True
+3997,plain,1,4082C,1932,1941,0,False,False
+3998,plain,2,"12519, 13918",1932,1941,0,True,False
+3999,plain,1,13069C,1932,1941,1,False,True
+4001,plain,2,"8050, 13142A",1932,1941,0,True,False
+4002,plain,1,8051,1932,1941,0,False,False
+4008,plain,1,12661,1932,1941,0,False,False
+4010,plain,1,13567,1932,1941,0,False,False
+4011,plain,1,12692A,1932,1934,0,False,False
+4012,plain,1,12692M,1932,1934,1,False,True
+4013,plain,2,"12585, 12692B",1932,1941,0,True,False
+4014,plain,1,4512G,1932,1941,0,False,False
+4015,plain,1,12038A,1932,1941,0,False,False
+4016,plain,1,12038,1932,1941,0,False,False
+4017,plain,2,"11076A, 12038B",1932,1941,0,True,False
+4018,plain,1,9528D,1932,1941,1,False,True
+4019,plain,1,10253D,1932,1941,0,False,False
+402,plain,2,"12854, 13061M",1932,1941,2,True,True
+4021,plain,1,604,1902,1941,2,False,True
+4022,plain,1,14202A,1932,1941,0,False,False
+4023,plain,2,"14202B, 9810A",1932,1941,0,True,False
+4024,plain,1,13147S,1932,1941,0,False,False
+4026,plain,1,3029B,1932,1941,0,False,False
+4027,plain,1,7085,1932,1941,0,False,False
+4029,plain,1,8514,1932,1941,0,False,False
+4032,plain,1,9112B,1932,1941,0,False,False
+4033,plain,1,8064,1932,1941,0,False,False
+4034,plain,1,555,1902,1941,1,False,True
+4035,plain,1,1051A,1932,1941,0,False,False
+4040,plain,1,4054,1932,1941,0,False,False
+4045,plain,1,8548A,1932,1941,0,False,False
+4046,plain,1,8548B,1932,1941,0,False,False
+4047,plain,3,"574, 2024, 14079",1902,1941,3,True,True
+4048,plain,2,"8512B, 8549A",1932,1941,1,True,True
+4049,plain,1,13807,1932,1941,1,False,True
+4052,plain,1,14143C,1934,1941,0,False,False
+4053,plain,1,14143M,1934,1934,0,False,False
+4054,plain,1,14143,1932,1941,1,False,True
+4055,plain,1,3610C,1932,1941,0,False,False
+4057,plain,1,12771A,1932,1941,0,False,False
+4060,plain,2,"286, 5582B",1902,1941,2,True,True
+4061,plain,1,3154A,1932,1941,0,False,False
+4065,plain,1,7623,1932,1941,0,False,False
+4066,plain,1,13558,1932,1941,0,False,False
+4067,plain,2,"9017B, 9018A",1932,1941,0,True,False
+4068,plain,1,8026A,1932,1941,1,False,True
+4069,plain,1,5163,1932,1934,0,False,False
+4070,plain,2,"720, 5163A",1902,1941,3,True,True
+4071,plain,1,5163B,1932,1941,1,False,True
+4072,plain,1,3128,1934,1934,0,False,False
+4073,plain,2,"2509, 9759",1932,1941,1,True,True
+4074,plain,1,14199,1932,1941,1,False,True
+4075,plain,1,14224A,1934,1934,0,False,False
+4076,plain,1,14225B,1932,1941,1,False,True
+4077,plain,1,14224,1932,1941,1,False,True
+4079,plain,2,"12745, 3128M",1932,1941,2,True,True
+4080,plain,1,12722,1932,1941,2,False,True
+4081,plain,1,1572,1932,1941,1,False,True
+4082,plain,1,12527,1932,1941,1,False,True
+4083,plain,1,8543,1932,1941,2,False,True
+4084,plain,2,"12137, 8549A",1932,1941,0,True,False
+4085,plain,1,8541,1932,1941,1,False,True
+4088,plain,1,3551,1932,1941,1,False,True
+409,plain,1,2000,1932,1941,0,False,False
+4091,plain,1,6064,1932,1941,1,False,True
+4091B,child_letter,1,13634B,1932,1941,2,False,True
+4092,plain,1,1107M,1934,1934,0,False,False
+4094,plain,1,9971,1932,1941,0,False,False
+4096,plain,2,"4176, 14146B",1932,1941,1,True,True
+4097,plain,1,431,1902,1941,2,False,True
+"41, 49 L2",compound,1,17,1880,1941,0,False,False
+410,plain,1,4073,1932,1941,0,False,False
+4100,plain,1,14210,1932,1941,1,False,True
+4102,plain,1,400,1902,1941,2,False,True
+4105,plain,1,8074,1932,1941,1,False,True
+4106,plain,1,9869,1932,1934,1,False,True
+4107,plain,1,9862,1932,1941,1,False,True
+4111,plain,1,13510,1932,1941,1,False,True
+4113,plain,1,2582A,1934,1941,0,False,False
+4114,plain,1,9114,1932,1941,1,False,True
+4115,plain,1,9114A,1932,1941,2,False,True
+4116,plain,1,9114B,1934,1941,0,False,False
+4117,plain,2,"493A, 9114C",1934,1941,2,True,True
+4118,plain,2,"617, 9904",1902,1941,3,True,True
+4119,plain,1,615,1902,1941,2,False,True
+412,plain,1,4040,1932,1941,0,False,False
+4120,plain,1,8586A,1934,1941,0,False,False
+4121,plain,1,13244A,1934,1941,0,False,False
+4122,plain,2,"13235, 3521A",1932,1941,1,True,True
+4123,plain,1,13765A,1934,1941,0,False,False
+4124,plain,1,8592,1932,1941,1,False,True
+4125,plain,1,12529,1932,1941,1,False,True
+4126,plain,1,3617I,1934,1941,0,False,False
+4127,plain,2,"8523, 4014A",1932,1941,2,True,True
+4128,plain,2,"9494, 8523A",1932,1941,1,True,True
+4129,plain,2,"8520, 9490",1932,1941,3,True,True
+4130,plain,1,8548C,1934,1941,0,False,False
+4135,plain,3,"1616, 10007, 12601A",1932,1941,0,True,False
+4136,plain,2,"10002, 12600",1932,1941,3,True,True
+4137,plain,1,11105A,1934,1941,0,False,False
+414,plain,1,4043,1932,1941,1,False,True
+4140,plain,1,13803C,1934,1941,0,False,False
+4141,plain,1,13569A,1934,1941,0,False,False
+4142,plain,1,3562A,1934,1941,1,False,True
+4143,plain,1,10002,1932,1941,1,False,True
+4144,plain,1,13591,1932,1941,1,False,True
+4145,plain,2,"10007, 13532",1932,1941,0,True,False
+4146,plain,3,"587, 13111D, 13111M",1902,1941,2,True,True
+4147,plain,1,13111,1932,1941,1,False,True
+4148,plain,1,13805,1932,1941,1,False,True
+415,plain,1,9972A,1941,1941,0,False,False
+4150,plain,1,3617J,1934,1941,1,False,True
+4151,plain,1,9108M,1932,1934,0,False,False
+4152,plain,1,9020D,1934,1941,0,False,False
+415284444,plain,1,9972,1932,1941,1,False,True
+4153,plain,1,11047,1932,1941,0,False,False
+4154,plain,1,3609,1932,1941,1,False,True
+4155,plain,1,3609E,1934,1941,0,False,False
+416,plain,1,359,1902,1941,1,False,True
+4163,plain,1,13807B,1934,1941,1,False,True
+4166,plain,1,14102,1932,1941,1,False,True
+4167,plain,1,5135A,1932,1941,2,False,True
+4178,plain,1,13738E,1934,1941,0,False,False
+418,plain,1,10582,1932,1941,0,False,False
+4180,plain,1,12501,1932,1941,1,False,True
+4181,plain,1,13679A,1932,1941,0,False,False
+4182,plain,1,10521,1932,1941,1,False,True
+4183,plain,1,7101B,1934,1941,0,False,False
+4184,plain,1,13730A,1941,1941,0,False,False
+4186,plain,1,5076B,1941,1941,0,False,False
+4187,plain,1,5076C,1941,1941,0,False,False
+4188,plain,1,368,1902,1941,1,False,True
+4195,plain,1,11112A,1941,1941,0,False,False
+4196,plain,1,342,1902,1941,1,False,True
+4197,plain,1,11087,1932,1941,1,False,True
+4199,plain,2,"4159, 2631A",1932,1941,1,True,True
+4200,plain,1,14244,1932,1941,1,False,True
+4203,plain,1,8512,1932,1941,2,False,True
+4204,plain,1,10265,1932,1941,2,False,True
+4207,plain,1,14067A,1941,1941,0,False,False
+4209,plain,1,706,1902,1941,1,False,True
+421,plain,1,9946,1932,1941,0,False,False
+4211,plain,1,6012,1932,1941,1,False,True
+4213,plain,1,4055,1932,1941,0,False,False
+4214,plain,1,3524A,1932,1941,1,False,True
+422,plain,1,3631,1932,1941,0,False,False
+4220,plain,1,13803,1932,1941,1,False,True
+4221,plain,1,5668A,1941,1941,0,False,False
+4222,plain,1,13191,1932,1941,1,False,True
+4223,plain,1,638,1902,1941,4,False,True
+4224,plain,1,638A,1934,1941,1,False,True
+4228,plain,1,13071A,1941,1941,0,False,False
+4229,plain,4,"594, 595, 605, 13073",1902,1941,9,True,True
+4230,plain,1,5622,1932,1941,1,False,True
+4232,plain,1,9817D,1941,1941,0,False,False
+4233,plain,1,9817E,1941,1941,0,False,False
+4234,plain,1,9817F,1941,1941,0,False,False
+4235,plain,1,9817G,1941,1941,0,False,False
+4237,plain,1,7101C,1941,1941,0,False,False
+4238,plain,1,13358A,1941,1941,0,False,False
+4241,plain,1,9443,1932,1941,2,False,True
+4242,plain,1,9441,1932,1941,2,False,True
+4243,plain,1,9440,1932,1941,2,False,True
+4244,plain,2,"12877, 10509A",1932,1941,2,True,True
+4245,plain,1,9985,1932,1941,2,False,True
+4246,plain,1,9974,1932,1941,2,False,True
+4247,plain,1,3004A,1941,1941,0,False,False
+4249,plain,1,9900B,1932,1941,2,False,True
+425,plain,1,319,1902,1941,1,False,True
+4255,plain,1,7110,1932,1941,1,False,True
+4258,plain,1,13958A,1932,1941,2,False,True
+4259,plain,1,630,1902,1941,3,False,True
+4262,plain,1,13089,1932,1941,1,False,True
+4264,plain,1,9863D,1941,1941,0,False,False
+4268,plain,1,9864E,1941,1941,0,False,False
+427,plain,1,664,1902,1941,3,False,True
+4273,plain,1,682B,1941,1941,0,False,False
+4277,plain,1,12775,1932,1941,1,False,True
+4278,plain,1,13701,1932,1941,2,False,True
+4280,plain,2,"13266, 13700",1932,1941,4,True,True
+4281,plain,1,13070A,1932,1941,2,False,True
+4282,plain,1,3154B,1941,1941,0,False,False
+4283,plain,2,"2175, 3154C",1932,1941,2,True,True
+4284,plain,2,"10258, 3154D",1932,1941,1,True,True
+4285,plain,2,"7620, 3154E",1932,1941,1,True,True
+4286,plain,2,"3154F, 635A",1934,1941,1,True,True
+4287,plain,1,3154G,1941,1941,0,False,False
+4291,plain,1,9223,1932,1941,1,False,True
+4307,plain,1,12150,1932,1941,2,False,True
+4314,plain,1,8191,1932,1941,0,False,False
+434,plain,1,313,1902,1941,3,False,True
+435,plain,1,1024,1932,1941,0,False,False
+436,plain,1,1022,1932,1941,0,False,False
+4372,plain,1,12153,1932,1941,1,False,True
+438,plain,1,8021,1932,1934,0,False,False
+439,plain,1,7003,1932,1941,1,False,True
+440,plain,1,586,1902,1941,3,False,True
+4405,plain,1,3520,1932,1941,1,False,True
+441,plain,1,8516,1932,1941,0,False,False
+443,plain,1,4171,1932,1941,0,False,False
+4439,plain,1,665,1902,1941,2,False,True
+444,plain,1,9973B,1941,1941,0,False,False
+4441,plain,1,3607A,1932,1941,0,False,False
+4450,plain,1,601A,1934,1941,0,False,False
+4459,plain,1,3514,1932,1941,1,False,True
+447,plain,1,4174,1932,1941,1,False,True
+448,plain,1,4173,1932,1941,1,False,True
+4481,plain,2,"1514, 1527",1932,1941,0,True,False
+4487,plain,1,13071,1932,1941,1,False,True
+4488,plain,1,1516,1932,1941,0,False,False
+449,plain,1,13356,1932,1932,0,False,False
+4495,plain,1,5516,1932,1941,1,False,True
+452,plain,1,11091,1932,1941,0,False,False
+4528,plain,1,601,1902,1941,2,False,True
+4534,plain,1,12040,1932,1941,1,False,True
+4562,plain,1,374,1902,1941,3,False,True
+457,plain,1,10505,1932,1941,0,False,False
+4589,plain,1,5639,1932,1941,1,False,True
+4590,plain,1,13342,1932,1941,0,False,False
+4591,plain,1,13336,1932,1941,0,False,False
+4592,plain,1,13335,1932,1941,0,False,False
+4593,plain,1,12814,1932,1941,1,False,True
+4594,plain,1,13897,1932,1941,0,False,False
+460,plain,1,1102,1932,1941,0,False,False
+461,plain,1,1103,1932,1941,0,False,False
+4617,plain,1,12152,1932,1941,1,False,True
+4619,plain,1,5568,1932,1941,1,False,True
+4628,plain,1,3614,1932,1941,0,False,False
+4629,plain,1,1091,1932,1941,1,False,True
+463,plain,1,260,1902,1941,2,False,True
+464,plain,1,4039,1932,1941,0,False,False
+4640,plain,1,8144,1932,1941,0,False,False
+4649,plain,1,711,1902,1941,2,False,True
+465,plain,1,4039A,1932,1941,0,False,False
+4657,plain,1,13896,1932,1941,0,False,False
+466,plain,1,4029,1932,1941,0,False,False
+4666,plain,1,295,1902,1941,1,False,True
+467,plain,1,4029A,1932,1941,0,False,False
+468,plain,1,4035,1932,1941,2,False,True
+469,plain,1,4041,1932,1941,0,False,False
+4705,plain,1,10566,1932,1941,0,False,False
+4728,plain,1,714,1902,1941,1,False,True
+473,plain,1,11097,1932,1941,0,False,False
+4736,plain,1,350,1902,1941,2,False,True
+474,plain,1,322,1902,1941,1,False,True
+4743,plain,1,3638,1932,1941,0,False,False
+4748,plain,1,507,1902,1941,2,False,True
+4750,plain,1,13771,1932,1941,2,False,True
+4754,plain,1,1726,1932,1941,0,False,False
+4770,plain,1,10054,1932,1941,0,False,False
+4784,plain,1,13699,1932,1941,1,False,True
+4786,plain,1,5544,1932,1941,0,False,False
+4802,plain,1,12151,1932,1941,1,False,True
+482,plain,1,6005,1932,1941,0,False,False
+4828,plain,1,5606,1932,1941,1,False,True
+483,plain,1,9944,1932,1941,0,False,False
+4833,plain,1,1697,1932,1941,1,False,True
+4839,plain,1,564,1902,1941,1,False,True
+485,plain,1,6503,1932,1941,1,False,True
+489,plain,1,2686,1934,1941,0,False,False
+49,plain,1,1512,1932,1941,1,False,True
+4915,plain,1,6662,1932,1941,0,False,False
+4949,plain,1,563,1902,1941,1,False,True
+4958,plain,1,5617,1932,1941,1,False,True
+4977,plain,1,8008,1932,1941,0,False,False
+4980,plain,1,5601,1932,1941,0,False,False
+4981,plain,1,8031,1932,1941,1,False,True
+4982,plain,1,8022,1932,1941,0,False,False
+4983,plain,1,8025,1932,1941,0,False,False
+4988,plain,1,14017,1932,1941,0,False,False
+499,plain,1,4064,1932,1941,1,False,True
+4990,plain,1,1716,1932,1941,0,False,False
+4999,plain,1,14272,1932,1941,0,False,False
+5,plain,1,3,1880,1941,4,False,True
+50 L2,livret,1,22,1877,1941,5,False,True
+5008,plain,1,606,1902,1941,1,False,True
+5009,plain,1,8192,1932,1941,0,False,False
+502,plain,1,445,1902,1941,1,False,True
+5024,plain,1,3607B,1932,1941,0,False,False
+5041,plain,1,8155,1932,1941,2,False,True
+506,plain,1,5027,1932,1941,0,False,False
+507,plain,1,633A,1934,1941,0,False,False
+508,plain,1,408A,1934,1941,0,False,False
+509,plain,1,4052,1932,1941,0,False,False
+51,plain,1,633,1902,1941,3,False,True
+51 L2,livret,1,12,1880,1941,1,False,True
+510,plain,2,"4506, 5611",1932,1941,0,True,False
+5105,plain,1,1725,1932,1941,0,False,False
+5108,plain,1,3501A,1932,1941,1,False,True
+5125,plain,1,10065,1932,1941,0,False,False
+5130,plain,1,9564,1932,1941,0,False,False
+5131,plain,1,1029,1932,1941,0,False,False
+514,plain,1,13426,1932,1941,0,False,False
+5140,plain,1,10073,1932,1941,0,False,False
+5142,plain,1,1003,1932,1941,0,False,False
+5143,plain,1,1004,1932,1941,0,False,False
+5144,plain,1,1005,1932,1941,0,False,False
+516,plain,1,1095,1932,1941,0,False,False
+5169,plain,1,559,1902,1941,1,False,True
+5175,plain,1,3542,1932,1941,0,False,False
+5184,plain,1,3510,1932,1941,1,False,True
+5185,plain,1,13681,1932,1941,1,False,True
+5186,plain,1,13683,1932,1941,1,False,True
+5188,plain,1,12815,1932,1934,0,False,False
+520,plain,1,1500,1932,1941,0,False,False
+521,plain,1,13411,1932,1941,0,False,False
+5210,plain,1,1724,1932,1941,0,False,False
+5211,plain,1,1723,1932,1941,0,False,False
+5216,plain,1,578,1902,1941,2,False,True
+522,plain,1,3618,1932,1941,0,False,False
+5225,plain,1,12048,1932,1941,1,False,True
+5226,plain,1,3527,1932,1941,1,False,True
+523,plain,2,"4096, 4085A",1932,1941,0,True,False
+5249,plain,1,10558,1932,1941,1,False,True
+525,plain,1,5003,1932,1941,0,False,False
+5253,plain,1,593,1902,1941,1,False,True
+5254,plain,1,267,1902,1941,2,False,True
+5273,plain,1,1083,1932,1941,0,False,False
+5281,plain,1,3567,1932,1941,0,False,False
+53,plain,1,686,1902,1941,2,False,True
+53 L2,livret,1,37,1880,1941,2,False,True
+5305,plain,1,8115,1932,1941,0,False,False
+5333,plain,1,10502,1932,1941,0,False,False
+534,plain,1,1504,1932,1941,0,False,False
+5344,plain,1,558,1902,1941,1,False,True
+5345,plain,1,567,1902,1941,2,False,True
+5350,plain,1,9879,1932,1941,0,False,False
+5353,plain,1,10508,1932,1941,1,False,True
+5365,plain,1,1721,1932,1941,0,False,False
+5379,plain,1,572,1902,1941,1,False,True
+5396,plain,1,8141,1932,1941,0,False,False
+540,plain,1,2165,1932,1941,1,False,True
+5404,plain,1,8148,1932,1941,0,False,False
+5412,plain,1,2002,1932,1941,0,False,False
+542,plain,1,9934,1932,1941,0,False,False
+5443,plain,1,10501,1932,1941,0,False,False
+5444,plain,1,10503,1932,1941,0,False,False
+545,plain,1,240,1902,1941,1,False,True
+548,plain,1,5065,1932,1941,0,False,False
+5485,plain,1,1646,1932,1941,0,False,False
+549,plain,1,434,1902,1941,1,False,True
+5492,plain,1,9893,1932,1941,0,False,False
+5494,plain,1,13334,1932,1941,0,False,False
+5495,plain,1,683,1902,1941,2,False,True
+550,plain,1,12517,1932,1941,1,False,True
+5527,plain,1,1008A,1932,1941,1,False,True
+5528,plain,1,1009,1932,1941,0,False,False
+5530,plain,1,6018,1932,1941,0,False,False
+554,plain,1,5065A,1941,1941,0,False,False
+5581,plain,1,14220,1932,1941,0,False,False
+559,plain,1,10504,1932,1941,0,False,False
+5590,plain,1,291,1902,1941,3,False,True
+5598,plain,2,"1057, 1057A",1932,1941,0,True,False
+56,plain,1,9877,1932,1941,0,False,False
+56 L2,livret,1,18,1880,1941,0,False,False
+560,plain,1,2695,1932,1941,0,False,False
+5601,plain,1,3091,1932,1941,0,False,False
+561,plain,1,2694,1932,1941,1,False,True
+5616,plain,1,279,1902,1941,2,False,True
+564,plain,1,3562,1932,1941,0,False,False
+5648,plain,1,9126,1932,1941,1,False,True
+5649,plain,1,269,1902,1941,1,False,True
+5678,plain,1,3607C,1932,1941,0,False,False
+5684,plain,1,9348,1932,1941,1,False,True
+5687,plain,1,3607C,1932,1941,0,False,False
+5717,plain,1,9878,1932,1941,0,False,False
+5727,plain,1,12133,1932,1941,0,False,False
+5739,plain,1,12118,1932,1941,0,False,False
+574,plain,1,4516,1932,1941,0,False,False
+5741,plain,1,12135,1932,1941,0,False,False
+575,plain,1,4514,1932,1941,0,False,False
+5780,plain,1,4056,1932,1941,0,False,False
+5792,plain,1,13921,1932,1941,1,False,True
+5797,plain,2,"338, 339",1902,1941,4,True,True
+58,plain,2,"57, 59",1880,1941,4,True,True
+580,plain,1,2008,1932,1941,0,False,False
+5821,plain,1,12627,1932,1941,0,False,False
+5829,plain,1,12883,1932,1941,0,False,False
+5853,plain,1,1013,1932,1941,0,False,False
+5875,plain,1,13512,1932,1941,0,False,False
+588,plain,1,4057,1932,1941,0,False,False
+59,plain,6,"60, 176, 177, 180, 181, 190",1880,1941,10,True,True
+5903,plain,1,14159,1932,1941,0,False,False
+5907,plain,1,9345,1932,1941,1,False,True
+5912,plain,1,14117,1932,1941,0,False,False
+5914,plain,1,9128,1932,1941,1,False,True
+5940,plain,1,1012B,1932,1941,0,False,False
+5941,plain,1,1012A,1932,1941,0,False,False
+5942,plain,1,1008B,1932,1941,1,False,True
+595,plain,1,12772,1932,1941,1,False,True
+5956,plain,1,427,1902,1941,2,False,True
+596,plain,1,11105,1932,1941,0,False,False
+5966,plain,1,5580A,1932,1941,1,False,True
+5973,plain,1,14018A,1932,1941,0,False,False
+5975,plain,1,12124,1932,1941,0,False,False
+5976,plain,1,12126,1932,1941,2,False,True
+5993,plain,1,1090,1932,1941,0,False,False
+6,plain,1,4003,1932,1941,1,False,True
+60,plain,1,14210A,1932,1941,0,False,False
+60 L2,livret,1,167,1880,1941,2,False,True
+6004,plain,1,1058,1932,1941,0,False,False
+6008,plain,1,333,1902,1941,1,False,True
+6009,plain,1,339,1902,1941,2,False,True
+6010,plain,1,302A,1934,1941,0,False,False
+6011,plain,1,1031,1932,1941,2,False,True
+6014,plain,1,12148,1932,1941,0,False,False
+6022,plain,1,9115,1932,1941,1,False,True
+6025,plain,1,3638,1932,1941,0,False,False
+604,plain,1,10263,1932,1941,0,False,False
+6041,plain,1,5638,1932,1941,1,False,True
+6045,plain,1,1704,1932,1941,1,False,True
+6054,plain,1,1685,1932,1941,1,False,True
+6055,plain,2,"1707, 1707A",1932,1941,1,True,True
+6056,plain,1,1501,1932,1941,1,False,True
+6061,plain,1,354B,1934,1941,0,False,False
+6077,plain,1,1694,1932,1941,0,False,False
+6078,plain,1,9118,1932,1941,1,False,True
+6079,plain,1,9131,1932,1941,1,False,True
+609,plain,1,1664,1932,1941,0,False,False
+6093,plain,1,355,1902,1941,4,False,True
+61,plain,1,668,1902,1941,3,False,True
+6102,plain,1,3618A,1932,1941,0,False,False
+612,plain,1,12775,1932,1941,1,False,True
+613,plain,1,8000,1932,1941,1,False,True
+614,plain,1,3085,1932,1941,1,False,True
+615,plain,1,3087,1932,1941,1,False,True
+6164,plain,1,8511,1932,1941,0,False,False
+617,plain,1,285,1902,1941,1,False,True
+618,plain,1,3597,1932,1941,1,False,True
+6180,plain,1,380,1902,1941,2,False,True
+619,plain,1,4149,1932,1941,0,False,False
+6192,plain,1,3568,1932,1941,1,False,True
+62 L2,livret,1,126,1880,1941,4,False,True
+6227,plain,1,1015,1932,1941,0,False,False
+6233,plain,1,357,1902,1941,2,False,True
+6245,plain,1,12159,1932,1941,0,False,False
+6249,plain,1,10075,1932,1941,0,False,False
+6260,plain,1,8114,1932,1941,0,False,False
+6265,plain,1,404,1902,1941,1,False,True
+6273,plain,1,13923,1932,1941,1,False,True
+628,plain,1,12892,1932,1941,0,False,False
+6281,plain,1,390,1902,1941,1,False,True
+6285,plain,1,259,1902,1941,1,False,True
+63,plain,1,10035,1932,1941,0,False,False
+"63, 94 L2",compound,1,107,1880,1941,4,False,True
+6309,plain,1,9252,1932,1941,0,False,False
+6328,plain,1,2064,1932,1941,0,False,False
+6330,plain,1,1621,1932,1941,0,False,False
+6332,plain,1,1010,1932,1941,0,False,False
+6337,plain,1,13758,1932,1941,0,False,False
+634,plain,1,10046,1932,1941,1,False,True
+6341,plain,1,3507,1932,1941,0,False,False
+6359,plain,1,1081,1932,1941,0,False,False
+6365,plain,1,404,1902,1941,1,False,True
+6366,plain,1,325,1902,1941,2,False,True
+6367,plain,1,13502,1932,1941,0,False,False
+6368,plain,1,12881,1932,1941,0,False,False
+637,plain,1,2549,1932,1941,0,False,False
+638,plain,1,1039,1932,1941,0,False,False
+6384,plain,1,12645,1932,1941,0,False,False
+639,plain,1,12894,1932,1941,0,False,False
+6391,plain,1,1104,1932,1934,0,False,False
+64,plain,3,"682, 635A, 682A",1902,1941,6,True,True
+640,plain,1,1097,1932,1941,1,False,True
+6400,plain,1,1623,1932,1941,0,False,False
+6401,plain,1,13511,1932,1941,0,False,False
+6403,plain,1,10070,1932,1941,0,False,False
+6425,plain,1,10567,1932,1941,0,False,False
+6459,plain,1,463A,1934,1941,0,False,False
+646,plain,1,5065B,1941,1941,0,False,False
+646/ 710,compound,1,5065,1932,1941,0,False,False
+6466,plain,1,13949,1932,1941,0,False,False
+6470,plain,1,13955,1932,1941,0,False,False
+6480,plain,2,"12780, 12880",1932,1941,0,True,False
+6481,plain,1,13510,1932,1941,1,False,True
+6486,plain,1,6018A,1932,1941,0,False,False
+649,plain,1,9288,1932,1941,0,False,False
+6498,plain,1,6054,1932,1941,0,False,False
+65,plain,1,38,1880,1941,1,False,True
+650,plain,1,9286A,1932,1941,0,False,False
+651,plain,1,4513A,1932,1941,0,False,False
+6513,plain,1,9882,1932,1941,0,False,False
+6523,plain,1,12516,1932,1941,0,False,False
+6525,plain,1,13956,1932,1941,0,False,False
+656,plain,1,11010,1932,1941,0,False,False
+657,plain,1,212,1902,1941,4,False,True
+6580,plain,1,627,1902,1941,3,False,True
+6581,plain,1,9124,1932,1941,1,False,True
+6582,plain,1,9125,1932,1941,1,False,True
+6583,plain,1,9119,1932,1941,1,False,True
+6589,plain,1,3558,1932,1941,0,False,False
+659,plain,1,3155A,1934,1941,1,False,True
+6597,plain,1,306,1902,1941,3,False,True
+66,plain,1,4024,1932,1941,0,False,False
+6604,plain,1,2074,1932,1941,0,False,False
+661,plain,1,1579,1932,1941,0,False,False
+6619,plain,1,3551,1932,1941,1,False,True
+662,plain,1,5028,1932,1941,1,False,True
+6624,plain,1,13507,1932,1941,0,False,False
+663,plain,1,2068,1932,1941,0,False,False
+6633,plain,1,3530,1932,1941,1,False,True
+6652,plain,1,12147,1932,1941,0,False,False
+666,plain,1,1065,1932,1941,0,False,False
+6671,plain,1,9120,1932,1941,1,False,True
+6679,plain,1,282,1902,1941,1,False,True
+6680,plain,1,280,1902,1941,1,False,True
+669,plain,2,"4038, 4042",1932,1941,0,True,False
+6691,plain,2,"568, 572",1902,1941,5,True,True
+6692,plain,1,11014,1932,1941,0,False,False
+"67, 108 L2",compound,1,130,1880,1941,3,False,True
+6709,plain,1,557,1902,1941,3,False,True
+6710,plain,1,10001,1932,1941,0,False,False
+6712,plain,1,8539,1932,1941,0,False,False
+6726,plain,1,354A,1934,1941,0,False,False
+6745,plain,1,241,1902,1941,2,False,True
+6746,plain,1,252,1902,1941,2,False,True
+6747,plain,1,690,1902,1941,3,False,True
+6748,plain,1,695,1902,1941,1,False,True
+6749,plain,1,8079,1932,1941,1,False,True
+6756,plain,1,254A,1934,1941,1,False,True
+676,plain,1,273,1902,1941,2,False,True
+6766,plain,1,12885,1932,1941,0,False,False
+6767,plain,1,12884,1932,1941,0,False,False
+68,plain,1,113,1880,1941,4,False,True
+6813,plain,1,8611,1932,1941,0,False,False
+6835,plain,1,312,1902,1941,3,False,True
+6857,plain,1,12897,1932,1941,2,False,True
+6861,plain,1,9121,1932,1941,1,False,True
+6876,plain,1,5619,1934,1941,0,False,False
+6877,plain,1,8193,1932,1941,0,False,False
+6878,plain,1,8193A,1932,1941,1,False,True
+6882,plain,1,4127,1932,1941,0,False,False
+689,plain,1,2081A,1932,1941,0,False,False
+69,plain,1,1064,1932,1941,2,False,True
+690,plain,1,8004,1932,1941,1,False,True
+6901,plain,1,13735,1932,1934,1,False,True
+6927,plain,1,5115,1932,1941,0,False,False
+6936,plain,1,9079,1932,1941,1,False,True
+6938,plain,1,9129,1932,1941,1,False,True
+6939,plain,1,9287,1932,1941,0,False,False
+6941,plain,1,5567,1932,1941,0,False,False
+6965,plain,1,12855,1932,1941,0,False,False
+6984,plain,1,1560,1932,1941,0,False,False
+6985,plain,1,1561,1932,1941,0,False,False
+7,plain,1,4,1880,1941,5,False,True
+70,plain,2,"58, 1061",1880,1941,3,True,True
+700,plain,1,13033,1932,1941,0,False,False
+701,plain,1,3073,1932,1941,0,False,False
+7012,plain,1,12058,1932,1941,1,False,True
+7018,plain,1,385,1902,1941,1,False,True
+7038,plain,1,281,1902,1941,2,False,True
+704,plain,1,2167,1932,1941,0,False,False
+7045,plain,1,13759,1932,1941,0,False,False
+7046,plain,1,8012,1932,1941,0,False,False
+7047,plain,1,12142,1932,1941,0,False,False
+7064,plain,1,13346,1932,1941,0,False,False
+7067,plain,1,13922,1932,1941,1,False,True
+7086,plain,1,13873,1932,1934,0,False,False
+7088,plain,1,12049,1932,1941,0,False,False
+709,plain,1,4520,1932,1941,0,False,False
+71,plain,1,29,1880,1941,2,False,True
+710,plain,1,5065C,1941,1941,0,False,False
+7111,plain,1,9349A,1932,1941,1,False,True
+7126,plain,1,14175,1932,1941,0,False,False
+7137,plain,1,204A,1934,1941,1,False,True
+7138,plain,1,275,1902,1941,1,False,True
+714,plain,1,4132,1932,1941,0,False,False
+7141,plain,1,13830,1932,1941,0,False,False
+7149,plain,1,12882,1932,1941,1,False,True
+715,plain,1,1566,1932,1941,0,False,False
+7153,plain,1,438,1902,1941,3,False,True
+716,plain,1,1046,1932,1941,0,False,False
+717,plain,1,11001,1932,1941,0,False,False
+7173,plain,1,13957,1932,1941,1,False,True
+719,plain,1,12561,1932,1941,0,False,False
+72,plain,1,696A,1941,1941,0,False,False
+72 L2,livret,1,55,1880,1941,4,False,True
+7203,plain,1,12059,1932,1941,2,False,True
+7209,plain,1,366,1902,1941,2,False,True
+7211,plain,1,8116,1932,1941,0,False,False
+7227,plain,1,10069,1932,1941,0,False,False
+725,plain,1,2112B,1932,1941,1,False,True
+7258,plain,1,9117,1932,1941,1,False,True
+7272,plain,1,8143,1932,1941,0,False,False
+7273,plain,1,8147,1932,1941,0,False,False
+7287,plain,1,13733,1932,1934,1,False,True
+7307,plain,1,14250,1932,1941,1,False,True
+7312,plain,1,13508,1932,1941,0,False,False
+7318,plain,1,5612,1932,1941,0,False,False
+734,plain,1,4072,1932,1941,0,False,False
+736,plain,1,4088,1932,1941,0,False,False
+7365,plain,1,4143,1932,1941,0,False,False
+737,plain,1,2005,1932,1941,0,False,False
+7378,plain,1,388,1902,1941,2,False,True
+7379,plain,1,389,1902,1941,3,False,True
+7380,plain,1,388A,1934,1941,1,False,True
+74 L2,livret,1,132,1880,1941,1,False,True
+74/ 291/ 293,compound,1,1102,1932,1941,0,False,False
+740,plain,1,4175,1932,1941,0,False,False
+7407,plain,1,1633,1932,1941,2,False,True
+741,plain,1,3523,1932,1941,0,False,False
+7411,plain,1,13920,1932,1941,1,False,True
+7415,plain,1,6003,1932,1941,0,False,False
+7424,plain,1,680,1902,1941,1,False,True
+7429,plain,1,13761,1932,1941,0,False,False
+7435,plain,1,3554,1932,1941,1,False,True
+7456,plain,2,"11019, 11021",1932,1941,2,True,True
+746,plain,2,"1674, 12507",1932,1941,0,True,False
+7482,plain,1,1622,1932,1941,0,False,False
+749,plain,1,5157,1932,1941,0,False,False
+750,plain,1,509A,1934,1941,0,False,False
+751,plain,1,1729,1932,1941,0,False,False
+752,plain,1,1728,1932,1941,1,False,True
+756,plain,2,"11112, 11122",1932,1941,1,True,True
+7591,plain,1,10568,1932,1941,0,False,False
+76,plain,3,"52, 165, 4000",1877,1941,6,True,True
+760,plain,1,2593,1932,1941,0,False,False
+761,plain,1,11086,1932,1941,1,False,True
+762,plain,1,208,1902,1941,2,False,True
+7623,plain,2,"638, 638A",1902,1941,5,True,True
+7625,plain,1,637,1902,1941,3,False,True
+7626,plain,1,635,1902,1941,3,False,True
+7627,plain,1,636,1902,1941,3,False,True
+763,plain,1,1592,1932,1941,0,False,False
+7635,plain,1,257,1902,1941,1,False,True
+764,plain,1,1593,1932,1941,1,False,True
+767,plain,1,6639,1932,1941,1,False,True
+7681,plain,1,666,1902,1941,2,False,True
+7685,plain,1,3566,1932,1941,0,False,False
+7692,plain,1,345,1902,1941,1,False,True
+7693,plain,2,"294, 296",1902,1941,5,True,True
+7694,plain,1,12143,1932,1941,0,False,False
+7695,plain,1,3638A,1932,1941,0,False,False
+7699,plain,1,384,1902,1941,1,False,True
+7700,plain,1,381,1902,1941,1,False,True
+772,plain,1,204,1902,1941,3,False,True
+7722,plain,1,663,1902,1941,2,False,True
+7723,plain,1,632,1902,1941,2,False,True
+773,plain,1,197,1902,1941,3,False,True
+7755,plain,1,626,1902,1941,3,False,True
+7757,plain,1,3639,1932,1941,0,False,False
+7761,plain,1,1509,1932,1941,0,False,False
+7768,plain,1,440,1902,1941,1,False,True
+778,plain,1,10606,1932,1941,0,False,False
+7785,plain,1,8100,1932,1941,0,False,False
+7797,plain,1,233A,1934,1941,1,False,True
+781,plain,1,624,1902,1941,2,False,True
+7810,plain,1,4119,1932,1941,1,False,True
+7812,plain,1,10510,1932,1941,1,False,True
+7813,plain,1,1089B,1932,1932,0,False,False
+7814,plain,2,"1089, 1089A",1932,1941,0,True,False
+782,plain,1,4087,1932,1941,0,False,False
+7821,plain,1,1025,1932,1941,0,False,False
+783,plain,1,224,1902,1941,3,False,True
+7830,plain,1,12141,1932,1941,0,False,False
+7857,plain,1,5660,1932,1941,0,False,False
+7872,plain,1,11116,1932,1941,1,False,True
+7886,plain,1,8101,1932,1941,0,False,False
+79,plain,1,2675,1932,1941,0,False,False
+790,plain,1,403,1902,1941,2,False,True
+7905,plain,1,1011A,1932,1941,0,False,False
+7907,plain,1,5602,1932,1941,2,False,True
+7917,plain,1,12645A,1932,1934,0,False,False
+7918,plain,1,671,1902,1941,1,False,True
+7932,plain,1,11016,1932,1941,0,False,False
+7933,plain,1,1539,1932,1941,1,False,True
+794,plain,1,2094,1932,1941,0,False,False
+7955,plain,1,1686,1932,1941,0,False,False
+7970,plain,1,5509,1932,1941,1,False,True
+7976,plain,1,1610,1932,1941,0,False,False
+798,plain,1,434B,1934,1941,1,False,True
+7988,plain,1,11060,1932,1941,0,False,False
+799,plain,1,2048A,1932,1941,0,False,False
+7991,plain,1,311,1902,1941,3,False,True
+80 L2,livret,2,"53, 54",1880,1941,7,True,True
+8001,plain,1,343,1902,1941,2,False,True
+8002,plain,1,10569,1932,1941,0,False,False
+8014,plain,1,576,1902,1941,2,False,True
+8015,plain,1,621,1902,1941,1,False,True
+8017,plain,1,8017,1934,1941,1,False,True
+802,plain,1,3623A,1932,1941,0,False,False
+8026,plain,1,8043,1932,1941,0,False,False
+8027,plain,1,12112,1932,1941,0,False,False
+8038,plain,1,3545,1932,1941,0,False,False
+804,plain,1,9943,1932,1941,0,False,False
+8059,plain,1,13697,1932,1941,0,False,False
+8063,plain,1,8169,1934,1941,1,False,True
+807,plain,2,"13775, 13775A",1932,1941,0,True,False
+808,plain,1,2174,1932,1941,0,False,False
+8086,plain,1,397,1902,1941,2,False,True
+8087,plain,1,392,1902,1941,2,False,True
+809,plain,1,5658,1932,1941,2,False,True
+8092,plain,1,1002,1932,1941,0,False,False
+8096,plain,1,589,1902,1941,1,False,True
+810,plain,1,4100,1932,1941,0,False,False
+8102,plain,1,3561,1932,1941,2,False,True
+8107,plain,1,250,1902,1941,3,False,True
+811,plain,2,"7125, 9297",1932,1941,1,True,True
+8113,plain,1,684,1902,1941,1,False,True
+812,plain,1,2506,1932,1941,0,False,False
+8122,plain,1,13925,1932,1941,1,False,True
+813,plain,2,"418, 2082",1902,1941,2,True,True
+814,plain,1,1556,1932,1941,0,False,False
+815,plain,1,2031,1932,1941,0,False,False
+816,plain,1,2026,1932,1941,1,False,True
+8160,plain,1,355A,1934,1941,1,False,True
+818,plain,1,9854,1932,1941,0,False,False
+8182,plain,1,4166,1932,1941,0,False,False
+8186,plain,1,7596,1932,1941,0,False,False
+819,plain,1,303A,1934,1941,0,False,False
+8192,plain,1,302,1902,1941,3,False,True
+82,plain,1,1666,1932,1941,0,False,False
+82 L2,livret,1,112,1880,1941,2,False,True
+820,plain,1,303,1902,1941,3,False,True
+8209,plain,1,13734,1932,1934,1,False,True
+821,plain,1,11080,1932,1941,0,False,False
+822,plain,1,5501,1932,1941,0,False,False
+823,plain,1,6640,1932,1941,0,False,False
+8230,plain,1,3569,1932,1941,0,False,False
+8238,plain,1,12516A,1932,1941,0,False,False
+824,plain,1,8078,1932,1941,0,False,False
+825,plain,1,2580,1932,1941,0,False,False
+8254,plain,1,8613,1932,1941,0,False,False
+8260,plain,1,3570,1932,1941,0,False,False
+8264,plain,1,3570,1932,1941,0,False,False
+827,plain,1,12001,1932,1941,0,False,False
+8277,plain,1,9085,1932,1941,1,False,True
+828,plain,1,13898,1932,1941,0,False,False
+8283,plain,1,8612,1932,1941,0,False,False
+829,plain,1,1053,1932,1941,0,False,False
+"83, 149 L2",compound,1,69,1880,1941,2,False,True
+830,plain,1,316,1902,1941,1,False,True
+8300,plain,1,3590,1932,1941,0,False,False
+8301,plain,1,3590A,1932,1941,0,False,False
+8302,plain,1,3590B,1932,1941,0,False,False
+8304,plain,1,587A,1934,1941,0,False,False
+831,plain,2,"2160, 4083A",1932,1941,1,True,True
+8317,plain,1,13333,1932,1941,0,False,False
+833,plain,1,2502,1932,1941,0,False,False
+834,plain,2,"1530, 1630",1932,1941,3,True,True
+835,plain,1,1507,1932,1941,0,False,False
+8356,plain,1,12140,1932,1941,0,False,False
+8389,plain,1,8049,1932,1941,0,False,False
+8398,plain,1,3599,1932,1941,1,False,True
+84 L2,livret,1,20,1880,1941,1,False,True
+8405,plain,1,505,1902,1941,1,False,True
+8424,plain,1,2035,1932,1941,0,False,False
+844,plain,2,"387, 8056",1902,1941,1,True,True
+8447,plain,1,4159,1932,1941,1,False,True
+8466,plain,1,3559,1932,1941,2,False,True
+8467,plain,1,1023,1932,1941,0,False,False
+8483,plain,1,10040,1932,1941,0,False,False
+8487,plain,2,"2023, 2523",1932,1941,3,True,True
+8488,plain,1,1086,1932,1941,0,False,False
+850,plain,1,11075,1932,1941,1,False,True
+8505,plain,1,258,1902,1941,1,False,True
+8510,plain,1,6014,1932,1941,1,False,True
+8517,plain,1,1016,1932,1941,2,False,True
+852,plain,1,13001,1932,1941,1,False,True
+8532,plain,1,4099,1932,1941,0,False,False
+8534,plain,1,4098,1932,1941,0,False,False
+8535,plain,2,"1026A, 1026B",1932,1941,0,True,False
+854,plain,1,10036,1932,1941,1,False,True
+8540,plain,1,11048,1932,1941,0,False,False
+8547,plain,1,1503,1932,1941,0,False,False
+8549,plain,1,1703,1932,1941,0,False,False
+855,plain,1,12004,1932,1941,0,False,False
+8560,plain,1,5089,1932,1941,0,False,False
+8567,plain,1,5117,1932,1941,0,False,False
+857,plain,1,13002,1932,1941,1,False,True
+858,plain,1,2001,1932,1941,0,False,False
+8589,plain,1,11087,1932,1941,1,False,True
+8590,plain,1,11088,1932,1941,0,False,False
+86,plain,1,125,1880,1941,3,False,True
+860,plain,1,3102,1932,1941,0,False,False
+862,plain,1,7196,1932,1941,0,False,False
+8620,plain,1,581,1902,1941,1,False,True
+8622,plain,2,"1038, 2049",1932,1941,2,True,True
+8624,plain,1,662,1902,1941,1,False,True
+863,plain,1,1569,1934,1941,0,False,False
+865,plain,1,2500,1932,1941,0,False,False
+8654,plain,1,192A,1934,1941,1,False,True
+866,plain,1,5085,1932,1941,0,False,False
+8676,plain,1,591A,1934,1941,0,False,False
+8678,plain,1,1588,1932,1941,1,False,True
+8685,plain,1,1650,1932,1941,0,False,False
+869,plain,1,12552,1932,1941,0,False,False
+8694,plain,2,"3532, 3539",1932,1941,0,True,False
+8695,plain,2,"11021, 11039",1932,1941,2,True,True
+8696,plain,1,332,1902,1941,1,False,True
+8697,plain,1,323,1902,1941,1,False,True
+87,plain,4,"7, 8, 9, 10",1880,1941,14,True,True
+"87, 137, 145, 146",compound,1,111,1880,1941,3,False,True
+8703,plain,1,3611,1932,1941,0,False,False
+8707,plain,1,1709,1932,1941,0,False,False
+8710,plain,2,"6660, 6661",1932,1941,1,True,True
+8726,plain,1,6664,1932,1941,0,False,False
+8731,plain,1,12624,1932,1941,0,False,False
+874,plain,1,4167,1932,1941,0,False,False
+8747,plain,1,8007,1932,1941,0,False,False
+875,plain,1,4168,1932,1941,0,False,False
+877,plain,1,13787,1932,1941,0,False,False
+8771,plain,1,1706,1932,1941,0,False,False
+8774,plain,1,2153,1932,1941,0,False,False
+8788,plain,1,2040,1932,1941,0,False,False
+879,plain,1,4060A,1932,1941,0,False,False
+8796,plain,1,5668,1932,1941,0,False,False
+8797,plain,1,2040,1932,1941,0,False,False
+8798,plain,1,2092,1932,1941,0,False,False
+88,plain,2,"134, 4095",1880,1941,2,True,True
+880,plain,1,10260,1932,1941,0,False,False
+8802,plain,1,288,1902,1941,1,False,True
+8803,plain,1,640,1902,1941,2,False,True
+8813,plain,1,14172,1932,1941,1,False,True
+8827,plain,1,423,1902,1941,1,False,True
+8828,plain,1,13795,1932,1941,1,False,True
+8829,plain,1,3557,1932,1941,0,False,False
+8836,plain,1,3607D,1932,1941,0,False,False
+8841,plain,2,"251, 251A",1902,1941,3,True,True
+8842,plain,1,251A,1932,1941,0,False,False
+885,plain,1,7147,1932,1941,0,False,False
+8852,plain,1,12816,1932,1934,0,False,False
+8861,plain,1,1627,1932,1941,0,False,False
+8872,plain,1,239,1902,1941,1,False,True
+888,plain,1,4504,1932,1941,0,False,False
+8893,plain,1,8006,1932,1941,0,False,False
+89 L2,livret,1,31,1880,1941,2,False,True
+"89, 149",compound,1,118,1880,1941,3,False,True
+"89, 150",compound,1,119,1880,1941,3,False,True
+"89, 151",compound,1,149,1880,1941,5,False,True
+"89, 152",compound,1,172,1880,1941,3,False,True
+890,plain,1,7108A,1932,1941,1,False,True
+8903,plain,1,12817,1932,1941,0,False,False
+891,plain,1,513,1902,1941,1,False,True
+8919,plain,1,4535,1932,1941,0,False,False
+892,plain,1,9041,1932,1941,0,False,False
+8921,plain,1,2646,1932,1941,0,False,False
+8922,plain,1,2539,1932,1941,0,False,False
+8924,plain,1,12878,1932,1941,0,False,False
+8926,plain,1,8093,1932,1941,1,False,True
+894,plain,1,5004,1932,1941,0,False,False
+8955,plain,1,12813,1932,1941,1,False,True
+8956,plain,1,12822,1932,1941,1,False,True
+8959,plain,1,2076,1932,1941,0,False,False
+8960,plain,1,6622,1932,1941,0,False,False
+8965,plain,1,1019,1932,1941,0,False,False
+8966,plain,1,1020,1932,1941,0,False,False
+8979,plain,1,12117,1932,1941,0,False,False
+898,plain,1,10272,1932,1941,0,False,False
+8992,plain,1,10026,1932,1941,0,False,False
+9,plain,1,424,1902,1941,3,False,True
+9 L2,livret,1,13,1880,1941,0,False,False
+9006,plain,1,13416,1932,1941,1,False,True
+9017,plain,1,1085,1934,1941,0,False,False
+9019,plain,1,2156,1932,1941,1,False,True
+902,plain,1,4061A,1932,1941,0,False,False
+9020,plain,1,2155,1932,1941,0,False,False
+9021,plain,1,3592,1932,1941,1,False,True
+9022,plain,1,8584,1932,1941,0,False,False
+9040,plain,1,5657,1932,1941,0,False,False
+9057,plain,1,2098,1932,1941,1,False,True
+9077,plain,1,4101,1932,1941,0,False,False
+908,plain,1,14012,1932,1941,0,False,False
+91,plain,2,"4140, 2671A",1932,1941,3,True,True
+910,plain,1,10039,1932,1941,1,False,True
+911,plain,1,4036,1932,1941,0,False,False
+9116,plain,1,5577,1932,1941,0,False,False
+9118,plain,1,1092,1932,1941,0,False,False
+9120,plain,1,3633,1932,1941,0,False,False
+9137,plain,1,5655,1932,1941,0,False,False
+914,plain,1,13025,1932,1941,1,False,True
+9140,plain,1,12115,1932,1941,0,False,False
+9155,plain,1,11011,1932,1941,0,False,False
+9186,plain,1,5052,1932,1941,0,False,False
+9190,plain,1,5615,1932,1941,0,False,False
+9192,plain,2,"1699, 1703",1932,1941,0,True,False
+9198,plain,1,12674,1932,1941,2,False,True
+92,plain,1,8526,1932,1941,0,False,False
+92 L2,livret,1,109,1880,1941,3,False,True
+"92, 63, 69, 117",compound,1,128,1880,1941,5,False,True
+9201,plain,1,1649,1932,1941,0,False,False
+923,plain,1,6655,1932,1941,0,False,False
+9236,plain,1,387A,1934,1941,0,False,False
+9244,plain,1,13760,1932,1941,0,False,False
+9265,plain,1,5648,1932,1941,0,False,False
+9268,plain,1,509F,1934,1941,0,False,False
+9269,plain,1,509C,1934,1941,0,False,False
+9272,plain,1,1034,1932,1941,0,False,False
+9273,plain,1,5584,1932,1941,0,False,False
+9278,plain,1,1679,1932,1941,0,False,False
+9287,plain,1,1679,1932,1941,0,False,False
+9297,plain,1,7146,1932,1941,1,False,True
+9300,plain,1,9881,1932,1941,0,False,False
+9324,plain,1,5098,1934,1941,0,False,False
+9331,plain,1,2163,1932,1941,0,False,False
+9333,plain,1,289,1902,1941,1,False,True
+9336,plain,1,509E,1934,1941,0,False,False
+9337,plain,1,509D,1934,1941,0,False,False
+9338,plain,1,509B,1934,1941,0,False,False
+934,plain,1,6617,1932,1941,0,False,False
+935,plain,1,9213,1932,1941,0,False,False
+9358,plain,1,5016,1932,1941,0,False,False
+9362,plain,1,2091,1932,1941,1,False,True
+9363,plain,1,2679,1932,1941,1,False,True
+9373,plain,1,4026,1932,1941,0,False,False
+9377,plain,1,8070,1932,1941,0,False,False
+9389,plain,1,1647,1932,1941,0,False,False
+939,plain,1,7091,1932,1934,0,False,False
+9409,plain,1,1587,1932,1941,0,False,False
+9418,plain,1,324,1902,1941,2,False,True
+942,plain,1,7122,1932,1941,0,False,False
+9422,plain,1,8028,1932,1941,1,False,True
+9424,plain,1,14078,1932,1941,0,False,False
+9425,plain,1,12891,1932,1941,0,False,False
+9426,plain,1,5020,1932,1941,1,False,True
+9427,plain,1,3611B,1932,1941,2,False,True
+943,plain,1,7082,1932,1941,0,False,False
+9430,plain,1,262,1902,1941,1,False,True
+9436,plain,1,231,1902,1941,2,False,True
+9437,plain,1,229,1902,1941,2,False,True
+9438,plain,1,1613,1932,1941,0,False,False
+9439,plain,1,14022,1932,1941,0,False,False
+9447,plain,1,1617,1932,1941,0,False,False
+9448,plain,1,4044,1932,1941,0,False,False
+945,plain,1,9604,1932,1941,0,False,False
+9452,plain,1,1047,1932,1941,0,False,False
+9455,plain,1,3601,1932,1941,1,False,True
+9457,plain,1,2579,1932,1941,0,False,False
+9460,plain,1,401,1902,1941,1,False,True
+9465,plain,1,5648,1932,1941,0,False,False
+9473,plain,1,1653,1932,1941,0,False,False
+9474,plain,1,6032,1932,1941,0,False,False
+948,plain,1,8548,1932,1941,0,False,False
+9482,plain,1,2003,1932,1941,1,False,True
+9484,plain,1,1040,1932,1941,1,False,True
+9485,plain,1,3088A,1932,1941,1,False,True
+9486,plain,1,12879,1932,1941,1,False,True
+9487,plain,1,4111,1932,1941,0,False,False
+9488,plain,1,501,1902,1941,1,False,True
+949,plain,1,7040,1932,1941,0,False,False
+95,plain,1,178,1880,1941,2,False,True
+950,plain,2,"8546, 10509",1932,1941,1,True,True
+9505,plain,1,1648,1932,1941,0,False,False
+9509,plain,1,12888,1932,1941,0,False,False
+951,plain,2,"11084, 14013",1932,1941,2,True,True
+9517,plain,1,1602,1932,1941,0,False,False
+952,plain,1,13355,1932,1932,0,False,False
+9528,plain,1,1540,1932,1941,0,False,False
+953,plain,1,5632,1932,1941,0,False,False
+954,plain,1,12509,1932,1941,0,False,False
+9559,plain,1,9559,1932,1941,0,False,False
+9582,plain,1,1549,1932,1941,0,False,False
+9596,plain,2,"3596, 3594A",1932,1941,0,True,False
+9597,plain,1,3594A,1932,1941,0,False,False
+96,plain,2,"8515, 13785A",1932,1941,0,True,False
+96 L2,livret,1,123,1880,1941,3,False,True
+9616,plain,2,"1076, 1080B",1932,1941,0,True,False
+9618,plain,1,1080A,1932,1941,0,False,False
+9619,plain,1,1080B,1932,1941,0,False,False
+9669,plain,1,290A,1934,1941,0,False,False
+9672,plain,1,11120,1932,1941,0,False,False
+9674,plain,1,320,1902,1941,1,False,True
+969,plain,1,8088,1932,1941,0,False,False
+9693,plain,1,237,1902,1941,1,False,True
+97,plain,1,6661,1932,1941,1,False,True
+972,plain,1,13004,1932,1941,2,False,True
+973,plain,1,3626,1932,1941,0,False,False
+9733,plain,1,658,1902,1941,1,False,True
+9742,plain,1,243,1902,1941,2,False,True
+9743,plain,1,1011B,1932,1941,0,False,False
+9749,plain,1,1082,1932,1941,0,False,False
+9755,plain,1,1686,1932,1941,0,False,False
+9759,plain,1,12154,1932,1941,1,False,True
+976,plain,2,"11016, 11017",1932,1941,0,True,False
+9765,plain,1,3540,1932,1941,0,False,False
+977,plain,2,"11017, 11018",1932,1941,0,True,False
+978,plain,1,13514,1932,1941,1,False,True
+9780,plain,1,6660A,1932,1941,0,False,False
+9781,plain,1,6660B,1932,1941,0,False,False
+9782,plain,1,6663,1932,1941,0,False,False
+9783,plain,1,6661B,1932,1941,0,False,False
+9784,plain,1,6661A,1932,1941,0,False,False
+9818,plain,1,9487,1932,1941,0,False,False
+9839,plain,1,5634,1932,1941,0,False,False
+9847,plain,1,5616,1932,1941,0,False,False
+9850,plain,1,12544,1932,1941,1,False,True
+986,plain,2,"4106, 4505",1932,1941,1,True,True
+9866,plain,1,5587,1932,1941,1,False,True
+987,plain,1,10267,1932,1941,1,False,True
+9883,plain,1,9883,1932,1941,0,False,False
+9892,plain,1,12886,1932,1941,0,False,False
+9894,plain,1,13705,1932,1941,0,False,False
+99,plain,3,"141, 148, 173",1880,1941,9,True,True
+990,plain,3,"705, 2022, 1550A",1902,1941,2,True,True
+9909,plain,1,8027,1932,1941,0,False,False
+9922,plain,1,4136,1932,1941,0,False,False
+993,plain,1,2657,1932,1941,0,False,False
+9940,plain,1,2037,1932,1941,0,False,False
+9951,plain,1,12853,1932,1941,0,False,False
+9958,plain,1,8146,1932,1941,0,False,False
+9960,plain,1,13794,1932,1941,1,False,True
+9963,plain,1,1720,1932,1941,1,False,True
+997,plain,1,10605,1932,1941,0,False,False
+9975,plain,1,210,1902,1941,3,False,True
+9980,plain,1,4158,1932,1941,0,False,False
+9988,plain,1,619,1902,1941,3,False,True
+999,plain,1,4529,1932,1941,1,False,True
+U.S.C4014,other,1,4512G,1932,1941,0,False,False
+USA,other,1,155,1880,1941,2,False,True
+USC.2840,other,1,2045,1932,1941,0,False,False
