@@ -24,3 +24,5 @@ python scripts/build_genealogy.py
 ```
 
 The method is described at the top of `scripts/build_genealogy.py` and in `pages/Cadastre_Lot_Genealogy.md`.
+
+The web explorer has a genealogy page too (`docs/genealogy.html`). After rebuilding the genealogy CSV files, refresh the site data with `python scripts/build_site_data.py`.

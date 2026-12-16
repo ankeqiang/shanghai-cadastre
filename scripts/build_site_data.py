@@ -64,5 +64,57 @@ def main():
     print(f"Wrote {OUT}: {len(df):,} rows, {os.path.getsize(OUT) / 1e6:.1f} MB")
 
 
+# ── Title deed genealogy (docs/genealogy.html) ────────────────────────────────
+# Reads the six *_genealogy_*.csv files made by scripts/build_genealogy.py and
+# writes docs/data/genealogy_fc.json and docs/data/genealogy_is.json.
+
+def _num(v):
+    return None if pd.isna(v) else round(float(v), 4)
+
+
+def build_genealogy_site():
+    for s in ("fc", "is"):
+        read = lambda t: pd.read_csv(os.path.join(ROOT, f"{s}_genealogy_{t}.csv"),
+                                     dtype={"deed_id_normalized": str, "cadastre": str},
+                                     keep_default_na=False, na_values=[""])
+        deeds, lots, table = read("deed_summary"), read("lot_summary"), read("table")
+
+        owners = sorted(set(table["name_owner_normalized"].dropna().astype(str)))
+        oidx = {o: i for i, o in enumerate(owners)}
+        types = sorted(deeds["deed_type"].dropna().unique())
+        dists = sorted(deeds["district"].dropna().unique()) if "district" in deeds else []
+
+        d_out = []
+        for r in deeds.itertuples():
+            d_out.append([r.deed_id_normalized, types.index(r.deed_type),
+                          dists.index(r.district) if dists and isinstance(r.district, str) else -1,
+                          int(r.n_lots), int(r.first_year), int(r.last_year), int(r.n_owner_transfers)])
+        deed_pos = {d[0]: i for i, d in enumerate(d_out)}
+
+        l_out = []
+        for r in lots.itertuples():
+            l_out.append([deed_pos[r.deed_id_normalized], r.cadastre, int(r.first_year), int(r.last_year),
+                          int(r.n_surveys), int(r.n_owner_transfers), r.owner_sequence,
+                          _num(r.area_first), _num(r.area_last)])
+
+        # one history per lot (the table repeats it for every deed the lot belongs to)
+        h = table.drop_duplicates(["cadastre", "year", "name_owner_normalized",
+                                   "total_area_in_mu", "value_per_area_unit"])
+        hist = {}
+        for r in h.sort_values(["cadastre", "year"]).itertuples():
+            hist.setdefault(r.cadastre, []).append(
+                [int(r.year), oidx.get(str(r.name_owner_normalized), -1),
+                 _num(r.total_area_in_mu), _num(r.value_per_area_unit)])
+
+        out = {"types": types, "districts": dists, "owners": owners,
+               "deeds": d_out, "lots": l_out, "hist": hist}
+        path = os.path.join(ROOT, "docs", "data", f"genealogy_{s}.json")
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+        print(f"Wrote {path}: {len(d_out):,} deeds, {len(l_out):,} deed-lot links, "
+              f"{os.path.getsize(path) / 1e6:.1f} MB")
+
+
 if __name__ == "__main__":
     main()
+    build_genealogy_site()

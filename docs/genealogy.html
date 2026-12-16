@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Title Deed Genealogy · Shanghai Cadastre Explorer</title>
+<meta name="description" content="How cadastral lots in the Shanghai French Concession and International Settlement descend from title deeds, 1853–1941.">
+<style>
+:root{
+  --bg:#f7f6f3; --panel:#ffffff; --ink:#1d1d1b; --muted:#6b6a65; --line:#e3e1db;
+  --accent:#8a2b1f; --accent-soft:#f3e4e1; --stable:#3f7d58; --moved:#c27a1a; --deed:#2f5d8a;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#171715;--panel:#21211e;--ink:#ecebe6;--muted:#a19f97;--line:#36352f;
+    --accent:#e08a74;--accent-soft:#3a2723;--stable:#7fbf96;--moved:#e3a857;--deed:#7aa7d6;}
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--font)}
+a{color:var(--accent)}
+header{padding:28px 32px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font:600 26px/1.2 var(--serif);margin:0 0 6px}
+header p{margin:0;color:var(--muted);max-width:900px}
+header nav{margin-top:10px;display:flex;gap:18px;flex-wrap:wrap;font-size:13px}
+header nav b{color:var(--ink)}
+.bar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:14px 32px;border-bottom:1px solid var(--line);background:var(--panel)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-radius:0;padding:7px 14px;background:var(--panel)}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--accent);color:#fff}
+.layout{display:grid;grid-template-columns:270px 1fr;min-height:calc(100vh - 180px)}
+aside{border-right:1px solid var(--line);padding:18px 18px 40px;background:var(--panel)}
+main{padding:22px 28px 60px;min-width:0}
+aside h2{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:20px 0 8px}
+aside h2:first-child{margin-top:0}
+select,input[type=text],input[type=number]{width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.checks{max-height:220px;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:4px 8px;background:var(--bg)}
+.checks label{display:flex;gap:6px;align-items:center;padding:2px 0;cursor:pointer}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none}
+.hint{font-size:12px;color:var(--muted);margin:6px 0 0}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:6px;padding:6px 12px}
+button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+.kpi .v{font-size:clamp(16px,1.5vw,22px);font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.kpi .l{font-size:12px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-width:0;margin-bottom:16px}
+.card h3{margin:0 0 2px;font-size:15px}
+.card .cap{font-size:12px;color:var(--muted);margin:0 0 8px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+.legend span{display:inline-flex;gap:5px;align-items:center}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--muted);font:11px var(--font)}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:5px;font-size:12px;display:none;z-index:10;max-width:420px}
+.tablebar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 10px}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--panel);max-height:560px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{position:sticky;top:0;background:var(--panel);font-weight:600;z-index:1}
+th.sortable{cursor:pointer;user-select:none}
+th.sorted::after{content:attr(data-dir);color:var(--accent);margin-left:4px}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+td.wrap{white-space:normal;min-width:240px}
+tr.click{cursor:pointer}
+tr.click:hover td{background:var(--accent-soft)}
+tr.hl td{background:var(--accent-soft)}
+tr.newlot td{border-top:2px solid var(--line)}
+.pager{display:flex;gap:8px;align-items:center}
+.matches{max-height:360px;overflow:auto;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.matches button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:5px 8px}
+.matches button.on{background:var(--accent);color:#fff}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:16px}
+.status{padding:60px;text-align:center;color:var(--muted)}
+.note{font-size:12px;color:var(--muted)}
+footer{color:var(--muted);font-size:12px;margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(3,1fr)}.two{grid-template-columns:1fr}}
+@media (max-width:760px){.matches{max-height:180px}.layout{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}header,main,.bar{padding-left:16px;padding-right:16px}.kpis{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Title Deed Genealogy</h1>
+  <p>Each title deed is a root; the cadastral lots registered under it are its branches. Each lot is followed through every survey in which it appears, so you can see when land was divided and when it changed hands.</p>
+  <nav>
+    <a href="index.html">Data explorer</a>
+    <b>Title deed genealogy</b>
+    <a href="Heurist_cadastre_methodological_note_2026-12.html">Methodological note</a>
+    <a href="#about">How the genealogy is built</a>
+  </nav>
+</header>
+
+<div class="bar">
+  <div class="seg" id="segSettlement">
+    <button data-s="fc" class="on">French Concession</button>
+    <button data-s="is">International Settlement</button>
+  </div>
+  <div class="seg" id="segView">
+    <button data-v="overview" class="on">Overview</button>
+    <button data-v="deed">Single deed</button>
+  </div>
+</div>
+
+<div class="status" id="status">Loading…</div>
+
+<div class="layout" id="app" hidden>
+<aside>
+  <div id="sideOverview">
+    <h2>Minimum number of lots</h2>
+    <input type="number" id="minLots" min="1" value="1">
+    <h2>Deed type</h2>
+    <div class="checks" id="fTypes"></div>
+    <div id="distBox">
+      <h2>District</h2>
+      <div class="checks" id="fDist"></div>
+    </div>
+    <h2>Ownership</h2>
+    <div class="checks"><label><input type="checkbox" id="onlyTransfers"> Only deeds with ownership transfers</label></div>
+    <p class="hint">Click a bubble or a table row to open that deed.</p>
+  </div>
+  <div id="sideDeed" hidden>
+    <h2>Find a deed</h2>
+    <input type="text" id="deedSearch" placeholder="e.g. 59, BC 7287, 156 L2" autocomplete="off">
+    <p class="hint" id="matchCount"></p>
+    <div class="matches" id="matches"></div>
+  </div>
+</aside>
+
+<main>
+  <section id="viewOverview">
+    <div class="kpis">
+      <div class="kpi"><div class="v" id="kDeeds">–</div><div class="l">Deeds</div></div>
+      <div class="kpi"><div class="v" id="kLots">–</div><div class="l">Deed–lot links</div></div>
+      <div class="kpi"><div class="v" id="kSplit">–</div><div class="l">Deeds split into several lots</div></div>
+      <div class="kpi"><div class="v" id="kTrans">–</div><div class="l">Deeds with ownership transfers</div></div>
+      <div class="kpi"><div class="v" id="kSimple">–</div><div class="l">Simple deeds (one lot, one owner)</div></div>
+    </div>
+    <div class="card">
+      <h3>Deed complexity</h3>
+      <p class="cap">One bubble per deed: first survey year in which its lots appear, against the number of lots it was divided into.</p>
+      <div id="chBubble"></div>
+      <div class="legend" id="typeLegend"></div>
+    </div>
+    <div class="tablebar">
+      <strong id="deedTblTitle"></strong>
+      <div class="pager">
+        <button id="prev">‹ Prev</button><span id="pageInfo"></span><button id="next">Next ›</button>
+        <button class="primary" id="csvDeeds">Download deed list (CSV)</button>
+      </div>
+    </div>
+    <div class="tablewrap"><table id="deedTbl"><thead></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="viewDeed" hidden>
+    <div class="kpis" id="deedKpis"></div>
+    <div class="two">
+      <div class="card">
+        <h3>Genealogy network</h3>
+        <p class="cap">Deed at the centre, its lots around it. The label on each link is the first survey year in which the lot appears.</p>
+        <div id="chNet"></div>
+        <div class="legend">
+          <span><i class="sw" style="background:var(--deed)"></i>Title deed</span>
+          <span><i class="sw" style="background:var(--stable)"></i>Lot, same owner throughout</span>
+          <span><i class="sw" style="background:var(--moved)"></i>Lot, ownership transferred</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Lots</h3>
+        <p class="cap">Hover a lot in the network, or click a row, to highlight its history below.</p>
+        <div class="tablewrap" style="max-height:420px"><table id="lotTbl"><thead></thead><tbody></tbody></table></div>
+      </div>
+    </div>
+    <div class="tablebar">
+      <strong>Lot timeline</strong>
+      <button class="primary" id="csvTimeline">Download timeline (CSV)</button>
+    </div>
+    <div class="tablewrap"><table id="tlTbl"><thead></thead><tbody></tbody></table></div>
+  </section>
+
+  <footer id="about">
+    <p><strong>How the genealogy is built.</strong> Deed numbers come from the <i>consular title</i> recorded in each survey. A deed's lots are the cadastral lots registered under it in at least one survey; each lot is then followed through every survey in which its number appears, including surveys that did not record the deed. An ownership transfer is a change in the owner(s) of a lot between two consecutive surveys.</p>
+    <p><strong>French Concession.</strong> “156 L2” is deed 156 of <i>Livret</i> 2, a deed independent of plain deed 156. In 1924–1929 deeds carry the issuing consulate (FC = French, BC = British, USC = United States, JC = Japanese); the 1930s registers drop the prefix, which is restored from the same lot's 1920s entry. Entries of the 1877 register, including the “_2e” deeds, have no lot number and are not part of the network.</p>
+    <p><strong>International Settlement.</strong> An entry naming several deeds (e.g. “290/1244”) links the lot to each of them. “late” deeds and US consulate deeds keep their own series.</p>
+    <p class="note">Coverage is uneven: some surveys did not record deeds at all (IS 1907 and 1924; FC 1895–1908), so a lot's link to its deed may rest on a few surveys only. Following a lot by its number assumes that lot numbers stayed the same between surveys. The rebuild script is <code>scripts/build_genealogy.py</code> in the repository.</p>
+  </footer>
+</main>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const fmt0 = new Intl.NumberFormat("en-US",{maximumFractionDigits:0});
+const fmt3 = new Intl.NumberFormat("en-US",{minimumFractionDigits:3,maximumFractionDigits:3});
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const NAMES = {fc:"French Concession", is:"International Settlement"};
+const TYPE_LABEL = {plain:"Plain", livret:"Livret (L2–L4)", compound:"Compound", child_letter:"Letter suffix (22B, 22_2e)",
+  late:"“late” series", us_consulate:"US consulate", other:"Unclassified"};
+const PALETTE = ["#2f5d8a","#b0472f","#3f7d58","#7a5aa6","#c27a1a","#2a8a8a","#a33d6b","#6b7a2a","#5a6b8a","#8a6b4a","#9a9a9a"];
+const PAGE = 100;
+const coll = new Intl.Collator("en",{numeric:true,sensitivity:"base"});
+
+const cache = {};
+let S = "fc", G = null, view = "overview", sel = null, rows = [], page = 0, sortKey = "n_lots", sortDir = -1;
+
+/* ---------- loading ---------- */
+async function load(s){
+  if (!cache[s]){
+    $("status").hidden = false; $("status").textContent = `Loading ${NAMES[s]} genealogy…`;
+    const r = await fetch(`data/genealogy_${s}.json`);
+    if (!r.ok) throw new Error(r.status);
+    const g = await r.json();
+    g.deedLots = g.deeds.map(()=>[]);
+    g.lots.forEach((l,k)=>g.deedLots[l[0]].push(k));
+    g.deedLots.forEach(a=>a.sort((x,y)=>coll.compare(g.lots[x][1], g.lots[y][1])));
+    g.byId = new Map(g.deeds.map((d,i)=>[d[0], i]));
+    g.years = [...new Set(g.deeds.map(d=>d[4]))].sort((a,b)=>a-b);
+    g.colour = {}; g.types.forEach((t,i)=>g.colour[t] = PALETTE[i % PALETTE.length]);
+    g.order = g.deeds.map((d,i)=>i).sort((a,b)=>coll.compare(g.deeds[a][0], g.deeds[b][0]));
+    cache[s] = g;
+  }
+  $("status").hidden = true; $("app").hidden = false;
+  return cache[s];
+}
+const typeName = t => TYPE_LABEL[t] || t.charAt(0).toUpperCase()+t.slice(1);
+const deed = i => { const d = G.deeds[i]; return {i, id:d[0], type:G.types[d[1]], district:d[2]>=0?G.districts[d[2]]:"",
+  n_lots:d[3], first:d[4], last:d[5], transfers:d[6], lots:G.deedLots[i].map(k=>G.lots[k][1]).join(", ")}; };
+
+/* ---------- state & routing (#fc/overview, #is/deed/7833) ---------- */
+function setHash(){
+  const h = view==="deed" && sel!==null ? `#${S}/deed/${encodeURIComponent(G.deeds[sel][0])}` : `#${S}/${view}`;
+  if (location.hash !== h) history.replaceState(null, "", h);
+}
+async function route(){
+  const [s, v, id] = location.hash.replace(/^#/,"").split("/");
+  await switchSettlement(s==="is" ? "is" : "fc", false);
+  if (v==="deed"){ const i = id!==undefined ? G.byId.get(decodeURIComponent(id)) : undefined; openDeed(i ?? sel ?? 0); }
+  else showView("overview");
+}
+
+async function switchSettlement(s, resetView=true){
+  document.querySelectorAll("#segSettlement button").forEach(b=>b.classList.toggle("on", b.dataset.s===s));
+  try { G = await load(s); } catch(e){ $("status").hidden=false; $("status").textContent = "Could not load the genealogy data ("+e.message+")."; return; }
+  if (S !== s || !$("fTypes").childElementCount){ S = s; sel = null; buildFilters(); }
+  S = s;
+  if (resetView) showView(view==="deed" ? "deed" : "overview");
+}
+
+function showView(v){
+  view = v;
+  document.querySelectorAll("#segView button").forEach(b=>b.classList.toggle("on", b.dataset.v===v));
+  $("viewOverview").hidden = $("sideOverview").hidden = v!=="overview";
+  $("viewDeed").hidden = $("sideDeed").hidden = v!=="deed";
+  if (v==="overview") applyFilters();
+  else { renderMatches(); renderDeed(sel ?? G.order[0]); }
+}
+
+/* ---------- overview ---------- */
+function buildFilters(){
+  $("fTypes").innerHTML = G.types.map(t=>`<label><input type="checkbox" value="${esc(t)}" checked><i class="sw" style="background:${G.colour[t]}"></i>${esc(typeName(t))}</label>`).join("");
+  $("distBox").hidden = !G.districts.length;
+  $("fDist").innerHTML = G.districts.map(d=>`<label><input type="checkbox" value="${esc(d)}"> ${esc(d)}</label>`).join("");
+  const maxL = Math.max(...G.deeds.map(d=>d[3]));
+  $("minLots").max = maxL; $("minLots").value = 1;
+  $("onlyTransfers").checked = false; $("deedSearch").value = "";
+  $("typeLegend").innerHTML = G.types.map(t=>`<span><i class="sw" style="background:${G.colour[t]}"></i>${esc(typeName(t))}</span>`).join("");
+}
+function applyFilters(){
+  const minL = Math.max(1, +$("minLots").value || 1);
+  const types = new Set([...$("fTypes").querySelectorAll("input:checked")].map(x=>G.types.indexOf(x.value)));
+  const dSel = [...$("fDist").querySelectorAll("input:checked")].map(x=>G.districts.indexOf(x.value));
+  const dists = dSel.length ? new Set(dSel) : null;
+  const onlyT = $("onlyTransfers").checked;
+  rows = [];
+  for (let i=0;i<G.deeds.length;i++){
+    const d = G.deeds[i];
+    if (d[3] < minL || !types.has(d[1]) || (dists && !dists.has(d[2])) || (onlyT && d[6]===0)) continue;
+    rows.push(i);
+  }
+  sortRows(); page = 0;
+  let links=0, split=0, trans=0, simple=0;
+  for (const i of rows){ const d=G.deeds[i]; links+=d[3]; if(d[3]>1) split++; if(d[6]>0) trans++; if(d[3]===1&&d[6]===0) simple++; }
+  $("kDeeds").textContent = fmt0.format(rows.length); $("kLots").textContent = fmt0.format(links);
+  $("kSplit").textContent = fmt0.format(split); $("kTrans").textContent = fmt0.format(trans); $("kSimple").textContent = fmt0.format(simple);
+  bubble(); renderDeedTable(); setHash();
+}
+
+const DEED_COLS = [["id","Deed"],["type","Type"],["district","District"],["n_lots","Lots"],["lots","Lot numbers"],
+  ["first","First year"],["last","Last year"],["transfers","Ownership transfers"]];
+function sortRows(){
+  const k = sortKey;
+  const val = i => { const d = deed(i); return d[k]; };
+  rows.sort((a,b)=>{ const x=val(a), y=val(b);
+    const c = typeof x==="number" ? x-y : coll.compare(String(x), String(y));
+    return c*sortDir || coll.compare(G.deeds[a][0], G.deeds[b][0]); });
+}
+function renderDeedTable(){
+  const cols = DEED_COLS.filter(c=>c[0]!=="district" || G.districts.length);
+  $("deedTbl").tHead.innerHTML = "<tr>"+cols.map(([k,l])=>`<th class="sortable${k===sortKey?" sorted":""}" data-k="${k}" data-dir="${sortDir>0?"▲":"▼"}">${l}</th>`).join("")+"</tr>";
+  $("deedTbl").tHead.querySelectorAll("th").forEach(th=>th.onclick=()=>{
+    sortDir = sortKey===th.dataset.k ? -sortDir : (["n_lots","transfers"].includes(th.dataset.k)?-1:1);
+    sortKey = th.dataset.k; sortRows(); page=0; renderDeedTable(); });
+  const pages = Math.max(1, Math.ceil(rows.length/PAGE)); page = Math.min(page, pages-1);
+  $("deedTbl").tBodies[0].innerHTML = rows.slice(page*PAGE, page*PAGE+PAGE).map(i=>{
+    const d = deed(i);
+    return `<tr class="click" data-i="${i}">`+cols.map(([k])=>{
+      const v = k==="type" ? typeName(d.type) : d[k];
+      return typeof d[k]==="number" ? `<td class="num">${k==="first"||k==="last"?v:fmt0.format(v)}</td>` : `<td${k==="lots"?' class="wrap"':""}>${esc(v)}</td>`;
+    }).join("")+"</tr>"; }).join("");
+  $("deedTbl").tBodies[0].querySelectorAll("tr").forEach(tr=>tr.onclick=()=>openDeed(+tr.dataset.i));
+  $("pageInfo").textContent = `Page ${page+1} of ${fmt0.format(pages)}`;
+  $("prev").disabled = page===0; $("next").disabled = page>=pages-1;
+  $("deedTblTitle").textContent = `${fmt0.format(rows.length)} deeds`;
+}
+
+function niceMax(v){ if (v<=0) return 1; const p=Math.pow(10,Math.floor(Math.log10(v))); for (const m of [1,2,2.5,5,10]) if (m*p>=v) return m*p; return 10*p; }
+function bubble(){
+  const el = $("chBubble");
+  if (!rows.length){ el.innerHTML = `<p class="cap" style="padding:40px 0;text-align:center">No deeds match the current filters.</p>`; return; }
+  const W=1200,H=380,L=44,T=14,B=40,R=14, yrs=G.years, maxL=Math.max(...rows.map(i=>G.deeds[i][3]));
+  const yMax = Math.max(2, maxL), step=(W-L-R)/yrs.length, xi=new Map(yrs.map((y,k)=>[y,k]));
+  const Y = v => H-B-(H-T-B)*(v-0.5)/(yMax);
+  let s="";
+  const ticks = yMax<=10 ? [...Array(yMax).keys()].map(k=>k+1) : [1,...[5,10,15,20,25,30].filter(t=>t<=yMax)];
+  for (const t of ticks) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${L-6}" y="${Y(t)+4}" text-anchor="end">${t}</text>`;
+  yrs.forEach((y,k)=>{ s+=`<text x="${L+step*(k+.5)}" y="${H-B+16}" text-anchor="middle">${y}</text>`; });
+  s+=`<text x="${L}" y="${H-6}">First survey year →</text><text transform="translate(12,${T+4}) rotate(90)">Number of lots →</text>`;
+  // small deterministic jitter so stacked deeds stay visible
+  const order = rows.slice().sort((a,b)=>G.deeds[b][3]-G.deeds[a][3]);
+  for (const i of order){
+    const d=G.deeds[i], k=xi.get(d[4]), h=(i*2654435761>>>0)/4294967296;
+    const x=L+step*(k+.5)+(h-.5)*step*.7, y=Y(d[3])+((h*7)%1-.5)*6, r=Math.min(3+d[3]*2.2, 22);
+    s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="${G.colour[G.types[d[1]]]}" fill-opacity=".55" stroke="var(--panel)" stroke-width=".6" data-i="${i}"/>`;
+  }
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Deeds by first survey year and number of lots">${s}</svg>`;
+}
+
+/* ---------- single deed ---------- */
+function openDeed(i){ sel = i; showView("deed"); }
+function renderMatches(){
+  const q = $("deedSearch").value.trim().toLowerCase().replace(/[\s.]/g,"");
+  let list = G.order;
+  if (q){
+    const norm = id => id.toLowerCase().replace(/[\s.]/g,"");
+    const exact = list.filter(i=>norm(G.deeds[i][0])===q), part = list.filter(i=>norm(G.deeds[i][0])!==q && norm(G.deeds[i][0]).includes(q));
+    list = exact.concat(part);
+  }
+  $("matchCount").textContent = q ? `${fmt0.format(list.length)} matching deeds` : `${fmt0.format(list.length)} deeds`;
+  const shown = list.slice(0, 300);
+  $("matches").innerHTML = shown.map(i=>`<button data-i="${i}" class="${i===sel?"on":""}">${esc(G.deeds[i][0])} <span class="note">· ${G.deeds[i][3]} lot${G.deeds[i][3]>1?"s":""}</span></button>`).join("")
+    + (list.length>shown.length ? `<p class="hint" style="padding:4px 8px">Type more to narrow the list…</p>` : "");
+  $("matches").querySelectorAll("button").forEach(b=>b.onclick=()=>{ sel=+b.dataset.i; renderMatches(); renderDeed(sel); });
+  return list;
+}
+let tl = [];
+function renderDeed(i){
+  if (i===undefined || i===null) return;
+  sel = i; const d = deed(i), lots = G.deedLots[i].map(k=>G.lots[k]);
+  const kp = [["Deed",d.id],["Type",typeName(d.type)]].concat(G.districts.length?[["District",d.district||"–"]]:[])
+    .concat([["Lots",fmt0.format(d.n_lots)],["Ownership transfers",fmt0.format(d.transfers)],["Years",`${d.first}–${d.last}`]]);
+  $("deedKpis").style.gridTemplateColumns = `repeat(${Math.min(kp.length,6)},minmax(0,1fr))`;
+  $("deedKpis").innerHTML = kp.map(([l,v])=>`<div class="kpi"><div class="v">${esc(v)}</div><div class="l">${l}</div></div>`).join("");
+
+  // network
+  const W=640,H=480,cx=W/2,cy=H/2+4,n=lots.length, R = n===1 ? 130 : Math.min(190, 110+n*5);
+  let e="", nodes="";
+  lots.forEach((l,k)=>{
+    const a = -Math.PI/2 + 2*Math.PI*k/n, x=cx+R*Math.cos(a), y=cy+R*Math.sin(a);
+    e += `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="var(--line)" stroke-width="1.5"/>`;
+    e += `<text x="${(cx+x)/2}" y="${(cy+y)/2-3}" text-anchor="middle" style="font-size:10px">${l[2]}</text>`;
+    const tip = `<b>Lot ${esc(l[1])}</b><br>${l[2]}–${l[3]} · ${l[4]} survey${l[4]>1?"s":""}<br>Area: ${l[7]!=null?fmt3.format(l[7]):"–"} → ${l[8]!=null?fmt3.format(l[8]):"–"} mu<br>Owners: ${esc(l[6])}`;
+    const lab = Math.cos(a) >= 0 ? "start" : "end", dx = Math.cos(a)>=0 ? 15 : -15;
+    nodes += `<g class="lotnode" data-lot="${esc(l[1])}" data-tip="${esc(tip)}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="11" fill="${l[5]>0?"var(--moved)":"var(--stable)"}" stroke="var(--panel)" stroke-width="2"/>`
+      + `<text x="${x+dx}" y="${y+4}" text-anchor="${lab}" style="fill:var(--ink);font-size:12px">${esc(l[1])}</text></g>`;
+  });
+  const dtip = `<b>Deed ${esc(d.id)}</b><br>${esc(typeName(d.type))}${d.district?" · "+esc(d.district):""}<br>${d.n_lots} lot${d.n_lots>1?"s":""} · ${d.first}–${d.last}`;
+  nodes += `<g data-tip="${esc(dtip)}"><circle cx="${cx}" cy="${cy}" r="20" fill="var(--deed)" stroke="var(--panel)" stroke-width="2"/></g>`
+    + `<text x="${cx}" y="${cy-28}" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-weight:600">Deed ${esc(d.id)}</text>`;
+  $("chNet").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Genealogy network of deed ${esc(d.id)}">${e}${nodes}</svg>`;
+  $("chNet").querySelectorAll(".lotnode").forEach(g=>{
+    g.addEventListener("mouseenter",()=>highlight(g.dataset.lot));
+    g.addEventListener("click",()=>highlight(g.dataset.lot, true));
+  });
+
+  // lot table
+  $("lotTbl").tHead.innerHTML = "<tr><th>Lot</th><th>Years</th><th>Surveys</th><th>Transfers</th><th>Area first → last (mu)</th></tr>";
+  $("lotTbl").tBodies[0].innerHTML = lots.map(l=>`<tr class="click" data-lot="${esc(l[1])}"><td>${esc(l[1])}</td><td>${l[2]}–${l[3]}</td><td class="num">${l[4]}</td><td class="num">${l[5]}</td><td class="num">${l[7]!=null?fmt3.format(l[7]):"–"} → ${l[8]!=null?fmt3.format(l[8]):"–"}</td></tr>`).join("");
+  $("lotTbl").tBodies[0].querySelectorAll("tr").forEach(tr=>tr.onclick=()=>highlight(tr.dataset.lot, true));
+
+  // timeline
+  tl = [];
+  for (const l of lots) for (const h of (G.hist[l[1]]||[])) tl.push([l[1], h[0], h[1]>=0?G.owners[h[1]]:"", h[2], h[3]]);
+  $("tlTbl").tHead.innerHTML = "<tr><th>Lot</th><th>Year</th><th>Owner</th><th>Area (mu)</th><th>Value per mu (Tael)</th></tr>";
+  let prevLot = null, prevYearOwners = null;
+  $("tlTbl").tBodies[0].innerHTML = tl.map(r=>{
+    const cls = r[0]!==prevLot ? "newlot" : ""; prevLot = r[0];
+    return `<tr class="${cls}" data-lot="${esc(r[0])}"><td>${esc(r[0])}</td><td>${r[1]}</td><td class="wrap">${esc(r[2])}</td><td class="num">${r[3]!=null?fmt3.format(r[3]):""}</td><td class="num">${r[4]!=null?fmt0.format(r[4]):""}</td></tr>`;
+  }).join("");
+  setHash();
+}
+function highlight(lot, scroll){
+  document.querySelectorAll("#lotTbl tbody tr, #tlTbl tbody tr").forEach(tr=>tr.classList.toggle("hl", tr.dataset.lot===lot));
+  if (scroll){ const first = document.querySelector(`#tlTbl tbody tr[data-lot="${CSS.escape(lot)}"]`); if (first) first.scrollIntoView({block:"nearest",behavior:"smooth"}); }
+}
+
+/* ---------- CSV ---------- */
+function csv(name, header, data){
+  const q = v => { if (v===null||v===undefined) return ""; const s=String(v); return /[",\n]/.test(s) ? `"${s.replace(/"/g,'""')}"` : s; };
+  const blob = new Blob(["﻿"+[header.join(",")].concat(data.map(r=>r.map(q).join(","))).join("\n")],{type:"text/csv;charset=utf-8"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+$("csvDeeds").onclick = () => csv(`${S}_deed_overview.csv`,
+  ["deed_id","deed_type"].concat(G.districts.length?["district"]:[]).concat(["n_lots","lots","first_year","last_year","n_owner_transfers"]),
+  rows.map(i=>{ const d=deed(i); return [d.id,d.type].concat(G.districts.length?[d.district]:[]).concat([d.n_lots,d.lots,d.first,d.last,d.transfers]); }));
+$("csvTimeline").onclick = () => csv(`${S}_deed_${G.deeds[sel][0].replace(/[^\w.-]+/g,"_")}_timeline.csv`,
+  ["lot","year","owner","area_mu","value_per_mu"], tl);
+
+/* ---------- events ---------- */
+const tipEl = $("tip");
+document.addEventListener("mousemove", e=>{
+  const t = e.target.closest && e.target.closest("[data-tip], #chBubble circle");
+  if (!t){ tipEl.style.display="none"; return; }
+  let html = t.dataset.tip;
+  if (!html){ const d = deed(+t.dataset.i); html = `<b>Deed ${esc(d.id)}</b> · ${esc(typeName(d.type))}<br>${d.n_lots} lot${d.n_lots>1?"s":""}: ${esc(d.lots.length>80?d.lots.slice(0,80)+"…":d.lots)}<br>${d.first}–${d.last} · ${d.transfers} ownership transfer${d.transfers===1?"":"s"}`; }
+  tipEl.innerHTML = html; tipEl.style.display="block";
+  const x = Math.min(e.clientX+14, innerWidth - tipEl.offsetWidth - 8);
+  tipEl.style.left = x+"px"; tipEl.style.top = (e.clientY+16)+"px";
+});
+$("chBubble").addEventListener("click", e=>{ const c = e.target.closest("circle"); if (c) openDeed(+c.dataset.i); });
+document.querySelectorAll("#segSettlement button").forEach(b=>b.onclick=()=>switchSettlement(b.dataset.s));
+document.querySelectorAll("#segView button").forEach(b=>b.onclick=()=>showView(b.dataset.v));
+let timer; const later = f => { clearTimeout(timer); timer = setTimeout(f, 150); };
+$("sideOverview").addEventListener("input", ()=>later(applyFilters));
+$("sideOverview").addEventListener("change", ()=>later(applyFilters));
+$("deedSearch").addEventListener("input", ()=>later(()=>{ const l = renderMatches(); if (l.length) renderDeed(l[0]); renderMatches(); }));
+$("prev").onclick = () => { page--; renderDeedTable(); };
+$("next").onclick = () => { page++; renderDeedTable(); };
+window.addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
