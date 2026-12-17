@@ -1,4 +1,4 @@
-# Shanghai Cadastre Database: restructuring, cleaning and import (5–6 December 2026)
+# Shanghai Cadastre Database: restructuring, cleaning and import (5–6 December 2026, updated 17 December 2026)
 
 This note records the work done on the Heurist database `Shanghai_Cadastre_Database` and on the source dataset `Shanghai_cadastre_V4.xlsx`. The aims were:
 - make the import of lots and ownership possible;
@@ -65,7 +65,7 @@ The source tables include two sets of files for the International Settlement aro
 - The files `DB_IS_1930_Eastern`, `DB_IS_1930_North` and `DB_IS_1930_Western` actually contain the **1933** Land Assessment Schedule. Their year column, their source and their lots and values match the 1933 files almost entirely, so they are copies.
 - The genuine 1930 data for those three districts survived only in the V4 dataset, under the labels `-V1`/`-v1`.
 - Compared lot by lot, the two surveys share most lot numbers, but almost every lot was revalued and about one in five changed owner.
-- Only `DB_IS_1930_Central` is a genuine 1930 table among the local files.
+- Only `DB_IS_1930_Central` is a genuine 1930 table among the local files. The version used in December 2026 was incomplete: values had been entered only for owners A to C (211 of 856 entries). It was replaced by the complete table on 17 December 2026 (section 8).
 
 The genuine 1930 Eastern, North and Western tables were rebuilt from V4 in the DB_IS column layout (folder `IS_1930_genuine_from_V4/`). To check the method, a 1933 table was rebuilt the same way and compared with the original file.
 
@@ -113,13 +113,28 @@ The source was `Shanghai_cadastre_V4.xlsx`: 79,785 ledger entries, 1853–1941, 
 
 The import was run through the Heurist API with a script that can resume if interrupted.
 
-The result was checked against the database:
+The result was checked against the database (figures as of 6 December 2026, before the 1930 Central update in section 8):
 - 16,629 Lots, 78,617 Lot properties and 79,785 Ownerships.
 - Every Lot property has its Lot as parent, and every Lot lists its Lot properties.
 - Every Ownership is linked to an existing owner.
 - Every Ownership with a lot number is linked to its Lot and to its own Lot property.
 
-## 8. Open questions
+## 8. Re-entry of the 1930 Central survey (17 December 2026)
+
+The 1930 Central table used so far was incomplete. All entries were listed, but values had been entered only for owners A to C (211 valued entries, ending with *Cushny*). From *Dallas* onward the value columns were empty. As a result the 1930 Central median rested on about 470 of the district's 2,137 mu.
+
+A complete table (`DB_IS_1930_Central.xls`, with a value for every lot) replaced it:
+
+- **Names.** Every name in the new table was standardised against `name_owner_normalized` in `Shanghai_cadastre_V5.xlsx` and reviewed by the author (`IS_1930_Central_name_review_2026-12-17.xlsx`). One owner is new: *Taylor, C. S.*
+- **V5 dataset.** The 856 old 1930 Central rows (import label `IS_1930_Central`) were removed and replaced by 784 new rows, all valued, on 780 lots (import label `IS_1930_Central-v2`). Total: 1,965.7 mu, 214.8 million taels. V5 now has 79,713 rows. The previous file is kept as `Cadastre_Paper/Shanghai_cadastre_V5_backup_2026-12-17_before_1930_Central.xlsx`.
+- **Heurist.** The 856 old Ownership records and their Lot property records were deleted. Then one Legal owner, 784 Lot properties and 784 Ownerships were imported. No new Lot was needed: all 780 lot numbers already existed. The import log records the Heurist ID of every new record. The old records were saved before deletion (`Heurist_backup_2026-12-05/IS_1930_Central_before_reimport_2026-12-17.json`).
+- **Figures.** Figures 1–3 of the manuscript were redrawn from the updated V5 (`Cadastre_Paper/JHG_V6_Figures_1-3.R`).
+
+After this update the database holds 16,629 Lots, 78,545 Lot properties and 79,713 Ownerships.
+
+The concentration figures in section 6 cover 1920, 1924 and 1933 and are not affected.
+
+## 9. Open questions
 
 - Linking lots across renumbering, subdivision and merger.
 - Whether the remaining name variants, especially Chinese names in different romanisations, refer to the same owners.
@@ -127,7 +142,7 @@ The result was checked against the database:
 
 ## Files
 
-In this repository, `Shanghai_cadastre_V5.xlsx` is the dataset as imported into Heurist. It has the V4 columns plus two more: the Heurist ID and the Heurist name of the Legal owner each entry is linked to (`heurist_owner_id`, `heurist_owner_name`).
+In this repository, `Shanghai_cadastre_V5.xlsx` is the dataset as imported into Heurist (79,713 rows since the 1930 Central update of 17 December 2026). It has the V4 columns plus two more: the Heurist ID and the Heurist name of the Legal owner each entry is linked to (`heurist_owner_id`, `heurist_owner_name`).
 
 Working files are kept in the folder `Cadastre/`, Dropbox:
 
@@ -139,3 +154,6 @@ Working files are kept in the folder `Cadastre/`, Dropbox:
 | `IS_1930_genuine_from_V4/` | rebuilt 1930 tables for the Eastern, North and Western districts |
 | `Cadastre_Paper/Shanghai_cadastre_V4_IS_backup_2026-12-06*.xlsx` | V4 (International Settlement) before corrections |
 | `Cadastre_Paper/V5_analysis/V5_rerun_2026-12-06/` | re-run results and summary |
+| `Cadastre_Paper/IS_1930_Central_name_review_2026-12-17.xlsx`, `Cadastre_Paper/DB_IS_1930_Central_standardized_2026-12-17.xlsx` | name review and standardised complete 1930 Central table |
+| `Cadastre_Paper/Heurist_import_IS_1930_Central_2026-12-17/` | 1930 Central import files and import log |
+| `Cadastre_Paper/Shanghai_cadastre_V5_backup_2026-12-17_before_1930_Central.xlsx` | V5 before the 1930 Central update |
