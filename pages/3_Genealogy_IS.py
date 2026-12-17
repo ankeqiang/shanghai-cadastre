@@ -45,11 +45,12 @@ mode = st.sidebar.radio("View", ["Overview", "Single deed"], index=0)
 if mode == "Overview":
 
     st.sidebar.markdown("**Filter deeds**")
-    min_lots = st.sidebar.slider("Min. number of lots", 1, 21, 1)
+    min_lots = st.sidebar.slider("Min. number of lots", 1, max(2, int(deed_df["n_lots"].max())), 1)
+    all_types = sorted(deed_df["deed_type"].dropna().unique().tolist())
     show_types = st.sidebar.multiselect(
         "Deed type",
-        ["plain", "child_letter", "late", "us_consulate"],
-        default=["plain", "child_letter", "late", "us_consulate"],
+        all_types,
+        default=all_types,
     )
     only_transfers = st.sidebar.checkbox("Only deeds with ownership transfers", False)
 

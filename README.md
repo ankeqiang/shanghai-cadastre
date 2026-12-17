@@ -14,3 +14,15 @@ python scripts/build_site_data.py
 ```
 
 GitHub Pages serves the site from the `docs/` folder of the `main` branch.
+
+## Title deed genealogy
+
+The pages in `pages/` (French Concession and International Settlement) show how cadastral lots descend from title deeds. They read six CSV files in the repository root (`fc_genealogy_*.csv`, `is_genealogy_*.csv`), built from `Shanghai_cadastre_V5.xlsx` by:
+
+```
+python scripts/build_genealogy.py
+```
+
+The method is described at the top of `scripts/build_genealogy.py` and in `pages/Cadastre_Lot_Genealogy.md`.
+
+The web explorer has a genealogy page too (`docs/genealogy.html`). After rebuilding the genealogy CSV files, refresh the site data with `python scripts/build_site_data.py`.
