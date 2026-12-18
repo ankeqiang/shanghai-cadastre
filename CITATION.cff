@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below, and cite the article."
+title: "Shanghai Foreign Settlements Cadastre, 1853-1941"
+type: dataset
+authors:
+  - family-names: Henriot
+    given-names: Christian
+    affiliation: "Aix-Marseille University, IrAsia"
+  - family-names: Mou
+    given-names: Zhenyu
+    affiliation: "Shanghai Academy of Social Sciences"
+version: "5.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+repository-code: "https://github.com/ankeqiang/shanghai-cadastre"
+keywords:
+  - Shanghai
+  - cadastre
+  - land value
+  - International Settlement
+  - French Concession
+  - historical GIS
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Henriot
+      given-names: Christian
+    - family-names: Mou
+      given-names: Zhenyu
+  title: "The Fiscal Geography of a Treaty Port: Cadastral Valuation in Shanghai's International Settlement, 1903-1933"
+  journal: "Journal of Historical Geography"
+  status: submitted
+  year: 2026

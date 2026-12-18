@@ -28,6 +28,51 @@ The method is described at the top of `scripts/build_genealogy.py` and in `pages
 
 The web explorer has a genealogy page too (`docs/genealogy.html`). After rebuilding the genealogy CSV files, refresh the site data with `python scripts/build_site_data.py`.
 
+## Data
+
+- `Shanghai_cadastre_V5.xlsx` and `data/Shanghai_cadastre_V5.csv`: the full dataset (79,713 rows), as Excel and as UTF-8 CSV. Columns are described in `docs/data_dictionary.md`.
+- `data/sources/DB_IS_1930_Central.xls`: the complete transcription of the 1930 Central District Land Assessment Schedule, re-entered in December 2026.
+- `data/deed_lot_matches.csv`: 991 British title deeds matched to ledger lots by deed number and area. The deeds are published in Cai Yutian 蔡育天, ed., *Shanghai daoqi* 上海道契 (2005); only the matches are given here.
+
+## The JHG article
+
+Henriot, Christian and Mou Zhenyu, "The Fiscal Geography of a Treaty Port: Cadastral Valuation in Shanghai's International Settlement, 1903–1933", submitted to the *Journal of Historical Geography*. The folder `paper/` holds everything needed to reproduce its figures, tables and maps from `Shanghai_cadastre_V5.xlsx`.
+
+- `paper/scripts/R/JHG_V6_Figures_1-3.R`: Figures 1–3 (median value per mu, interquartile range and assessed area by district, 1903–1933). The plotted numbers are in `paper/figures/Figures1-3_data.csv`.
+- `paper/scripts/python/`: the analyses, numbered in the order they run.
+  - `01_tables.py`: survey and district statistics (Tables 1, 2 and 4).
+  - `02_concentration.py`: repeat-valuation index (Table 3) and concentration of ownership (Table 5).
+  - `03_nominees.py`: nominee holders (lawyers and agents) and the sensitivity of concentration to them.
+  - `04_deed_match.py`, `05_price_vs_assessment.py`: title deeds matched to the ledgers, and sale prices compared with assessed values.
+  - `07`–`12`: map data (join tables, styles, `V5_maps.gpkg`, Map 1 layers).
+  - `13`–`15`: inventory and reorganisation of the cadastral GIS layers.
+  - `make_V6_tables.py`, `write_V6_tables_docx.py`: format Tables 1–5.
+  - Each script takes its input and output paths as arguments; see the first lines of each file.
+- `paper/tables/V6_Tables_1-5.xlsx`: Tables 1–5 of the article.
+
+Run the R script with `src_file` set to `Shanghai_cadastre_V5.xlsx`. It needs the R packages `readxl`, `dplyr`, `tidyr`, `ggplot2` and `scales`.
+
+## Maps and GIS layers
+
+`gis/` contains the QGIS projects for Maps 1–4 of the article, their PNG exports, and every layer they use. Open a `.qgz` file in QGIS (the projects were saved with QGIS 4.2); all paths are relative. One hidden layer, `walled_city_gates`, is not included; if QGIS asks about it, remove it.
+
+| Folder or file | Content |
+|---|---|
+| `Map1_reference/` | Map 1: districts, streets, waterways and landmarks. |
+| `Map2/`, `Map3_1933/` | Maps 2 and 3: assessed value per mu in 1903 and 1933, on a common 7-class scale. |
+| `Map4_value_change/` | Map 4: change in value per mu on revalued lots, 1920–1933. |
+| `V5_maps/V5_maps.gpkg` | Lots for each survey from 1903 to 1933 with their values (`lots_1903` … `lots_1933`), the 1920–1933 change layer, districts (1933), streets (1939) and water. EPSG:32651 (UTM 51N). |
+| `GIS_layers/` | Base layers: streets of 1939, the water network, and the outlines of the foreign settlements. |
+| `places.gpkg`, `racecourse.gpkg`, `Map_annotations.gpkg` | Landmarks, the Racecourse, and the patterns marked on Map 4. |
+| `styles/` | QGIS styles for the value and change classes. |
+
+The lot outlines for all surveys from 1855 to 1941, and the scans of the original cadastral maps, are deposited on Zenodo: [DOI to be added].
+
+## Licence and citation
+
+The data are released under CC BY 4.0 (`LICENSE-DATA.md`) and the code under the MIT licence (`LICENSE`). Please cite the dataset as given in `CITATION.cff`, and the article.
+
 ## Data updates
 
 - **17 December 2026.** The 1930 Central District survey was re-entered from the complete Land Assessment Schedule. The earlier table had values only for owners A to C. Its 856 rows were replaced by 784 rows, all valued, on 780 lots (import label `IS_1930_Central-v2`). The site data and genealogy files were rebuilt from the updated spreadsheet, and the same rows were re-imported into Heurist. `Shanghai_cadastre_norm.xlsx`, an older copy of the dataset, was removed. Details are in section 8 of the methodological note.
+- **18 December 2026.** Added the materials of the JHG article (`paper/`), the QGIS map projects and layers (`gis/`), a CSV copy of the dataset, the 1930 Central source transcription and the title deed matches (`data/`), a data dictionary, licences (MIT for code, CC BY 4.0 for data) and `CITATION.cff`.
