@@ -13,6 +13,10 @@ version: "5.0"
 date-released: "2026-12-18"
 license: CC-BY-4.0
 repository-code: "https://github.com/ankeqiang/shanghai-cadastre"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25393445"
+    description: "Zenodo deposit: Shanghai Cadastre: land registers and GIS layers of the International Settlement and French Concession, 1855-1941 (lot layers for all surveys and scans of the cadastral maps)"
 keywords:
   - Shanghai
   - cadastre

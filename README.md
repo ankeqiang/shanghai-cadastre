@@ -66,7 +66,7 @@ Run the R script with `src_file` set to `Shanghai_cadastre_V5.xlsx`. It needs th
 | `places.gpkg`, `racecourse.gpkg`, `Map_annotations.gpkg` | Landmarks, the Racecourse, and the patterns marked on Map 4. |
 | `styles/` | QGIS styles for the value and change classes. |
 
-The lot outlines for all surveys from 1855 to 1941, and the scans of the original cadastral maps, are deposited on Zenodo: [DOI to be added].
+The lot outlines for all surveys from 1855 to 1941, and the scans of the original cadastral maps, are deposited on Zenodo: *Shanghai Cadastre: land registers and GIS layers of the International Settlement and French Concession, 1855–1941*, [doi:10.5281/zenodo.25393445](https://doi.org/10.5281/zenodo.25393445).
 
 ## Licence and citation
 
